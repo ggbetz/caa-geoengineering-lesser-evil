@@ -1,6 +1,6 @@
 ---
 title: Reconstruction Requirements Specification (RRS)
-subtitle: "Project: <PROJECT_TITLE>"
+subtitle: "Project: Arming the Future? The lesser-evil debate on stratospheric geoengineering"
 owner: governance-steward
 profile: systematic
 formalize: selected  # selected | all — see "Normative Rationality Standard"
@@ -105,8 +105,9 @@ This project aims to create a systematically plausible and fruitful CAA of the p
 3. logical reconstructions of the individual arguments.
 
 The overarching goals of this project are to understand:
-- What are the most important key questions discussed in the primary corpus?
-- What are the most plausible and interesting argumentative contributions to these issues?
+- What do lesser evil arguments for stratospheric sulphate injection — Gardiner's "Arm the Future" argument (AFA) and lesser evil reasoning generally — seek to establish?
+- What exactly are their underlying assumptions?
+- How do Gardiner's objections and Keith's assessments (e.g., of insurance, moral hazard, independent action) bear on these arguments, even where they don't speak of a "lesser evil"?
 
 The CAA shall be a suitable basis for further systematic investigations, facilitating
 - rational belief formation, 
@@ -155,11 +156,11 @@ update them accordingly.
 - All primary texts shall be covered.
 
 *Scope of Argument Map*
-- All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
+- All arguments and claims that bear on the lesser evil arguments named in the key questions shall be mapped, including material on other geoengineering methods or on geoengineering in general insofar as it is relevant to them.
 - Argumentative material related to auxiliary topics may be omitted. 
 
 *Scope of Logical Reconstructions*
-- Main arguments in argument map are logically reconstructed.
+- The core lesser evil arguments in the argument map, including the AFA, are logically reconstructed.
 - Auxiliary arguments in map that are judged to be of minor relevance do not have to be reconstructed in standard form.
 
 

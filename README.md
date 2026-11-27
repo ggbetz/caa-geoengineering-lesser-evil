@@ -2,14 +2,53 @@
 
 <img src="docs/assets/logo.png" alt="Argunauts logo" width="120"/>
 
-# Argunauts: [YOUR_PROJECT_TITLE]
+# Argunauts: Arming the Future?
 
 [![ci](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/debatelab/argunauts-starter/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Open in GitHub Codespaces](https://img.shields.io/badge/open%20in-Codespaces-24292f?logo=github)](https://codespaces.new/debatelab/argunauts-starter)
-[![Built with argunauts-starter](https://img.shields.io/badge/built%20with-argunauts--starter-6f42c1)](https://github.com/debatelab/argunauts-starter)
 
 </div>
+
+## About this repository
+
+A comprehensive argumentation analysis of the **lesser-evil debate on stratospheric geoengineering**: is injecting sulphate aerosols into the stratosphere justified as the lesser evil, should we otherwise face catastrophic climate change? Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
+
+**Sources.** Two texts in [`corpus/`](corpus/), verbatim, with notes and references:
+
+- [`gardiner_arming-the-future.md`](corpus/gardiner_arming-the-future.md): Stephen M. Gardiner, "Is 'Arming the Future' with Geoengineering Really the Lesser Evil? Some Doubts about the Ethics of Intentionally Manipulating the Climate System" (2010).
+- [`keith_geoengineering.md`](corpus/keith_geoengineering.md): David W. Keith, "Geoengineering the Climate: History and Prospect", *Annual Review of Energy and the Environment* 25 (2000): 245–84.
+
+**What's in the debate.** Gardiner reconstructs and criticizes the "Arm the Future" argument (AFA): mitigation is best but failing, so we may one day face a choice between catastrophe and geoengineering; geoengineering is the lesser evil, so we should research it now. He challenges the argument internally (which nightmare scenario? other options? additional liabilities?) and then questions lesser-evil reasoning as such: it may underestimate the evil done, mar the agents who do it, and flourish in a context prone to moral corruption. Keith, writing a decade earlier, reviews the history and proposals of climate engineering and assesses them in terms of economics, risk, politics and law, and environmental ethics. His treatment of geoengineering as insurance, as a moral hazard, and as open to independent action by single states bears on lesser-evil arguments without using the term.
+
+**Setup.** The *systematic* profile in [`work/spec.md`](work/spec.md), tailored to three key questions as follows (changes from the template defaults):
+
+```diff
+The overarching goals of this project are to understand:
+-- What are the most important key questions discussed in the primary corpus?
+-- What are the most plausible and interesting argumentative contributions to these issues?
++- What do lesser evil arguments for stratospheric sulphate injection — Gardiner's "Arm the Future" argument (AFA) and lesser evil reasoning generally — seek to establish?
++- What exactly are their underlying assumptions?
++- How do Gardiner's objections and Keith's assessments (e.g., of insurance, moral hazard, independent action) bear on these arguments, even where they don't speak of a "lesser evil"?
+```
+
+The scope of the map and the reconstructions follows these questions:
+
+```diff
+ *Scope of Argument Map*
+-- All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
++- All arguments and claims that bear on the lesser evil arguments named in the key questions shall be mapped, including material on other geoengineering methods or on geoengineering in general insofar as it is relevant to them.
+ 
+ *Scope of Logical Reconstructions*
+-- Main arguments in argument map are logically reconstructed.
++- The core lesser evil arguments in the argument map, including the AFA, are logically reconstructed.
+```
+
+**Results.** Not yet run. Results go to [`work/`](work/) as described under [Check the results](#7-check-the-results) below.
+
+**Licence note.** The corpus texts are copyrighted by their authors and publishers and are not covered by this repository's AGPL-3.0 licence.
+
+---
 
 > [!WARNING]
 > Early development.
