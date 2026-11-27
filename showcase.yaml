@@ -1,0 +1,15 @@
+# Showcase metadata (RFC 0015 §3).
+title: Arming the Future? The lesser-evil debate on stratospheric geoengineering
+summary: >-
+  Annotation, map and reconstruction of lesser-evil arguments for stratospheric
+  sulphate injection, centred on Gardiner's critique of the "Arm the Future"
+  argument and Keith's review of geoengineering.
+topics: [climate ethics, geoengineering, lesser evil arguments, climate policy]
+language: en
+authors: [{ name: Gregor Betz, role: principal }]
+corpus:
+  gardiner_arming-the-future.md:
+    citation: 'Gardiner, Stephen M. "Is ''Arming the Future'' with Geoengineering Really the Lesser Evil? Some Doubts about the Ethics of Intentionally Manipulating the Climate System". In Climate Ethics: Essential Readings, edited by Stephen M. Gardiner, Simon Caney, Dale Jamieson and Henry Shue, 284–312. Oxford University Press, 2010.'
+  keith_geoengineering.md:
+    citation: 'Keith, David W. "Geoengineering the Climate: History and Prospect". Annual Review of Energy and the Environment 25 (2000): 245–284.'
+    url: https://doi.org/10.1146/annurev.energy.25.1.245
