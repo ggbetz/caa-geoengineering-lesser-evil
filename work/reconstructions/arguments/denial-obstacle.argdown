@@ -1,0 +1,46 @@
+/*
+  Logical reconstruction: <The denial problem>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, V.2 (corpus lines 173–175; annotations C-denial,
+  A-denial-support).
+  First premise–conclusion structure; no formalization yet.
+
+  Design decisions:
+  - The conclusion is the map claim node [Denial obstacle], restated verbatim
+    (map.argdown:195): the section states the obstacle as the thought that some
+    may refuse to accept the choice of any evil.
+  - Premise (1) is Kant's attitude as the paradigm instance of the refusal
+    (corpus line 173).
+  - Premises (2) and (3) are the two grounds of A-denial-support for being
+    wary of rejecting the refusal out of hand (corpus line 175): the
+    uncompromising attitude is difficult to show irrational even in the
+    enquiring murderer case, and it seems more plausible — at least possibly
+    morally appropriate — in other cases, exemplified by the grandmother case.
+  - Premise (4) is the unexpressed bridge from the grounds to the conclusion's
+    "some may simply refuse" claim; the text moves straight from the grounds to
+    the general possibility of refusal.
+  - The support declaration grounds the map edge [Denial obstacle] +>
+    [G-conclusion] (map.argdown:645), mirroring gardiner.yml:302.
+*/
+
+<The denial problem> {implicit_premises: [4]}
+
+(1) [Kantian refusal]: There is a paradigm of refusing to accept that the lesser evil should be chosen under any circumstances: Kant's attitude to the enquiring murderer case — one ought not to lie simpliciter, and let the chips fall where they may.
+(2) [Uncompromising attitude not shown irrational]: Even in the case of the enquiring murderer, it is difficult to show how or why an uncompromising attitude is irrational, or otherwise in error.
+(3) [Uncompromising attitude plausible in other cases]: There are situations in which the same kind of uncompromising attitude seems more plausible than in the enquiring murderer case — for example, if some great evil could be prevented only by killing one's own morally innocent grandmother in cold blood, against her wishes, one can understand why a person might resist, and for reasons that seem at least possibly morally appropriate.
+(4) [Denial possibility bridge]: If in some cases an uncompromising refusal to choose any evil is difficult to show irrational, and there are situations in which such an attitude seems at least possibly morally appropriate, then some may simply refuse to accept that the lesser evil should be chosen under any circumstances — a lesser evil is still an evil, and therefore not to be chosen.  // unexpressed
+-- {"from": [1, 2, 3, 4], "scheme": "Warrant against dismissing the refusal (exemplification and plausibility of the refusing attitude)"} --
+(5) [Denial obstacle]: Some may simply refuse to accept that the lesser evil should be chosen under any circumstances — a lesser evil is still an evil, and therefore not to be chosen.
+
+/*
+  Grounding of the map edge [Denial obstacle] +> [G-conclusion]. This edge
+  mirrors the annotated relation gardiner.yml:302. The support holds as
+  worded: if some may simply refuse to accept that the lesser evil should be
+  chosen under any circumstances — a lesser evil is still an evil, and
+  therefore not to be chosen — then the Arm the Future argument, which turns
+  on accepting a lesser evil, is seriously underdetermined, far from
+  straightforward or irresistible.
+*/
+
+[Denial obstacle]
+  +> [G-conclusion]

@@ -1,0 +1,37 @@
+/*
+  Logical reconstruction: <Survival argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, V.3 (corpus line 185; annotation A-survival-argument).
+  First premise–conclusion structure; no formalization yet.
+
+  Design decisions:
+  - This is the TARGET argument Gardiner uses to illustrate the appeal of
+    lesser-evil reasoning in the emergency setting (corpus line 183: "consider
+    a related lesser evil argument. Call this, the Survival Argument"). Its
+    premises are stated verbatim from the paragraph.
+  - Premise (4) is the argument's suppressed lesser-evil premise: that the
+    lesser-evil consideration suffices, all things considered, and no further
+    moral consideration defeats it. This is the premise the critique in
+    <Survival critique> targets (corpus line 187: the argument "with its focus
+    on the lesser evil — ignores this"); the attack edge <Survival critique> ->
+    <Survival argument> is grounded in survival-critique.argdown by the
+    exclusion of this premise.
+  - Premise (8) is the unexpressed practical bridge from "we should choose the
+    option should the circumstance arise" to "we should prepare for it now".
+  - No logical relations are declared here.
+*/
+
+<Survival argument> {implicit_premises: [4, 8]}
+
+(1) [Survival emergency]: If very substantial progress on emissions reduction is not made soon, then the world may plunge into chaos because of catastrophic climate change, and my family may then face a choice between starvation and fighting for its own survival.
+(2) [Survival both bad]: Both starvation and fighting for survival are bad options.
+(3) [Survival less bad]: Of the two options, fighting for survival is less bad.
+(4) [Survival lesser-evil sufficient]: The Survival Argument's lesser-evil reasoning is not to be criticized: the lesser-evil consideration — that fighting for survival is the less bad option in a forced choice — suffices, all things considered, to justify commencing serious preparations for fighting for survival now, and no further moral consideration defeats it.  // unexpressed
+-- {"from": [2, 3, 4], "scheme": "Lesser-evil subsumption"} --
+(5) [Survival choose fighting]: If we are forced to choose between starvation and fighting for survival, we should choose fighting for survival.
+(6) [Survival no preparation, no choice]: If we do not begin serious preparations for fighting for survival now, then we will not be in a position to choose that option should the circumstance arise.
+-- {"from": [1], "scheme": "Instantiation of the emergency conditional"} --
+(7) [Survival circumstance may arise]: We may be forced to choose between starvation and fighting for survival.
+(8) [Survival preparation bridge]: If we may be forced to choose between starvation and fighting for survival, and we should choose fighting for survival if we are forced to choose, and we will not be in a position to choose it unless we begin serious preparations for it now, then we should commence serious preparations for fighting for survival now.  // unexpressed
+-- {"from": [5, 6, 7, 8], "scheme": "Practical syllogism (preparation required for the option)"} --
+(9) [Survival prepare now]: My family needs to commence serious preparations for fighting for survival now.

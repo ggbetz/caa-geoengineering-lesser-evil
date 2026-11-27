@@ -1,0 +1,54 @@
+/*
+  Logical reconstruction: <Survival critique>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, V.3 (corpus lines 183-187; annotation A-survival-critique).
+  First premise-conclusion structure; no formalization yet.
+
+  Design decisions:
+  - The Survival Argument itself (corpus line 185) is paraphrased within premise
+    (1) ("serious preparations for fighting for survival"), not reconstructed:
+    it is already on the map as gist <Survival argument>.
+  - Premise (1) is the critical premise: the hypothetical lesser-evil reasoning
+    ignores the moral failure that would create the emergency (corpus line 187:
+    "devoting ourselves to such a strategy at this point in time is not merely
+    unwarranted, but also an unacceptable evasion of moral responsibility ...
+    with its focus on the lesser evil — ignores this").
+  - Premise (2) is unexpressed: it bridges the specific criticism to the
+    conclusion's two clauses ("is to be criticized" / "suggests a general flaw").
+  - The "may share" clause of the conclusion is HYPOTHETICAL. No attack relation
+    on any AFA claim is declared: the A-survival-critique attack on [AFA9
+    research now] is deliberately not mapped; the map edge stays a candidate
+    unless the text asserts the shared flaw.
+  - The attack edge <Survival critique> -> <Survival argument> is grounded by
+    the declared exclusion below the structure: the verdict that the argument
+    is to be criticized excludes its suppressed premise [Survival
+    lesser-evil sufficient] (survival-argument.argdown (4)).
+*/
+
+<Survival critique> {implicit_premises: [2]}
+
+(1) [Evasion of moral responsibility]: Devoting oneself at this point in time to serious preparations for fighting for survival, in preparation for a possible climate emergency, is not merely unwarranted, but an unacceptable evasion of moral responsibility: the hypothetical lesser-evil argument ignores the moral failure that would create the emergency.
+(2) An argument whose reasoning ignores an unacceptable evasion of moral responsibility is to be criticized, and a flaw of this kind in one hypothetical lesser-evil argument suggests a general flaw in hypothetical lesser-evil arguments that other such arguments may share.  // unexpressed
+-- {"from": [1, 2], "scheme": "Criticizing the lesser-evil focus / generalization"} --
+(3) [Survival argument to be criticized]: The Survival Argument is to be criticized, and this suggests a general flaw in hypothetical lesser-evil arguments that the Arm the Future Argument may share.
+
+// Grounding for the map edge <Survival critique> -> <Survival argument>: the
+// verdict that the Survival Argument is to be criticized (for its lesser-evil
+// focus, suggesting a general flaw) is incompatible with the argument's
+// suppressed premise that its lesser-evil reasoning is not to be criticized
+// (survival-argument.argdown (4)). Exactly one can be true.
+[Survival argument to be criticized]
+  -> [Survival lesser-evil sufficient]
+
+/*
+  Grounding of the map edge [Survival argument to be criticized] +>
+  [G-conclusion]. This edge mirrors the annotated relation gardiner.yml:187.
+  The entailment holds as worded: if the Survival Argument — a hypothetical
+  lesser-evil argument in the same family as the Arm the Future Argument — is
+  to be criticized and suggests a general flaw such arguments may share, then
+  the Arm the Future argument is seriously underdetermined, far from
+  straightforward or irresistible.
+*/
+
+[Survival argument to be criticized]
+  +> [G-conclusion]

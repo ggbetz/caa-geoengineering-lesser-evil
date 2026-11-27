@@ -1,0 +1,39 @@
+/*
+  Logical reconstruction: <Fouled nest>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, VI (corpus line 223; annotation A-fouled-nest).
+  First premise–conclusion structure; no formalization yet.
+
+  Design decisions:
+  - Premises (1) and (2) state the fouled-nest situation from the text: we
+    could clean up our mess (the most direct approach, the one most likely to
+    work), but are so intent on continuing our messy habits that we will pursue
+    any means to avoid that, even those imposing huge risks on others and
+    involving further alienation from nature.
+  - Premise (3) is the unexpressed bridge (corpus line 223: "so the thought
+    goes"); the corpus itself compresses the threshold-crossing and the
+    tarnishing verdict ("sad and shameful day … mars the lives … blights those
+    who bring about the nightmare situation … tarnishes humanity as such") into
+    one evaluative package, so the inference yields the conjunction directly.
+  - The conclusion [Fouled nest threshold] is a NEW claim node (not on the
+    map); it is a conjunction of the gist's two clauses. Its first conjunct is
+    reused as premise (4) of <What it shows about us>
+    (what-it-shows-about-us.argdown), grounding the edge <Fouled nest> +>
+    <What it shows about us> by the declared entailment below the structure
+    (conjunction to conjunct). It carries no annotation_ids: the span
+    A-fouled-nest is linked on the map gist <Fouled nest>.
+*/
+
+<Fouled nest> {implicit_premises: [3]}
+
+(1) [Nest could be cleaned]: We could clean up our mess — that would be the most direct approach, the one most likely to work.
+(2) [Messy habits persist]: We are so intent on continuing our messy habits that we will pursue any means to avoid that, even those that impose huge risks on others and involve further alienation from nature.
+(3) [Fouled nest bridge]: If we could clean up our mess — the most direct approach, the one most likely to work — but are so intent on continuing our messy habits that we will pursue any means to avoid that, even those that impose huge risks on others and involve further alienation from nature, then the decision to geoengineer constitutes the crossing of a new threshold on the spectrum of environmental recklessness, and so embodies a recognition of our continued and deepening failure — and it is natural to think that it will be a sad and shameful day in the life of humanity when such a decision is made, that (if the choice is "forced" as a lesser evil) such a decision mars the lives of those who make it, blights those who bring about the nightmare situation, and perhaps even that it tarnishes humanity as such.  // unexpressed
+-- {"from": [1, 2, 3], "scheme": "Practical subsumption (environmental recklessness)"} --
+(4) [Fouled nest threshold]: The decision to geoengineer constitutes the crossing of a new threshold on the spectrum of environmental recklessness, and so embodies a recognition of our continued and deepening failure — and may tarnish humanity as such.
+
+// Grounding for the map edge <Fouled nest> +> <What it shows about us>: the
+// conclusion's first conjunct (the recklessness threshold) is premise (4) of
+// the reconstruction of <What it shows about us>.
+[Fouled nest threshold]
+  +> [Environmental recklessness threshold]

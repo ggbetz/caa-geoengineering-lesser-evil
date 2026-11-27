@@ -1,0 +1,39 @@
+/*
+  Logical reconstruction: <The opacity problem>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, V.1 (corpus line 169; annotation C-opacity).
+  First premise–conclusion structure; no formalization yet.
+
+  Design decisions:
+  - The conclusion is the map claim node [Opacity obstacle], restated verbatim
+    (map.argdown:188): the section states the obstacle as a characterization of
+    abstract lesser-evil arguments, not as a derived verdict.
+  - Premises (1) and (2) unpack the two grounds Gardiner gives in the same
+    sentence: rankings are asked for without reasons, and the options are
+    underdescribed.
+  - Premise (3) is the unexpressed bridge from the two grounds to the
+    "inscrutable" verdict; the text moves straight from the grounds to
+    "Such opacity creates concerns."
+  - The support declaration grounds the map edge [Opacity obstacle] +>
+    [G-conclusion] (map.argdown:644), mirroring gardiner.yml:291.
+*/
+
+<The opacity problem> {implicit_premises: [3]}
+
+(1) [No reasons for rankings]: In the abstract form in which they are usually presented, lesser evil arguments ask us simply to compare two bad options and rank one as lesser, but we are not usually asked for the reasons for our rankings.
+(2) [Options underdescribed]: In the abstract form in which they are usually presented, the options in lesser evil arguments are frequently underdescribed.
+(3) [Inscrutability bridge]: If lesser evil arguments ask us to compare two bad options and rank one as lesser without giving the reasons for the rankings, and present the options underdescribed, then they are inscrutable.  // unexpressed
+-- {"from": [1, 2, 3], "scheme": "Summary of the grounds for the opacity verdict"} --
+(4) [Opacity obstacle]: In the abstract form in which they are usually presented, lesser evil arguments are inscrutable: rankings are given without reasons and the options are underdescribed.
+
+/*
+  Grounding of the map edge [Opacity obstacle] +> [G-conclusion]. This edge
+  mirrors the annotated relation gardiner.yml:291. The support holds as
+  worded: if abstract lesser evil arguments are inscrutable — rankings given
+  without reasons and options underdescribed — then the Arm the Future
+  argument, itself presented at that abstract level, is seriously
+  underdetermined, far from straightforward or irresistible.
+*/
+
+[Opacity obstacle]
+  +> [G-conclusion]

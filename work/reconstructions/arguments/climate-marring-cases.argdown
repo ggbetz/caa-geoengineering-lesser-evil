@@ -1,0 +1,46 @@
+/*
+  Logical reconstruction: <Climate marring cases>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, V.4 (corpus line 201; annotation A-climate-marring-cases).
+  First premise–conclusion structure; no formalization yet.
+
+  Design decisions:
+  - Premise (1) is the conclusion of <Marring wrong> ([Marring wrong is evil]),
+    reused verbatim: the general claim about unnecessarily inflicting marring
+    choices grounds the edge <Marring wrong> +> <Climate marring cases> (same
+    statement). Corpus line 201 opens "This … may turn out to be especially
+    serious in the case of climate change" — the general claim is applied to
+    the climate case.
+  - Premises (2) and (3) are the two kinds of case Gardiner lists: marring
+    choices inflicted on the people of other countries (flooding Bangladesh),
+    and the current generation putting a future generation in a position where
+    it must make a marring choice.
+  - Premise (4) is the unexpressed bridge from the general claim plus the
+    climate applications to the conclusion's "especially serious" and "blighting
+    evils" clauses.
+  - The conclusion matches the map gist: marring wrongs are especially serious
+    in the case of climate change — and may themselves be blighting evils.
+  - No logical relations are declared here.
+*/
+
+<Climate marring cases> {implicit_premises: [4]}
+
+(1) [Marring wrong is evil]: Ignoring this reason — and so unnecessarily inflicting a marring choice on others — itself counts as an evil that blights our lives.
+(2) [Climate marring case, other countries]: The inaction of some countries (e.g., the high-emitting developed countries) may inflict marring choices on the people of other countries (e.g., the lower emitting developing countries) — for example, if current and past emissions cause Bangladesh to flood and force its people to migrate, some parents (or the Bangladeshi government) may be placed in situations similar to the one confronting Sophie.
+(3) [Climate marring case, future generation]: The current generation, by exploiting its temporal position, may put some future generation in a position where it must make a marring choice — for example, our actions may cause that future generation to confront an abrupt climate change so severe that they must choose to burn a large amount of fossil fuel to prevent an immediate humanitarian disaster, knowing this will impose further catastrophes on some later generation.
+(4) [Climate marring bridge]: If unnecessarily inflicting a marring choice on others counts as an evil that blights our lives, and such infliction may arise in the ways described in the climate case — one country's inaction inflicting marring choices on another's people, and our generation putting a future generation in a position where it must inflict a great harm on a later one, and so mar itself — then marring wrongs are especially serious in the case of climate change, and may themselves be blighting evils.  // unexpressed
+-- {"from": [1, 2, 3, 4], "scheme": "Application of the general claim to the climate cases"} --
+(5) [Marring especially serious in climate]: Marring wrongs are especially serious in the case of climate change — and may themselves be blighting evils.
+
+/*
+  Grounding of the map edge [Marring especially serious in climate] +>
+  [G-conclusion]. This edge mirrors the annotated relation gardiner.yml:201.
+  The entailment holds as worded: if marring wrongs are especially serious in
+  the case of climate change and may themselves be blighting evils, then the
+  Arm the Future argument — which relies on the acceptability of such marring
+  wrongs — is seriously underdetermined, far from straightforward or
+  irresistible.
+*/
+
+[Marring especially serious in climate]
+  +> [G-conclusion]

@@ -1,0 +1,57 @@
+/*
+  Logical reconstruction: <What it shows about us>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, VI (corpus lines 209–213; annotations A-what-it-shows-about-us,
+  A-hubris, A-symptom-treatment); premises (3) and (4) draw on corpus lines 215
+  and 223 (annotations A-tarnishing-evil, A-fouled-nest), per the annotated
+  supports A-tarnishing-evil +> A-what-it-shows-about-us and
+  A-fouled-nest +> A-what-it-shows-about-us.
+  First premise–conclusion structure; no formalization yet.
+
+  Design decisions:
+  - The conclusion is the map claim node [Choice tarnishes chooser]. It
+    carries no annotation_ids: the span is linked on the map gist <What it
+    shows about us>, and a claim label equal to the argument title would
+    collide with it.
+  - Premises (1) and (2) are claim nodes paraphrasing the scientist
+    characterizations Gardiner surveys: (1) Kiehl's charge of arrogance,
+    recklessness and "the ultimate state of hubris" (corpus lines 209, span
+    A-hubris); (2) Kiehl's "treating the symptom, not the cause" plus Schneider's
+    "planetary methadone" analogy (corpus line 211, span A-symptom-treatment).
+  - Premise (3) is the conclusion of <Tarnishing evil> ([Political inertia
+    tarnishing], tarnishing-evil.argdown (4)), reused verbatim: it grounds the
+    edge <Tarnishing evil> +> <What it shows about us> by the same statement
+    (corpus line 215 generalizes the tarnishing worry to political inertia).
+  - Premise (4) is the conclusion of <Fouled nest>'s threshold conjunct ([Fouled
+    nest threshold], fouled-nest.argdown (4)), reused verbatim: it grounds the
+    edge <Fouled nest> +> <What it shows about us> by the declared entailment in
+    fouled-nest.argdown (corpus line 223).
+  - Premises (5) and (7) are unexpressed bridging generalizations (the "choice
+    may tarnish the chooser" thought is never stated as a premise in the text).
+  - No other logical relations are declared here.
+*/
+
+<What it shows about us> {implicit_premises: [5, 7]}
+
+(1) [Geoengineering hubris]: Pursuing geoengineering manifests arrogance and recklessness — the ultimate state of hubris, to believe we can control Earth.
+(2) [Geoengineering symptom treatment]: Pursuing geoengineering treats the symptom rather than the cause of climate change — a shortsighted, even bizarre, failure to address the underlying problem.
+(3) [Political inertia tarnishing]: Political inertia over climate change is a tarnishing evil.
+(4) [Environmental recklessness threshold]: The decision to geoengineer constitutes the crossing of a new threshold on the spectrum of environmental recklessness, and so embodies a recognition of our continued and deepening failure.
+(5) [Choice shows character bridge]: If pursuing geoengineering manifests arrogance and recklessness — the ultimate state of hubris, to believe we can control Earth — treats the symptom rather than the cause of climate change, and constitutes the crossing of a new threshold on the spectrum of environmental recklessness embodying our continued and deepening failure, then the choice to geoengineer would show the choosers to be reckless, hubristic, and obstinate people, a generation utterly indifferent to the suffering and risks imposed on others, a species failing to respond to a basic evolutionary challenge.  // unexpressed
+-- {"from": [1, 2, 4, 5], "scheme": "Characterization of the choice (from the scientist worries and the recklessness threshold)"} --
+(6) [Choice shows character]: The choice to geoengineer would show the choosers to be reckless, hubristic, and obstinate people, a generation utterly indifferent to the suffering and risks imposed on others, a species failing to respond to a basic evolutionary challenge.
+(7) [Tarnishing by character]: If a choice would show the choosers to be reckless, hubristic, and obstinate people, a generation utterly indifferent to the suffering and risks imposed on others, then the choice may tarnish the chooser — as political inertia over climate change, a tarnishing evil, shows: behavior that shows those responsible for it to be reckless, indifferent, and attached to lesser values tarnishes them.  // unexpressed
+-- {"from": [3, 6, 7], "scheme": "Practical generalization (character of the chooser)"} --
+(8) [Choice tarnishes chooser]: One worry about the decision to pursue geoengineering concerns what it might show about us — whether we would be reckless, hubristic, and obstinate people, a generation utterly indifferent to the suffering and risks imposed on others, a species failing to respond to a basic evolutionary challenge: the choice may tarnish the chooser.
+
+/*
+  Grounding of the map edge [Choice tarnishes chooser] +> [G-conclusion].
+  This edge mirrors the annotated relation gardiner.yml:213. The entailment
+  holds as worded: if the choice to geoengineer may tarnish the chooser —
+  showing us to be reckless, hubristic, and obstinate — then the Arm the
+  Future argument is seriously underdetermined, far from straightforward or
+  irresistible.
+*/
+
+[Choice tarnishes chooser]
+  +> [G-conclusion]

@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "ses_de132134affeBADnyp53l4H7Wx",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.1",
+    "commit": "20c3b12",
+    "dirty": false
+  },
+  "client": "run",
+  "label": null,
+  "started": "2026-11-27T20:59:01Z",
+  "ended": "2026-11-27T20:59:20Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_de132134affeBADnyp53l4H7Wx",
+      "parent": null,
+      "role": "project-manager",
+      "title": "Comprehensive corpus argumentation analysis",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:59:01Z",
+      "ended": "2026-11-27T20:59:20Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 6,
+          "tokens": {
+            "input": 44812,
+            "output": 950,
+            "reasoning": 247,
+            "cache_read": 64768,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 8,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

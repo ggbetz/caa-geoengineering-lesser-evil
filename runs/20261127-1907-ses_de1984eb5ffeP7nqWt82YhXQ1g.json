@@ -1,0 +1,692 @@
+{
+  "schema": 1,
+  "id": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.1",
+    "commit": "20c3b12",
+    "dirty": false
+  },
+  "client": "run",
+  "label": null,
+  "started": "2026-11-27T19:07:21Z",
+  "ended": "2026-11-27T20:19:12Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "parent": null,
+      "role": "project-manager",
+      "title": "Comprehensive corpus argumentation analysis",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:07:21Z",
+      "ended": "2026-11-27T20:19:12Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 85,
+          "tokens": {
+            "input": 180389,
+            "output": 20526,
+            "reasoning": 19428,
+            "cache_read": 4094182,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 75,
+      "tool_failures": 6,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de1980694ffei56y0SVwSaU4kT",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "annotator",
+      "title": "Extend Gardiner annotations",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:07:40Z",
+      "ended": "2026-11-27T19:10:28Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 28,
+          "tokens": {
+            "input": 93421,
+            "output": 4233,
+            "reasoning": 16435,
+            "cache_read": 1208182,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 31,
+      "tool_failures": 3,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de1980694ffdioGXXh4ttSbkhR",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "annotator",
+      "title": "Extend Keith annotations",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:07:40Z",
+      "ended": "2026-11-27T19:09:31Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 25,
+          "tokens": {
+            "input": 74772,
+            "output": 4030,
+            "reasoning": 8475,
+            "cache_read": 660152,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 31,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de195557fffe1rydCgZzMZb83U",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "mapper",
+      "title": "Map new annotated arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:10:36Z",
+      "ended": "2026-11-27T19:13:02Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 39,
+          "tokens": {
+            "input": 102968,
+            "output": 7777,
+            "reasoning": 13044,
+            "cache_read": 1590916,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 44,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_de19302c4ffe879yBH2sCc34Qe",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "annotator",
+      "title": "Label new annotated items",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:13:08Z",
+      "ended": "2026-11-27T19:14:04Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 11,
+          "tokens": {
+            "input": 68582,
+            "output": 5478,
+            "reasoning": 2413,
+            "cache_read": 226691,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 49,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de19211d6ffeto00qckbyEHBtR",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "mapper",
+      "title": "Wire annotation_ids in map",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:14:10Z",
+      "ended": "2026-11-27T19:16:24Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 61,
+          "tokens": {
+            "input": 74926,
+            "output": 9471,
+            "reasoning": 7595,
+            "cache_read": 1914224,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 63,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de18febfcffekde2MV5j1Ener4",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "Reconstruct key new arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:16:31Z",
+      "ended": "2026-11-27T19:38:04Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 100,
+          "tokens": {
+            "input": 242965,
+            "output": 14781,
+            "reasoning": 181132,
+            "cache_read": 16209293,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 104,
+      "tool_failures": 0,
+      "tool_refusals": 4
+    },
+    {
+      "id": "ses_de180df65ffeZNwPlsZ4QtkSvL",
+      "parent": "ses_de18febfcffekde2MV5j1Ener4",
+      "role": "reconstructor",
+      "title": "Reconstruct CE objections + Cicerone objections",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:32:57Z",
+      "ended": "2026-11-27T19:33:46Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 22,
+          "tokens": {
+            "input": 20456,
+            "output": 3364,
+            "reasoning": 872,
+            "cache_read": 331776,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de1800c55ffeURv5hdl9519FaV",
+      "parent": "ses_de18febfcffekde2MV5j1Ener4",
+      "role": "reconstructor",
+      "title": "Reconstruct Survival critique + Marring wrong",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:33:51Z",
+      "ended": "2026-11-27T19:34:02Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 6,
+          "tokens": {
+            "input": 14247,
+            "output": 246,
+            "reasoning": 43,
+            "cache_read": 50304,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 4,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de17ec04affeDvRxqfjc12ijqk",
+      "parent": "ses_de18febfcffekde2MV5j1Ener4",
+      "role": "reconstructor",
+      "title": "Reconstruct What it shows about us",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:35:16Z",
+      "ended": "2026-11-27T19:35:39Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 14,
+          "tokens": {
+            "input": 11280,
+            "output": 1855,
+            "reasoning": 991,
+            "cache_read": 166016,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 15,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de17c0975ffeOTGo72K9R47B3w",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "mapper",
+      "title": "Map claim nodes and direction fix",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:38:14Z",
+      "ended": "2026-11-27T19:39:57Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 23,
+          "tokens": {
+            "input": 86582,
+            "output": 4987,
+            "reasoning": 12178,
+            "cache_read": 804011,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 33,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de17a6d7dffeoGtB2X5Gy9LPfU",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "annotator",
+      "title": "Fix reversed annotation relations",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:40:00Z",
+      "ended": "2026-11-27T19:40:20Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 29541,
+            "output": 1373,
+            "reasoning": 1011,
+            "cache_read": 125382,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 13,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de179ffc6ffeKzYa4eFs2wfjQ6",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "Reconstruct counterpart arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:40:28Z",
+      "ended": "2026-11-27T19:53:19Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 53,
+          "tokens": {
+            "input": 201161,
+            "output": 11640,
+            "reasoning": 145195,
+            "cache_read": 6501338,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 68,
+      "tool_failures": 0,
+      "tool_refusals": 3
+    },
+    {
+      "id": "ses_de16e20e6ffet5qdx8T2Mv4UzH",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "mapper",
+      "title": "Fix outdated map comments",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:53:26Z",
+      "ended": "2026-11-27T19:53:50Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 11,
+          "tokens": {
+            "input": 14095,
+            "output": 3411,
+            "reasoning": 678,
+            "cache_read": 95398,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de16d9362ffeqoxm5Rn6G26nZe",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "review-lead",
+      "title": "M5 consolidation critic review",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:54:02Z",
+      "ended": "2026-11-27T19:57:04Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 26,
+          "tokens": {
+            "input": 90554,
+            "output": 4313,
+            "reasoning": 6515,
+            "cache_read": 867528,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 35,
+      "tool_failures": 2,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_de16d41b3ffeHGZdhDUYLnKk05",
+      "parent": "ses_de16d9362ffeqoxm5Rn6G26nZe",
+      "role": "research-assistant",
+      "title": "Critic pass on CAA artifacts",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:54:23Z",
+      "ended": "2026-11-27T19:56:07Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 36,
+          "tokens": {
+            "input": 96073,
+            "output": 5397,
+            "reasoning": 11186,
+            "cache_read": 1714880,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 49,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de16a8240ffeXqPUqL6Uk5jd6n",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "annotator",
+      "title": "M5 consolidation annotation fixes",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:57:23Z",
+      "ended": "2026-11-27T19:58:41Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 20,
+          "tokens": {
+            "input": 58400,
+            "output": 3766,
+            "reasoning": 6228,
+            "cache_read": 389320,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 28,
+      "tool_failures": 2,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de16a8240ffdqe75fYe26lfDnv",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "M5 consolidation reconstruction fixes",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:57:23Z",
+      "ended": "2026-11-27T19:57:53Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 8,
+          "tokens": {
+            "input": 25778,
+            "output": 525,
+            "reasoning": 2452,
+            "cache_read": 92317,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 14,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de16a6c22ffectZsy5XbNggrvy",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "mapper",
+      "title": "M5 consolidation map fixes",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:57:28Z",
+      "ended": "2026-11-27T20:07:35Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 58,
+          "tokens": {
+            "input": 176707,
+            "output": 9274,
+            "reasoning": 82733,
+            "cache_read": 4329130,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 78,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de169f073ffdZkdbpKBZIC8iHf",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "M5 recon fixes, fresh session",
+      "outcome": "succeeded",
+      "started": "2026-11-27T19:58:00Z",
+      "ended": "2026-11-27T19:59:51Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 27,
+          "tokens": {
+            "input": 66565,
+            "output": 2965,
+            "reasoning": 9461,
+            "cache_read": 648226,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 39,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de16118f7ffelZYAdWqTPWC1py",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "Ground 5 G-conclusion edges",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:07:40Z",
+      "ended": "2026-11-27T20:08:21Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 26659,
+            "output": 2953,
+            "reasoning": 1000,
+            "cache_read": 98037,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 16,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de1605204ffeZXyTWL44UKUnBg",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "Reconstruct obstacle arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:08:30Z",
+      "ended": "2026-11-27T20:10:17Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 32,
+          "tokens": {
+            "input": 60840,
+            "output": 5670,
+            "reasoning": 7647,
+            "cache_read": 670892,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 31,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de15e99bfffeLZxA8jWmI4BzNx",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "annotator",
+      "title": "Synopsis consolidation fixes",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:10:23Z",
+      "ended": "2026-11-27T20:10:52Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 19268,
+            "output": 1671,
+            "reasoning": 1936,
+            "cache_read": 115862,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de15d5ad3ffexqVtpwrPEPUNEv",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "review-lead",
+      "title": "Triage screen flags M5",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:11:45Z",
+      "ended": "2026-11-27T20:13:09Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 19,
+          "tokens": {
+            "input": 64659,
+            "output": 2541,
+            "reasoning": 9729,
+            "cache_read": 401574,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 28,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de15bf376ffe5pcxkPwu2CSXpg",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "Fix AFA dilemma glosses",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:13:17Z",
+      "ended": "2026-11-27T20:13:45Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 18237,
+            "output": 1941,
+            "reasoning": 1381,
+            "cache_read": 108890,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 13,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de15b1ce7ffedT5sywsAQ1FwjS",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "reconstructor",
+      "title": "M6 spec consistency refinement",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:14:12Z",
+      "ended": "2026-11-27T20:17:44Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 50,
+          "tokens": {
+            "input": 120054,
+            "output": 3582,
+            "reasoning": 21466,
+            "cache_read": 2496346,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 65,
+      "tool_failures": 0,
+      "tool_refusals": 4
+    },
+    {
+      "id": "ses_de157b2c7ffe7mhAXPDPnN0LI7",
+      "parent": "ses_de1984eb5ffeP7nqWt82YhXQ1g",
+      "role": "governance-steward",
+      "title": "RFC documentation gap",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:17:56Z",
+      "ended": "2026-11-27T20:19:05Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 8,
+          "tokens": {
+            "input": 20453,
+            "output": 2538,
+            "reasoning": 2159,
+            "cache_read": 101965,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de1577c2fffeOG8EgNrWLG2AS8",
+      "parent": "ses_de157b2c7ffe7mhAXPDPnN0LI7",
+      "role": "research-assistant",
+      "title": "Method basis for decisions RFC",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:18:10Z",
+      "ended": "2026-11-27T20:18:43Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 11,
+          "tokens": {
+            "input": 48361,
+            "output": 1908,
+            "reasoning": 794,
+            "cache_read": 156096,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 20,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

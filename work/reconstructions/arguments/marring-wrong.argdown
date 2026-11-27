@@ -1,0 +1,32 @@
+/*
+  Logical reconstruction: <Marring wrong>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, V.4 (corpus lines 197-199; annotation A-marring-wrong).
+  First premise-conclusion structure; no formalization yet.
+
+  Design decisions:
+  - Premise (1) is the map claim [Marring definition], stated verbatim. It does
+    terminological work in the final inference: the "blights our lives" clause
+    of (4) instantiates the definition's "serious negative moral assessment of
+    that agent's life considered as a whole", applied to the inflictor.
+  - Premise (2) is the bridging generalization (corpus line 199): putting
+    someone in a marring situation is a special kind of moral wrong, or at
+    least greatly increases the moral gravity of the action; other things
+    being equal, we have much stronger reason to avoid it.
+  - Premise (3) is unexpressed: the "unnecessarily" clause of the conclusion
+    requires that one may fail to avoid the marring situation without
+    necessity.
+  - The map edges <Marring wrong> +> <Climate marring cases> and <Marring
+    wrong> +> <Harming innocents> are grounded: the conclusion [Marring
+    wrong is evil] is reused verbatim as premise (1) of
+    climate-marring-cases.argdown and premise (2) of harming-innocents.argdown
+    (same statement).
+*/
+
+<Marring wrong> {implicit_premises: [3]}
+
+(1) [Marring definition]: A "marring evil" is a negative moral evaluation of an agent's action, licensed when the agent (justifiably) chooses the lesser evil in a morally tragic situation, and resulting in a serious negative moral assessment of that agent's life considered as a whole.
+(2) [Marring situation wrong]: If marring evils exist, putting someone in a marring situation — one where their choice will tarnish or even blight their lives — constitutes a special kind of moral wrong, or at least greatly increases the moral gravity of the action; other things being equal, we have much stronger reason to avoid putting someone in such a situation.
+(3) One may unnecessarily put someone in a marring situation, i.e. fail to avoid it although one could.  // unexpressed
+-- {"from": [1, 2, 3], "scheme": "Practical syllogism (from stronger reason to evil)"} --
+(4) [Marring wrong is evil]: Ignoring this reason — and so unnecessarily inflicting a marring choice on others — itself counts as an evil that blights our lives.

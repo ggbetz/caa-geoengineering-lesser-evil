@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "ses_de1340467ffeoggrdWb95lA78I",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.1",
+    "commit": "20c3b12",
+    "dirty": false
+  },
+  "client": "run",
+  "label": null,
+  "started": "2026-11-27T20:56:54Z",
+  "ended": "2026-11-27T20:58:59Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_de1340467ffeoggrdWb95lA78I",
+      "parent": null,
+      "role": "project-manager",
+      "title": "Corpus argumentation analysis run",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:56:54Z",
+      "ended": "2026-11-27T20:58:59Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 14,
+          "tokens": {
+            "input": 40812,
+            "output": 3429,
+            "reasoning": 1961,
+            "cache_read": 383488,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 17,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de133b442ffeqkhZcHDzc8KFu8",
+      "parent": "ses_de1340467ffeoggrdWb95lA78I",
+      "role": "reconstructor",
+      "title": "Fix m-6 k-fallback attack wording",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:57:14Z",
+      "ended": "2026-11-27T20:58:11Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 17,
+          "tokens": {
+            "input": 31709,
+            "output": 3141,
+            "reasoning": 9179,
+            "cache_read": 317568,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_de132c48dffeGvklmj6yLJNPOK",
+      "parent": "ses_de1340467ffeoggrdWb95lA78I",
+      "role": "review-lead",
+      "title": "Final M7 closing review",
+      "outcome": "succeeded",
+      "started": "2026-11-27T20:58:16Z",
+      "ended": "2026-11-27T20:58:51Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 14,
+          "tokens": {
+            "input": 29100,
+            "output": 1488,
+            "reasoning": 2298,
+            "cache_read": 267008,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 14,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    }
+  ]
+}

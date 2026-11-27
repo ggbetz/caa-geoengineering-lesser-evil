@@ -1,0 +1,68 @@
+/*
+  Logical reconstruction: <K-caution convergence>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown
+  (gist to be added by the mapper — change request routed via project-manager).
+  Source: Keith 2000, §6 Summary and Implications and §5.2/5.1 (corpus lines
+  545–605; annotations C-caution, C-risk-comparison), converging with
+  Gardiner 2010 (g:227 recap; annotations C-afa-not-decisive-recap,
+  C-afa-underdetermined). RFC 0002 bridging candidate 1.
+
+  Notes (design and plausibility, merged):
+  - Cross-corpus convergence argument, as scheduled by RFC 0002 candidate 1:
+    Keith's concluding caution and his diagnosis of the missing risk comparison
+    are reconstructed as an explicit argument whose conclusion converges with
+    Gardiner's verdict on the AFA. Coarse by design (single inference, no
+    intermediate conclusions) — a non-key bridge argument.
+  - (1) — Keith, near-verbatim (k:605); exegetically secure.
+  - (2) — analyst synthesis of k:19 ("the deliberate manipulation of the
+    planetary environment — to counteract anthropogenic climate change") and
+    k:605 ("balancing one interference with another"); not near-verbatim
+    Keith, flagged as reconstruction (the premise now quotes both spans).
+  - (3) — Keith, near-verbatim (k:549); the claim node keeps the canonical map
+    statement (see wording note below the reconstruction).
+  - (4) — Gardiner's characterization (g:227 "often presented as offering a
+    straightforward and decisive case"; the "often" is dropped in the premise,
+    a slight strengthening noted here). The "without an explicit comparison"
+    clause is supported by the AFA's stated structure (AFA1–AFA9, g:95–111),
+    which weighs catastrophe against geoengineering but never weighs
+    geoengineering against abatement or adaptation per se — the comparison
+    Keith says real choices require (cf. Gardiner's own "Other Options?"
+    challenge, g:129–137). Minimal accuracy is met on both sides.
+  - (5) — unexpressed bridging principle, least plausible (moderate): it
+    packages the convergence. Exegetically, neither author states it (Keith
+    does not discuss the AFA; Gardiner does not invoke Keith's caution), so it
+    is an analyst's bridge, not attributable to either author alone — hence
+    flagged here rather than attributed. Systematically it is weak rather than
+    strong: missing comparisons and warranted caution make a case *pro tanto*
+    underdetermined, which is how the conclusion is hedged ("far from"). The
+    source hedge g:155 reads "as it stands the AFA is seriously
+    underdetermined"; statement (6) omits the "as it stands" restriction (a
+    slight strengthening, noted here). Residual risk: a critic could insist
+    that convergence of verdicts is no entailment; the hedge keeps the claim
+    at the level both texts license.
+  - The conclusion reuses the map claim node [G-conclusion] verbatim
+    ([CLAIM-SINGLE-SENTENCE]), so the argument node grounds the edges the
+    mapper is asked to draw (see change request at the bottom).
+*/
+
+<K-caution convergence> {implicit_premises: [5]}
+
+(1) [K-caution]: Although the need for improved environmental problem solving is undeniable, great caution is warranted toward active planetary management; humanity would be wise to begin with a renewed commitment to reduce its interference in natural systems rather than to act by balancing one interference with another.
+(2) Geoengineering is an act of balancing one interference with another: it is the deliberate manipulation of the planetary environment to counteract anthropogenic climate change.  // k:19 ("the deliberate manipulation of the planetary environment — to counteract anthropogenic climate change") + k:605 ("balancing one interference with another"); analyst synthesis, not near-verbatim Keith
+(3) [K-risk-comparison]: The risk of geoengineering must be compared not in isolation but against the risks of abatement or adaptation per se.  // k:549; canonical statement wording shared with k-explicit-debate and the map (the k:549 detail — the comparison is largely avoided by the literature and would have to be explicit about the goals — is carried by premises (4) and (5) here and by the map gist)
+(4) The Arm the Future argument is presented as offering a straightforward and decisive case for research on geoengineering, and makes that case without an explicit comparison of geoengineering's risks and benefits against those of other response strategies.
+(5) If real choices about planetary management require an explicit comparison of geoengineering's risks and benefits against those of other response strategies, and great caution is warranted toward geoengineering as a balancing of one interference with another, then an argument for geoengineering research that is presented as straightforward and decisive while making its case without such a comparison is seriously underdetermined — far from straightforward or irresistible.  // unexpressed
+-- {"from": [1, 2, 3, 4, 5], "scheme": "Convergence of Keith's caution with Gardiner's underdetermination verdict"} --
+(6) [G-conclusion]: The Arm the Future argument is seriously underdetermined — far from straightforward or irresistible.
+
+/*
+  Change request to the mapper (routed via project-manager; map.argdown is
+  mapper-owned):
+  1. Add a gist for <K-caution convergence> with the edges grounded by this
+     reconstruction: <+ [K-caution] (premise usage) and +> [G-conclusion]
+     (conclusion). This merges the isolated [K-caution] node and the Keith
+     cluster's neighbourhood into the Gardiner verdict component, fixing the
+     [K-caution] isolation recorded in RFC 0002 item 6.
+  2. No annotated relation is claimed; the grounding is the declared
+     reconstruction above (per [MAP-RELATIONS-VIA-CLAIMS]).
+*/

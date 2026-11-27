@@ -1,0 +1,43 @@
+/*
+  Logical reconstruction: <Cicerone objections>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source: Gardiner 2010, III.2 (corpus lines 71–79; annotation A-cicerone-objections).
+  First premise–conclusion structure; no formalization yet.
+
+  Design decisions:
+  - Premises (1)–(5) state the objections Gardiner raises: contention of the
+    "encouraging" aim, displacement of other research, triviality of some
+    knowledge-enhancement, morally bad projects, and non-containability of
+    research (institutional momentum, rogue use of published results,
+    isolation from public and ethical debate).
+  - The conclusion is the map claim node [Cicerone proposal flawed]. It
+    carries no annotation_ids: the annotation span A-cicerone-objections is
+    linked on the map gist <Cicerone objections>, and the span's labels do
+    not include this claim label.
+  - The attack edge <Cicerone objections> -> <Cicerone research-first> is
+    grounded by the declared exclusion below the structure: the verdict that
+    the proposal is seriously flawed excludes its suppressed premise
+    [Research-first adequacy] (cicerone-research-first.argdown (3)).
+  - Premise (7) is an unexpressed bridging generalization.
+*/
+
+<Cicerone objections> {implicit_premises: [7]}
+
+(1) Cicerone's aim of "encouraging" good geoengineering proposals is contentious, even if almost everyone likes the idea of "weeding out" bad ones.
+(2) Knowledge-enhancement alone does not justify supporting a particular research project: research resources are limited, so prioritizing geoengineering displaces other knowledge-enhancing projects, and a rationale is needed for that displacement.
+(3) Some kinds of knowledge-enhancement are trivial, and experts suggest geoengineering research may be trivial in this sense: it is unlikely to yield the results needed to justify action on the envisioned timescale, and rapid technological progress may make even trying pointless.
+(4) There are morally bad research projects, and the mere prospect of increased knowledge does not alone give reason to support them; if geoengineering really is some kind of evil, there is reason not to encourage the pursuit of "good" ways of doing it rather than research with better aims, such as green technology.
+(5) It is not clear that geoengineering activities can really be limited to scientific research in the way Cicerone suggests: institutional momentum makes big projects that are started tend to get done, published results may be used by rogue scientists, engineers or governments despite a moratorium, and research conducted by a "gentleman's agreement" among scientists is isolated from public input and from discussions about the ethics of deployment.
+-- {"from": [2, 3, 4], "scheme": "Cumulative objections to a rationale"} --
+(6) The knowledge-for-its-own-sake rationale — on which, given (1), Cicerone's proposal mainly depends — is insufficient to justify geoengineering research.
+(7) If a proposal's main supporting rationale is contentious or insufficient to justify the research it recommends, and if the containment mechanism it relies on (a moratorium on testing or deployment) is unlikely to hold, then the proposal is seriously flawed.  // unexpressed
+-- {"from": [1, 5, 6, 7], "scheme": "Evaluative subsumption"} --
+(8) [Cicerone proposal flawed]: Cicerone's research-first proposal is seriously flawed.
+
+// Grounding for the map edge <Cicerone objections> -> <Cicerone
+// research-first>: the verdict that the proposal is seriously flawed is
+// incompatible with the argument's suppressed premise that it is not
+// seriously flawed and no serious objection to it stands
+// (cicerone-research-first.argdown (3)). Exactly one can be true.
+[Cicerone proposal flawed]
+  -> [Research-first adequacy]

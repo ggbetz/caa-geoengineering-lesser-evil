@@ -1,0 +1,3 @@
+{"t":"log","schema":1,"run":"ses_de1c7a1d3ffe2rslBuPYNYXxng"}
+{"t":"human","session":"ses_de1c7a1d3ffe2rslBuPYNYXxng","at":"2026-11-27T18:15:41.681Z"}
+{"t":"step","session":"ses_de1c7a1d3ffe2rslBuPYNYXxng","start":"2026-11-27T18:15:41.731Z","end":"2026-11-27T18:15:41.956Z","model":"huggingface-router/glm-flash-low","finish":"error","error":"provider.quota"}
