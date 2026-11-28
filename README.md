@@ -40,7 +40,17 @@ Scope and scale follow this focus instead of the profile's generic "key issues":
 
 Rationality standard (deductive validity in classical logic, strictly applied; strengthening allowed if recorded), documentation, exactness and accuracy are the profile defaults. Formalization coverage is `selected`; breaking spec changes need no approval during the run.
 
-**Results.** [TODO: results of the run]
+**Results.** Complete run: `just all-validate` passes (0 errors, 11 warnings), all milestones in [`work/plan.md`](work/plan.md) are closed, and the review-lead assessed the spec as met. The three main pro-arguments ([RFC 0001](work/rfcs/0001-main-pro-arguments-selected-afa-umbrella-cost-effectiveness-and-research-first.md)) are Gardiner's Arm the Future argument (AFA), from the lesser evil to the call for research now, and the Cost-Effectiveness and Research First arguments, which supply its premises. The [argument map](work/reconstructions/main.argdown) has 46 arguments and 45 claims with 58 support and 30 attack relations. Most objections target specific premises: Gardiner's hit the cost and research premises and the AFA's individual steps; Keith's caveats (novel risk, political tension, moral hazard) hit his own fallback argument, which feeds the AFA. [42 arguments are reconstructed](work/reconstructions/arguments/), 37 formalized and checked with Z3. After onboarding, the run took one unattended session (71 agent sessions, about 100 minutes); logs are in [`runs/`](runs/).
+
+Known weaknesses, measured against the spec:
+
+- **Objections without defences.** The goals ask for the main arguments' critical discussion, "objections and defences". Every attack in the map targets the pro side, and no objection is answered. This mirrors Gardiner's critical text, but the constructive profile would have allowed defences the corpus does not supply.
+- **The critics' conclusions hang loose.** The spec's goals call for "a single, connected argument map". The main component holds 75 of the 85 drawn nodes, but Gardiner's verdict that the AFA is underdetermined and Keith's call for great caution sit in separate fragments, and six nodes are isolated.
+- **Constructive and exegetic balance.** The spec puts systematic plausibility before textual fidelity and encourages strengthening arguments beyond their textual form, provided each strengthening is recorded. The run uses this latitude sparingly: it mostly makes implicit premises explicit, and where accuracy and strength pulled apart it sided with the text ([RFC 0002](work/rfcs/0002-r1-reconstruction-decisions-keith-pragmatic-objections-and-gardiner-survival-argument-analogy.md) weakens Gardiner's survival analogy back to its hedged form). The arguments are thus reconstructed closer to how the texts state them than to the strongest versions the spec would allow.
+
+[![Argument map of arguments for stratospheric geoengineering and their critical discussion](docs/assets/argument-map.png)](docs/assets/argument-map.svg)
+
+*Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown), the map with the reconstructions folded in. Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks. Isolated nodes are not shown. Click for the zoomable SVG.*
 
 **Licence note.** The corpus texts are copyrighted by their authors and publishers and are not covered by this repository's AGPL-3.0 licence. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they reproduce, which remains under its original copyright.
 
