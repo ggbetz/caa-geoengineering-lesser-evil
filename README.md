@@ -51,7 +51,7 @@ Known weaknesses: the map is not fully connected: one main component holds 106 o
 
 [![Argument map of the lesser-evil debate on stratospheric geoengineering](docs/assets/argument-map.png)](docs/assets/argument-map.svg)
 
-*Argument map rendered from [`work/reconstructions/main.argdown`](work/reconstructions/main.argdown) (map and all reconstructions). Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks. Isolated nodes are not shown. Click for the zoomable SVG.*
+*Argument map rendered from [`work/reconstructions/map.argdown`](work/reconstructions/map.argdown) (the map alone, without the reconstructions). Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks. Isolated nodes are not shown. Click for the zoomable SVG.*
 
 Results go to [`work/`](work/) as described under [Check the results](#7-check-the-results) below.
 
