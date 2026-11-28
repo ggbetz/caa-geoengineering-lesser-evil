@@ -1,0 +1,50 @@
+/*
+  Logical reconstruction: <Research First Argument>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Coarse-scale reconstruction with SMT formalization (key argument; M4).
+  Scheme: practical syllogism (means-end reasoning about preserving the deployment
+  option), in the spirit of Cicerone's separation of research from deployment.
+  The elaborated moratorium clause remains carried by <Research First Argument
+  Now> (research-first-argument-now.argdown).
+  Revision (M4): the former implicit premise "Should the scenario arise ..., we
+  should then be in a position to deploy geoengineering" was cut as irrelevant:
+  since the split (M3) the ought-premise does its work in <Research First Argument
+  Now>'s final inference, while this argument's conclusion [AFA8] is purely
+  descriptive and followed from the means-end premise alone.
+  Split (M3): this argument concludes in the intermediate conclusion [AFA8];
+  the step from [AFA8] to [AFA9] is reconstructed in <Research First Argument Now>.
+  The map edge <Research First Argument> +> <Research First Argument Now> is
+  grounded by the shared statement [AFA8] (no declared relation needed).
+  M5 revision (fine-scale batch 1): premise (1) expanded into the research-first
+  package — the means-end bridge plus (i) Cicerone's knowledge rationale, read as
+  the sufficiency claim that the fact that such research enhances knowledge
+  (weeding out bad and encouraging good proposals) is by itself a sufficient
+  reason to support it, and (ii) the separability claim that research and
+  publication can go on under a moratorium on testing or deployment.
+  Reason (undermine→attack reduction, [RECON-GROUNDING-RELATIONS]): the four §III
+  objections (<Knowledge Displacement Objection>, <Trivial Research Objection>,
+  <Morally Bad Projects Objection>, <Research-Deployment Line Blurred>) target
+  exactly these rationale components, which Cicerone asserts in the span
+  annotated as A-research-first; stating them in premise (1) lets each
+  objection's conclusion contradict this premise, so the four map attacks ground.
+  The inference to [AFA8] is unchanged: conjunction elimination on the package,
+  then contraposition of the means-end conjunct.
+*/
+
+<Research First Argument>
+
+(1) [Research-First Package]: We will be in a position to deploy geoengineering should the scenario arise only if serious scientific research on geoengineering options has been started soon and has yielded good, weeded-out concrete proposals; that such research enhances knowledge — helping to weed out bad proposals and to encourage good ones — is by itself a sufficient reason to support it; and geoengineering activities can be limited to scientific research in this way: research and peer-review publication can go on under a moratorium on testing or deploying geoengineering.  // span A-research-first; the knowledge-sufficiency conjunct (ks) is an implicit strengthening — Cicerone's third rationale read as backing the argument; the package makes the objections' targets explicit
+{
+  formula: "(and (=> d (and r g)) ks sep)"
+  declarations:
+    "(declare-const d Bool)": "we will be in a position to deploy geoengineering should the scenario arise"
+    "(declare-const r Bool)": "serious scientific research on geoengineering options has been started soon"
+    "(declare-const g Bool)": "the research has yielded good, weeded-out concrete proposals"
+    "(declare-const ks Bool)": "that serious scientific research on geoengineering options enhances knowledge — helping to weed out bad proposals and to encourage good ones — is by itself a sufficient reason to support it"
+    "(declare-const sep Bool)": "questions about research on geoengineering can be separated from those concerning deployment: research and publication can go on under a moratorium on testing or deploying geoengineering"
+}
+-- {"from": [1], "scheme": "Conjunction elimination and contraposition (means-end)"} --
+(2) [AFA8]: If we do not start serious scientific research on geoengineering options soon, we will not be in a position to deploy geoengineering should the scenario arise.
+{
+  formula: "(=> (not r) (not d))"
+}

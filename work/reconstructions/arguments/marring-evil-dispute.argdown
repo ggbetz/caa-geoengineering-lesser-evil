@@ -1,0 +1,58 @@
+/*
+  Logical reconstruction: <Marring Evil Dispute>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source spans: A-sophies-choice AND A-marring-dispute (Gardiner, Arming the
+  Future, §V.4, ll. 191–194). One reconstruction covers BOTH spans: the
+  Sophie's Choice tale and the two-attitudes dispute over her suicide, whose
+  second attitude is the one Gardiner sides with. Together they ground the map
+  claim [Marring Evil] (C-marring-evil-definition, l. 195), which the map uses
+  as a premise of <Marring Evils>; the declared relation +> [Marring Evil]
+  grounds that support edge.
+  Strengthenings flagged:
+  - Premise (4) is an implicit bridging premise (strengthening): Gardiner
+    reports the two attitudes and notes that the second "seems to be Sophie's
+    own", but does not flatly assert the general verdict; the reconstruction
+    makes the case-to-general step explicit so the inference fires.
+  - Premise (5) is a definitional bridge paraphrasing Gardiner's technical
+    proposal (l. 195: a negative moral evaluation licensed when the agent
+    justifiably chooses the lesser evil in a morally tragic situation) and his
+    report of the second camp ("those in the second say that there are").
+  - Premise (2)'s "defensible (perhaps even 'the best')" and "bears no
+    responsibility" are Gardiner's own qualifications of the second attitude,
+    here extracted as a separate premise.
+*/
+
+<Marring Evil Dispute> {implicit_premises: [4]}
+
+(1) In Sophie's Choice, Sophie, a mother put in a situation where she must choose between saving one of her children or submitting both to be killed by the Nazis, chose to save her son but relinquish her daughter — thereby choosing the lesser evil in a morally tragic situation.  // span A-sophies-choice
+{
+  formula: "tragicChoice"
+  declarations:
+    "(declare-const tragicChoice Bool)": "Sophie made a lesser-evil choice (saving her son, relinquishing her daughter) in a morally tragic forced situation"
+    "(declare-const justified Bool)": "Sophie's choice was justifiable: it was defensible, perhaps even the best decision in that terrible situation, and she bore no responsibility for being in it"
+    "(declare-const marred Bool)": "Sophie's life was irredeemably marred by the choice: she was right to think it carried negative moral baggage, was unable to come to terms with it, and ultimately killed herself"
+    "(declare-const marredGeneral Bool)": "a life can be irredeemably marred by justifiably choosing the lesser evil in a morally tragic situation"
+    "(declare-const marringEvils Bool)": "there are marring evils in the technical sense"
+}
+(2) Sophie's choice was justifiable: it was defensible — perhaps even "the best" decision in that terrible situation — and she bore no responsibility for being in the situation; others, not Sophie, are to blame.  // span A-marring-dispute
+{
+  formula: "justified"
+}
+(3) Nevertheless, Sophie was right to think that her choice carried negative moral baggage: though not to be blamed for the decision in the usual way, her life was irredeemably marred by it — she was unable to come to terms with the decision she made, and ultimately killed herself.  // span A-marring-dispute
+{
+  formula: "marred"
+}
+(4) The most plausible verdict on Sophie's case is the second attitude's: even a defensible (perhaps even "the best") decision in a terrible situation carries negative moral baggage that irredeemably mars the chooser's life — no one would want to be Sophie.  // implicit bridging premise (strengthening): Gardiner sides with the second attitude of the two-attitudes dispute // span A-marring-dispute
+{
+  formula: "(=> (and tragicChoice justified marred) marredGeneral)"
+}
+(5) If a life can be irredeemably marred by justifiably choosing the lesser evil in a morally tragic situation, then there are marring evils in the technical sense.  // definitional bridge paraphrasing Gardiner's technical proposal (l. 195) and the second camp's claim
+{
+  formula: "(=> marredGeneral marringEvils)"
+}
+-- {"from": [1,2,3,4,5], "scheme": "Generalization from a paradigm case (instance to general verdict)"} --
+(6) There are marring evils in this technical sense: a life can be irredeemably marred by justifiably choosing the lesser evil in a morally tragic situation.
+{
+  formula: "(and marringEvils marredGeneral)"
+}
+  +> [Marring Evil]  // grounds the map support edge: this argument establishes the claim node the map uses as a premise of <Marring Evils>

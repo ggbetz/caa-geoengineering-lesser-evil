@@ -1,0 +1,139 @@
+/*
+  Logical reconstruction: <Survival Argument Analogy>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-survival-analogy (Gardiner, Arming the Future, §V.3, corpus
+  ll. 183–187). The Survival Argument is quoted in the text as a block quote
+  (ll. 183–185) and is a structural twin of the Arm the Future Argument
+  (same lesser-evil plus preparation form); Gardiner's verdict (l. 187) is
+  that devoting ourselves to the survival strategy now is "not merely
+  unwarranted, but also an unacceptable evasion of moral responsibility",
+  that the Survival Argument "ignores this, and so is to be criticized", and
+  that "this suggests a general flaw in hypothetical lesser evil arguments,
+  and one that the Arm the Future Argument may share".
+  Premises (1)-(8) reconstruct the Survival Argument's own steps (quoted),
+  formalized so that its preparation step fires mechanically; the analogy
+  step (12)-(16) transfers the flaw to the AFA in Gardiner's HEDGED form.
+  Relation type (documented, per RFC 0002 Decision 2): the argument yields an
+  UNDERMINING attack on [AFA9]'s justification, not an assertoric attack on
+  the claim itself. [C-afa9] = map claim [AFA9] ("We need to start doing
+  serious research on geoengineering now.", formula "orn"). Gardiner's text
+  (corpus l. 187) hedges the analogy: the general flaw in hypothetical lesser
+  evil arguments is "one that the Arm the Future Argument may share". The
+  conclusion is correspondingly hedged — it does not contradict the practical
+  upshot of "we need to start ..." (no need-to-start vs. should-not-start
+  contradiction); instead it casts doubt on the warrant of that
+  recommendation: if the AFA may share the responsibility-evading flaw, the
+  justification for starting serious geoengineering research now may be
+  unsound. The inline attack -> [AFA9] is declared in this undercutting
+  sense (as in cost-comparison-irrelevant.argdown); the target formula is
+  quoted undeclared (as in moral-schizophrenia-objection.argdown) so the
+  relation is left machine-unchecked. The map edge is relabelled to the
+  undermining sense (`<_`), per RFC 0002 Decision 2.
+  Strengthenings flagged:
+  - Premise (2) asserts the emissions forecast outright; the Survival
+    Argument states it only as a conditional antecedent ("if very substantial
+    progress ... is not made soon"). Needed for the anticipation the
+    preparation step responds to.
+  - Premise (9) makes the self-causedness of the anticipated emergency
+    explicit; the text leaves it implicit in "an unacceptable evasion of
+    moral responsibility" (responsibility for bringing the emergency about).
+  - Premises (4), (7), (10), (14) and (15) are implicit bridging premises
+    not stated as such ((4) and (7) quote the Survival Argument's own
+    "therefore" moves; (14) is the classification of the AFA as a structural
+    twin; (15) states the hedged parity principle — Gardiner's "may share"
+    (l. 187) — whose assertoric hardening (former premises (14)-(15) and the
+    assertoric conclusion "We should not start doing geoengineering research
+    now.") has been removed per RFC 0002 Decision 2).
+  Grounding: the map attack -> [AFA9] is grounded by the declared inline
+  attack below (undercutting sense; see Relation type above).
+*/
+
+<Survival Argument Analogy> {implicit_premises: [2, 4, 7, 9, 10, 14, 15]}
+
+(1) If very substantial progress on emissions reduction is not made soon, then the world may plunge into chaos because of catastrophic climate change, and my family may face a forced choice between starvation and fighting for its own survival — two bad options, of which fighting for survival is less bad.  // span A-survival-analogy, ll. 183–185 (block quote, lesser-evil steps)
+{
+  formula: "(=> sNotSoon sMayFace)"
+  declarations:
+    "(declare-const sNotSoon Bool)": "very substantial progress on emissions reduction will not be made soon"
+    "(declare-const sMayFace Bool)": "the world may plunge into chaos because of catastrophic climate change, and my family may face a forced choice between starvation and fighting for its own survival — two bad options, of which fighting is less bad"
+    "(declare-const sShouldFight Bool)": "if we are forced to choose, we should choose fighting for survival"
+}
+(2) Very substantial progress on emissions reduction will not be made soon.  // implicit bridging premise (strengthening): the Survival Argument states this only as a conditional antecedent (see comment block)
+{
+  formula: "sNotSoon"
+}
+-- {"from": [1,2], "scheme": "Modus ponens (forecast)"} --
+(3) The world may plunge into chaos because of catastrophic climate change, and my family may face a forced choice between starvation and fighting for its own survival — two bad options, of which fighting for survival is less bad.
+{
+  formula: "sMayFace"
+}
+(4) If a family may face a forced choice between two bad options of which one is less bad, then, if it is forced to choose, it should choose the less bad one — fighting for survival.  // implicit bridging premise (strengthening): the lesser-evil principle behind the quoted "therefore"
+{
+  formula: "(=> sMayFace sShouldFight)"
+}
+-- {"from": [3,4], "scheme": "Modus ponens (lesser-evil principle)"} --
+(5) If we are forced to choose, we should choose fighting for survival.
+{
+  formula: "sShouldFight"
+}
+(6) If we do not begin serious preparations for fighting for survival now, then we will not be in a position to choose that option should the circumstance arise.  // span A-survival-analogy, ll. 183–185 (block quote, preparation step)
+{
+  formula: "sPrep"
+  declarations:
+    "(declare-const sPrep Bool)": "we will be in a position to choose fighting for survival should the circumstance arise only if we begin serious preparations for fighting for survival now"
+    "(declare-const sPrepNow Bool)": "my family needs to commence serious preparations for fighting for survival now"
+}
+(7) If we should choose fighting for survival if forced, and we will be in a position to choose it only if serious preparations have been begun now, then my family needs to commence serious preparations for fighting for survival now.  // implicit bridging premise (strengthening): ought-implies-means, the quoted "Therefore" of the Survival Argument
+{
+  formula: "(=> (and sShouldFight sPrep) sPrepNow)"
+}
+-- {"from": [5,6,7], "scheme": "Practical syllogism (means-end)"} --
+(8) My family needs to commence serious preparations for fighting for survival now (arming ourselves, building fortified camps, withdrawing our children from school to train them in wilderness survival and combat).
+{
+  formula: "sPrepNow"
+}
+(9) The emergency the Survival Argument anticipates — the plunge into climate chaos — would be brought about by our own moral failure (the failure to reduce emissions).  // implicit bridging premise (strengthening): implicit in "an unacceptable evasion of moral responsibility" (see comment block)
+{
+  formula: "sSelfCaused"
+  declarations:
+    "(declare-const sSelfCaused Bool)": "the emergency the Survival Argument anticipates would be brought about by our own moral failure"
+    "(declare-const sEvasion Bool)": "devoting ourselves to the survival strategy now is an unacceptable evasion of moral responsibility"
+}
+(10) If an argument recommends commencing preparations now for an emergency that would be brought about by one's own moral failure, then devoting oneself to that strategy now is not merely unwarranted but an unacceptable evasion of moral responsibility.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and sPrepNow sSelfCaused) sEvasion)"
+}
+-- {"from": [8,9,10], "scheme": "Modus ponens (evasion of responsibility)"} --
+(11) Devoting ourselves to the survival strategy at this point in time is an unacceptable evasion of moral responsibility: the Survival Argument — with its focus on the lesser evil — ignores this, and so is to be criticized.
+{
+  formula: "sEvasion"
+}
+(12) If focusing on the lesser evil while evading responsibility for bringing the anticipated emergency about is an unacceptable evasion of moral responsibility, then this flaw — focusing on the lesser evil while evading responsibility for bringing the emergency about — is a general flaw in hypothetical lesser evil arguments.  // span A-survival-analogy, l. 187 ("This suggests a general flaw in hypothetical lesser evil arguments")
+{
+  formula: "(=> sEvasion flawGeneral)"
+  declarations:
+    "(declare-const flawGeneral Bool)": "focusing on the lesser evil while evading responsibility for bringing the anticipated emergency about is a general flaw in hypothetical lesser evil arguments"
+}
+-- {"from": [11,12], "scheme": "Generalization (instance to class)"} --
+(13) Focusing on the lesser evil while evading responsibility for bringing the anticipated emergency about is a general flaw in hypothetical lesser evil arguments.
+{
+  formula: "flawGeneral"
+}
+(14) The Arm the Future Argument is a hypothetical lesser evil argument of the same form as the Survival Argument: it anticipates a climate emergency brought about by our own failure to mitigate, and recommends that we start doing serious geoengineering research now.  // implicit bridging premise (strengthening): the structural-twin classification behind the analogy; see comment block
+{
+  formula: "afaSameForm"
+  declarations:
+    "(declare-const afaSameForm Bool)": "the AFA is a hypothetical lesser evil argument of the same form: it anticipates a self-caused climate emergency and recommends starting serious geoengineering research now"
+    "(declare-const afaMayShare Bool)": "the general flaw — evading responsibility for bringing the anticipated emergency about — is one that the Arm the Future Argument may share"
+}
+(15) If a hypothetical lesser evil argument of the same form as the Survival Argument has the general flaw — its recommendation evading responsibility for bringing the anticipated emergency about — then that flaw is one that the AFA may share.  // implicit bridging premise (strengthening): the HEDGED parity principle; Gardiner's verdict is "one that the Arm the Future Argument may share" (corpus l.187) — the former assertoric hardening ("we should not start doing geoengineering research now") is removed per RFC 0002 Decision 2
+{
+  formula: "(=> (and flawGeneral afaSameForm) afaMayShare)"
+}
+-- {"from": [13,14,15], "scheme": "Parity of reasoning (hedged analogy)"} --
+(16) The general flaw in hypothetical lesser evil arguments — evading responsibility for bringing the anticipated emergency about — is one that the Arm the Future Argument may share.
+{
+  formula: "afaMayShare"
+}
+  -> [AFA9]
+  {formula: "orn"}  // grounds the map attack edge; Nature of the attack: UNDERMINING, not contradiction (RFC 0002 Decision 2) — the hedged conclusion casts doubt on the justification of the recommendation "we need to start ... now" ([AFA9]), not on the claim itself; target formula quoted undeclared (see comment block)

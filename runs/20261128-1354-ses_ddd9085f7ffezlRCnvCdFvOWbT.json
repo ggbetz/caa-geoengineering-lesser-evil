@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "ses_ddd9085f7ffezlRCnvCdFvOWbT",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.2",
+    "commit": "f542376",
+    "dirty": false
+  },
+  "client": "run",
+  "label": null,
+  "started": "2026-11-28T13:54:20Z",
+  "ended": "2026-11-28T13:54:32Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_ddd9085f7ffezlRCnvCdFvOWbT",
+      "parent": null,
+      "role": "project-manager",
+      "title": "Corpus argumentation analysis run",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:54:20Z",
+      "ended": "2026-11-28T13:54:32Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 4,
+          "tokens": {
+            "input": 24220,
+            "output": 506,
+            "reasoning": 439,
+            "cache_read": 32640,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 4,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

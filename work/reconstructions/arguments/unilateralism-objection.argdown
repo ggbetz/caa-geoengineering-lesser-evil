@@ -1,0 +1,48 @@
+/*
+  Logical reconstruction: <Unilateralism Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Grounded in span A-unilateralism (Gardiner §III, arming-the-future).
+  Premise (1) is corpus-stated; premises (2) and (3) are implicit bridging premises
+  added as strengthenings to reach validity and to connect to Gardiner's §III verdict
+  ("evil in the modest sense"), a mild strengthening over the bare negation of
+  administrative simplicity.
+  Granularity and split: the former conjunctive conclusion "(and (not (adminSimple am))
+  (reasonToAvoid am))" was split — the "Not administratively simple" verdict
+  (main conclusion, (3)) and the §III "evil in the modest sense" verdict. The
+  relevance check then showed the two verdicts are two arguments with different
+  conclusions — the attack branch does not feed the evil verdict — so the
+  evil-verdict branch moved to <Unilateralism Evil Verdict> (new file). Mapper:
+  split the map node after [Not Administratively Simple] (attack edge stays
+  here) and re-point the support edge to the new node.
+*/
+
+<Unilateralism Objection>
+{
+  implicit_premises: [2]
+}
+
+(1) "Unilateral deployment of albedo modification would provoke international debate about which kind of geoengineering should be pursued, and to what extent, raise major issues of liability, and risk serious social, economic, political and military conflict: major countries will not happily stand aside while a single power or corporation modifies the climate without their input and oversight, given that the effects of geoengineering are likely to vary across different countries and regions."
+{
+  formula: "(conflictProne am)"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis"
+    "(declare-const am Option)": "albedo modification (geoengineering by sulphur insertion into the stratosphere)"
+    "(declare-fun conflictProne (Option) Bool)": "unilateral deployment of the option would provoke international debate, liability issues and serious social, economic, political and military conflict"
+}
+(2) // implicit bridging premise (strengthening)
+    "An intervention whose unilateral deployment would provoke serious international conflict is not administratively simple to deploy: international agreement is absolutely necessary for it if such conflict is to be avoided."
+{
+  formula: "(forall ((o Option)) (=> (conflictProne o) (not (adminSimple o))))"
+  declarations:
+    "(declare-fun adminSimple (Option) Bool)": "the option is administratively simple to deploy (possible without international agreement)"
+}
+-- {"from": [1,2], "scheme": "Universal instantiation with conjunction"} --
+(3) [Not Administratively Simple]: "Albedo modification is not administratively simple to deploy: the claim that it is — that major countries will happily stand aside while a single power or corporation modifies the climate without their input and oversight — is morally and politically naïve."
+{
+  formula: "(not (adminSimple am))"
+}
+  -> [Administratively Simple]
+  {
+    formula: "(adminSimple am)"
+  }
+  // grounds the map attack edge

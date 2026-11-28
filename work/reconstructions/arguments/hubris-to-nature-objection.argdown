@@ -1,0 +1,57 @@
+/*
+  Logical reconstruction: <Hubris to Nature Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Grounded in span A-hubris-nature (Gardiner §III, arming-the-future).
+  This is a concessive "even if" argument (Gardiner's own framing): premise (1)
+  grants — for the sake of argument — the conclusion of the <Cost-Effectiveness
+  Argument> ("mostCE am"), a strengthening stated in the Cost-Effectiveness span,
+  in order to attack its bridging premise [Bridging Less Bad].
+  Premise (3) is an implicit bridging premise added as a strengthening to reach
+  validity and to connect to Gardiner's §III verdict ("evil in the modest sense").
+  Granularity and split: the former conjunctive conclusion "(and (mostCE am)
+  (not (lessBad am)) (reasonToAvoid am))" was split — the "Not the less bad
+  option" verdict (main conclusion, (5)) and the §III "evil in the modest sense"
+  verdict. The relevance check then showed the two verdicts are two arguments
+  with different conclusions — the attack branch does not feed the evil verdict —
+  so the evil-verdict branch moved to <Hubris to Nature Evil Verdict> (new
+  file). Mapper: split the map node after [Not the Less Bad Option] (attack edge
+  stays here) and re-point the support edge to the new node.
+*/
+
+<Hubris to Nature Objection>
+{
+  implicit_premises: [3]
+}
+
+(1) // Concession premise (NOT implicit — the granted claim is stated in the corpus, in the Cost-Effectiveness span)
+    "For the sake of argument: geoengineering is the most cost-effective solution to the climate crisis."
+{
+  formula: "(mostCE am)"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis"
+    "(declare-const am Option)": "albedo modification (geoengineering by sulphur insertion into the stratosphere)"
+    "(declare-fun mostCE (Option) Bool)": "the option is the most cost-effective solution to the climate crisis"
+}
+(2) "The cost-effectiveness case ignores important issues about the human relationship to nature — in a wider context of escalating species extinction, rampant deforestation, dramatic population increases, and so on — and it is cavalier to assume that the only issue that arises with climate change is whether to employ a 'quick' and 'cheap' technological fix: adopting a geoengineering 'solution' might turn out to be worse for humanity in the long run than the problem it is supposed to solve, encouraging yet more risky interventions in, and further domination of, nature."
+{
+  formula: "(dominatesNature am)"
+  declarations:
+    "(declare-fun dominatesNature (Option) Bool)": "adopting the option expresses risky interventions in, and further domination of, nature, and might be worse for humanity in the long run than the problem it is supposed to solve"
+}
+(3) // implicit bridging premise (strengthening)
+    "An option that expresses further domination of nature, and might be worse for humanity in the long run than the problem it is supposed to solve, is not the less bad option among the options for addressing the climate crisis, however cost-effective it may be."
+{
+  formula: "(forall ((o Option)) (=> (dominatesNature o) (not (lessBad o))))"
+  declarations:
+    "(declare-fun lessBad (Option) Bool)": "the option is the less bad option among the options for addressing the climate crisis"
+}
+-- {"from": [1,2,3], "scheme": "Universal instantiation with conjunction"} --
+(5) [Not the Less Bad Option]: "Geoengineering, though the most cost-effective solution to the climate crisis, is not the less bad option among the options for addressing the climate crisis: it expresses further domination of nature and might be worse for humanity in the long run than the problem it is supposed to solve."
+{
+  formula: "(and (mostCE am) (not (lessBad am)))"
+}
+  -> [Bridging Less Bad]
+  {
+    formula: "(forall ((o Option)) (=> (mostCE o) (lessBad o)))"
+  }
+  // grounds the map attack edge; holds because the statement conjoins mostCE(am) with not lessBad(am)

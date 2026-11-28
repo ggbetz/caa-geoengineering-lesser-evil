@@ -1,0 +1,124 @@
+/*
+  Logical reconstruction: <Arm the Future Argument Research>, part 2.
+  Owned by: reconstructor. Included from main.argdown.
+  Serial tail of the split (Milestone R1) of Gardiner's basic argument
+  (§IV.1): from the part-1 conclusion [AFA7] (the lesser-evil conditional,
+  reconstructed in arm-the-future-argument.argdown) via the rational-
+  preparation bridge and [AFA8] to the AFA's actual conclusion [AFA9].
+  This part also carries the forced-choice forecast ([AFA2]-[AFA4] → we may
+  face the forced choice): it is reconstructed here because it does inferential
+  work only in this tail — [AFA7]'s antecedent is hypothetical, so the
+  forecast is idle for part 1's conclusion but fires the preparation bridge.
+  Strengthenings/clarifications (implicit premises and readings not stated as
+  such by Gardiner):
+  - (4) reads the AFA2-AFA3 forecast ("little progress", "little reason to
+    think this will change") as the outright claim that substantial progress
+    will not be made soon — the strengthening needed to fire [AFA5]'s
+    antecedent. Uncertain: AFA3 is weaker than (4) warrants.
+  - (6) drops the epistemic "may" of [AFA5] into the intermediate conclusion
+    (6); the modality is carried by "may face", not by the conditional.
+  - (8) is the means-end bridge (rational preparation) from the conditional
+    duty to a duty to prepare.
+  - (12) ties "started soon" to "starting now" and carries the
+    ought-implies-means bridge to the conclusion (cf. <Research First Argument
+    Now>, premise (5)); (13) is the stated conclusion [AFA9], not a premise.
+  Provenance: statement labels follow the corpus; numbering is file-local.
+*/
+
+<Arm the Future Argument Research>
+{
+  implicit_premises: [3, 8, 12]
+}
+
+(1) [AFA2]: In the last fifteen years or so, there has been little progress on reducing emissions.
+{
+  formula: "littleP"
+  declarations:
+    "(declare-const littleP Bool)": "in the last fifteen years or so, there has been little progress on reducing emissions"
+    "(declare-const noChange Bool)": "there is little reason to think that progress on reducing emissions will change in the near future"
+    "(declare-const notSoon Bool)": "very substantial progress on emissions reduction will not be made soon"
+}
+(2) [AFA3]: There is little reason to think that progress on reducing emissions will change in the near future.
+{
+  formula: "noChange"
+}
+(3) If there has been little progress on reducing emissions and there is little reason to think that progress on reducing emissions will change in the near future, then very substantial progress on emissions reduction will not be made soon.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and littleP noChange) notSoon)"
+}
+-- {"from": [1,2,3], "scheme": "Forecast (modus ponens)"} --
+(4) Very substantial progress on emissions reduction will not be made soon.
+{
+  formula: "notSoon"
+}
+(5) [AFA4]: If very substantial progress on emissions reduction is not made soon, we may face a forced choice between living with the catastrophic impacts of climate change and geoengineering.
+{
+  formula: "(=> notSoon mayFace)"
+  declarations:
+    "(declare-const mayFace Bool)": "we may at some point face a forced choice between living with the catastrophic impacts of climate change and geoengineering"
+}
+-- {"from": [4,5], "scheme": "Modus ponens"} --
+(6) We may at some point face a forced choice between living with the catastrophic impacts of climate change and geoengineering.
+{
+  formula: "mayFace"
+}
+(7) [AFA7]: If we are forced to choose, we should choose geoengineering.
+{
+  formula: "(=> (forced geo cat) (shouldChoose geo))"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis at the relevant future decision point"
+    "(declare-const cat Option)": "allowing the catastrophic impacts of climate change to occur"
+    "(declare-const geo Option)": "engaging in geoengineering (the Core Proposal)"
+    "(declare-fun forced (Option Option) Bool)": "we face a forced choice between the first and the second option"
+    "(declare-fun shouldChoose (Option) Bool)": "we should choose the option"
+}
+(8) If we may face a forced choice in which we should choose geoengineering, we should be in a position to deploy geoengineering should that situation arise.  // implicit bridging premise (strengthening): rational preparation
+{
+  formula: "(=> (and mayFace (=> (forced geo cat) (shouldChoose geo))) opos)"
+  declarations:
+    "(declare-const opos Bool)": "we should be in a position to deploy geoengineering should the scenario arise"
+}
+-- {"from": [6,7,8], "scheme": "Practical syllogism (preparation)"} --
+(9) We should be in a position to deploy geoengineering should the scenario arise.
+{
+  formula: "opos"
+}
+(10) [AFA8]: If we do not start serious scientific research on geoengineering options soon, we will not be in a position to deploy geoengineering should the scenario arise.
+{
+  formula: "(=> (not r) (not d))"
+  declarations:
+    "(declare-const r Bool)": "serious scientific research on geoengineering options has been started soon"
+    "(declare-const d Bool)": "we will be in a position to deploy geoengineering should the scenario arise"
+}
+(11) Serious scientific research on geoengineering options will have been started soon only if we start serious scientific research on geoengineering options now.  // implicit bridging premise (strengthening): temporal bridge from "started soon" to "starting now" (cf. <Research First Argument Now>, premise (5))
+{
+  formula: "(=> r rn)"
+  declarations:
+    "(declare-const rn Bool)": "we start serious scientific research on geoengineering options now"
+}
+(12) If we should be in a position to deploy geoengineering should the scenario arise, and we will be in that position only if serious scientific research on geoengineering options has been started soon, and it will have been started soon only if we start serious scientific research on geoengineering options now, then we need to start doing serious research on geoengineering now.  // implicit bridging premise (strengthening): ought-implies-means
+{
+  formula: "(=> (and opos (=> (not r) (not d)) (=> r rn)) orn)"
+  declarations:
+    "(declare-const orn Bool)": "we need to start doing serious research on geoengineering now"
+}
+-- {"from": [10,9,11,12], "scheme": "Practical syllogism (means-end)"} --
+(13) [AFA9]: We need to start doing serious research on geoengineering now.
+{
+  formula: "orn"
+}
+
+// Standing assumptions of the AFA's practical upshot (implicit — the AFA does
+// not state them; they are what <Additional Liabilities Objection> and <Moral
+// Schizophrenia Objection> attack). They are deliberately NOT premises of the
+// inference above: there they would be idle (the chain to [AFA9] does not use
+// them), and Gardiner's AFA does not say that research alone is called for —
+// that is precisely what the objections deny. CHOICE (per guidelines): since
+// the checker's argument-file grammar does not admit top-level statement
+// definitions below the structure, the assumptions live in the objection files
+// as defined inline attack targets — [Research Suffices] (formula "(and orn
+// ornSuffices)") in additional-liabilities-objection.argdown and [Research
+// Alone Required] (formula "(and orn ornAlone)") in
+// moral-schizophrenia-objection.argdown — each combining this argument's own
+// conclusion [AFA9] with the unstated sufficiency/alone clause. The map attack
+// edges are retargeted to those assumption claims accordingly.

@@ -1,19 +1,617 @@
 /*
-  Argument map: central claims, argument gists, dialectical structure.
+  Argument map: claims, argument gists, dialectical structure.
   Owned by: mapper. Included from main.argdown.
   Reference example: method/examples/censorship/reconstructions/map.argdown
+  Conjunct reading: each §III "Not ..." objection claim carries the conjunctive
+  tail "... and is something we have serious reason to avoid: an evil in the
+  modest sense"; that conjunct, not a separate edge, is what bears on
+  [Geoengineering an Evil in the Modest Sense].
 */
 
 /*******************************/
 /***      Central Claims     ***/
 /*******************************/
 
-[Stub]: This map has not been initialized yet — replace this placeholder with the project's central claims, argument gists, and argument map, following method/examples/censorship/reconstructions/map.argdown. {isInMap: false}
+[AFA1]: Reducing global emissions is by far the best way to address climate change.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa1"
+}
+
+[AFA2]: In the last fifteen years or so, there has been little progress on reducing emissions.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa2"
+}
+
+[AFA3]: There is little reason to think that progress on reducing emissions will change in the near future.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa3"
+}
+
+[AFA4]: If very substantial progress on emissions reduction is not made soon, we may face a forced choice between living with the catastrophic impacts of climate change and geoengineering.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa4"
+}
+
+[AFA5]: Both of these options are bad.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa5"
+}
+
+[AFA6]: Geoengineering is less bad.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa6"
+}
+
+[AFA7]: If we are forced to choose, we should choose geoengineering.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa7"
+}
+
+[AFA8]: If we do not start serious scientific research on geoengineering options soon, we will not be in a position to deploy geoengineering should the scenario arise.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa8"
+}
+
+[AFA9]: We need to start doing serious research on geoengineering now.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa9"
+}
+
+[Geoengineering an Evil in the Modest Sense]: Deliberate albedo modification is an evil in the modest sense: something we have serious reason to avoid.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-evil-modest-sense"
+}
+
+[Stronger Arguments Needed]: Stronger arguments are needed for substantial investment in geoengineering research, and a more robust account of the conditions under which deployment would be considered is necessary.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-stronger-arguments-needed"
+}
+
+[AFA Underdetermined]: As it stands, the AFA is seriously underdetermined.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa-underdetermined"
+}
+
+// --- Keith M5 claims ---
+[Moderate Response Confidence]: The existence of a fallback strategy permits more confidence in adopting a moderate response to the climate problem.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-moderate-response-confidence"
+}
+
+[Low Cost Relative to Abatement]: For some methods, particularly albedo modification, the costs are very low compared to emissions abatement.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-com-low-cost"
+}
+
+[Novel Risks Resist Quantification]: The risks posed by geoengineering are too novel for quantitative risk assessment.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-novel-risk-unquantifiable"
+}
+
+[Unilateral Implementability]: Unlike other responses to climate change, such as abatement or adaptation, geoengineering could be implemented by one or a few countries acting alone.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-unilateral-implementability"
+}
+
+[Geoengineering Simplifies Politics]: As Schelling argues, geoengineering might simplify the politics of responding to climate change.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-schelling-simplify"
+}
+
+[Ethics Gap]: Discussion of the advisability of geoengineering has been almost exclusively limited to natural-science considerations, and serious ethical arguments about geoengineering are almost nonexistent.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-ethics-gap"
+}
+
+[Absence of Debate]: The disappearance of geoengineering signals a lamentable absence of debate about deliberate large-scale intervention, not a rejection of such intervention.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-debate-absence"
+}
+
+[Great Caution Warranted]: Although the need for improved environmental problem solving is undeniable, great caution is warranted about deliberate planetary intervention.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "C-caution-verdict"
+}
 
 /*******************************/
 /***     Argument Gists      ***/
 /*******************************/
 
+<Arm the Future Argument>: Because reducing emissions is by far the best response but is making little progress (AFA1-AFA3), so that we may face a forced choice between catastrophe and geoengineering (AFA4-AFA5), and geoengineering is the less bad option (AFA6), we should choose geoengineering if forced (AFA7).
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-afa-surface-appeal"
+}
+
+<Arm the Future Argument Research>: Because we may face a forced choice between catastrophe and geoengineering, and because if forced we should choose geoengineering, we should be in a position to deploy should the scenario arise — so start serious research now.
+
+// unreconstructed (no argument file yet): background claim-level edge;
+// relations unchecked by validation.
+<Emergency Arguments Manipulable>: Because the emergency parameters can be manipulated to make the forced choice seem present, the AFA's conclusion faces substantial obstacles.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-emergency-manipulation"
+}
+
+<Cost-Effectiveness Argument>: Because albedo modification is relatively cheap and administratively simple, geoengineering is the most cost-effective — and less bad — option among those addressing the climate crisis.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-cost-effectiveness"
+}
+
+<Marginal Cost Comparison>: Because the marginal cost of albedo modification is roughly scale-independent while abatement costs are steep, comparing costs per tonne of carbon is legitimate.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "A-com-marginal-cost"
+}
+  <- <Cost Comparison Irrelevant>
+
+<Ocean Acidification Objection>: Because albedo modification does not remove emissions from the atmosphere but allows their accumulation to continue, leaving ocean acidification and other non-CO2 effects untouched, it is not the most cost-effective solution to the climate crisis despite being cheap and administratively simple.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-acidification-objection"
+}
+
+// split after [Not the Cheap Solution] (M7): the §III evil-verdict branch moved
+// to its own node; the attack edge stays with the objection.
+<Ocean Acidification Evil Verdict>: Because albedo modification leaves some important effects of CO2 emissions, such as ocean acidification, untouched, it is an evil in the modest sense — something we have serious reason to avoid.
+
+<Price of the Knife Objection>: Because the claim that albedo modification is cheap counts only the costs of delivering sulphur into the stratosphere and appears simply to assume that it will have no expensive side-effects, albedo modification is not relatively cheap once its full costs are counted.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-price-of-knife"
+}
+
+// split after [Not Relatively Cheap] (M7): the §III evil-verdict branch moved
+// to its own node; the attack edge stays with the objection.
+<Price of the Knife Evil Verdict>: Because the case for the cheapness of albedo modification simply assumes away its expensive side-effects — the central reason many people have for rejecting geoengineering proposals — it is an evil in the modest sense — something we have serious reason to avoid.
+
+<Unilateralism Objection>: Because assuming unilateral deployment to be administratively simple ignores the international debate, liability issues and risk of serious social, economic, political and military conflict that it would provoke, albedo modification is not administratively simple.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-unilateralism"
+}
+
+// split after [Not Administratively Simple] (M7): the §III evil-verdict branch
+// moved to its own node; the attack edge stays with the objection.
+<Unilateralism Evil Verdict>: Because unilateral deployment of albedo modification would provoke international debate, major liability issues and the risk of serious social, economic, political and military conflict, it is an evil in the modest sense — something we have serious reason to avoid.
+
+<Hubris to Nature Objection>: Because the cost-effectiveness case ignores important issues about the human relationship to nature and expresses a further domination of nature, geoengineering is not the less bad option, however cost-effective it may be.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-hubris-nature"
+}
+
+// split after [Not the Less Bad Option] (M7): the §III evil-verdict branch
+// moved to its own node; the attack edge stays with the objection. Serial:
+// the evil verdict takes the not-less-bad verdict as its premise, in the
+// concession pattern documented in its file (hubris-to-nature-evil-verdict.argdown).
+<Hubris to Nature Evil Verdict>: Because geoengineering is not the less bad option among the options for addressing the climate crisis, it is an evil in the modest sense — something we have serious reason to avoid.
+
+<Research First Argument>: Because we should be able to deploy should the forced-choice scenario arise, and only good proposals will do, serious research must begin soon — without committing us to deployment.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-research-first"
+}
+
+<Knowledge Displacement Objection>: Because enhancing knowledge is not by itself a reason to fund a particular research project, and some rationale is needed for displacing other aims, research on geoengineering is not justified by knowledge alone.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-knowledge-displacement"
+}
+
+<Trivial Research Objection>: Because some kinds of knowledge-enhancement are trivial, research on geoengineering is not justified merely as knowledge-enhancement.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-trivial-research"
+}
+
+<Morally Bad Projects Objection>: Because there are morally bad research projects, and resources could serve better aims such as green technology, geoengineering research is not justified merely as research.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-morally-bad-projects"
+}
+
+<Research-Deployment Line Blurred>: Because geoengineering activities cannot clearly be limited to scientific research (institutional momentum, rogue actors, unresolved governance), the research/deployment separation assumed by the Research First Argument does not hold.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-research-deployment-blur"
+}
+
+<Which Nightmare Objection>: Because the nightmare scenario may not be the relevant emergency, and its likelihood and salience are unclear, the AFA's forced-choice premise is not established.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-nightmare-questions"
+}
+
+<Self-Fulfilling Prophecy Objection>: Because pursuing geoengineering research may itself encourage political inertia and help bring on the nightmare scenario, we should not start doing geoengineering research now.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-self-fulfilling-prophecy"
+}
+
+<Other Options Objection>: Because anticipating an emergency lets us prevent it (for example through cheap alternative energy) or prepare non-geoengineering aids for future people, the catastrophic impacts and geoengineering may not be the only options between which we would be forced to choose.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-prevent-emergency"
+      - "A-other-options"
+}
+
+<Additional Liabilities Objection>: Because the deployment decision would fall to future generations, the crisis would be brought about by the current generation's own moral failure, so we owe far more than research (compensation, a safety net, riskier interventions).
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-additional-liabilities"
+      - "A-remedies-owed"
+}
+
+<Profound Skepticism Objection>: Because the profound political skepticism behind a research-only policy is unjustified, there is little reason to think that emission reductions cannot be achieved, contrary to the AFA's premise about future progress.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-profound-skepticism"
+}
+
+<Moral Schizophrenia Objection>: Because demanding the lesser evil for future people while refusing all prior moral demands to them is a form of moral schizophrenia, we should not simply start doing geoengineering research now and nothing else.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-moral-schizophrenia"
+}
+
+<Opacity>: Because lesser evil arguments in abstract form are inscrutable, with options underdescribed and rankings unsupported, we cannot tell whether geoengineering is the less bad option.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-opacity"
+}
+
+<Denial>: Because the Kantian refusal to choose a lesser evil under any circumstances may not be irrational, and similar attitudes seem plausible in other cases, we should not accept that we should choose geoengineering if forced.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-denial"
+}
+
+<The Unthinkable>: Because some evils may be unthinkable even if lesser, and planning for a self-caused nightmare may itself be dishonourable, we should not accept that we should choose geoengineering if forced.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-unthinkable"
+}
+
+<Survival Argument Analogy>: Because focusing on the lesser evil while evading responsibility for bringing the anticipated emergency about is a general flaw in hypothetical lesser evil arguments, and the AFA is of the same form as the Survival Argument for family armament, this flaw is one that the Arm the Future Argument may share — casting doubt on the justification for starting serious geoengineering research now.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-survival-analogy"
+}
+
+<Marring Evil Dispute>: Because Sophie's justifiably chosen lesser evil irredeemably marred her life, there are marring evils in the technical sense.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-sophies-choice"
+      - "A-marring-dispute"
+}
+
+<Inflicting Marring Objection>: Because putting someone in a marring situation is a special kind of moral wrong that we have much stronger reason to avoid, and unnecessarily inflicting a marring choice on others is itself an evil that blights our lives, we should not accept that we should choose geoengineering if forced.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-inflicting-marring"
+}
+
+<Climate Marring Objection>: Because our inaction on climate change inflicts marring choices on others and may itself be a blighting evil, and the nightmare scenario of the AFA would result from our own serious moral wrong, we should not accept that we should choose geoengineering if forced.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-climate-marring"
+}
+
+<Tarnishing Choice Objection>: Because choosing geoengineering would show something bad about the choosers and might reveal moral corruption, it would tarnish the choosers: it would be a tarnishing, even blighting, evil; so we should not accept that we should choose geoengineering if forced.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-tarnishing-choice"
+}
+
+<Marring Deployers Objection>: Because when we choose geoengineering in the forced choice innocents are harmed through our agency, choosing it would be a marring evil in the technical sense — something the choosers find hard to live with; so we should not accept that we should choose geoengineering if forced.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-marring-deployers"
+}
+
+<Fouled Nest Objection>: Because the decision to geoengineer would cross a new threshold on the spectrum of environmental recklessness and make it a sad and shameful day in the life of humanity, choosing it would be a marring evil in the technical sense; so we should not accept that we should choose geoengineering if forced.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-fouled-nest"
+}
+
+[Marring Evil]: A marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-marring-evil-definition"
+}
+
+<Hubris and Blindness Objection>: Because climate scientists argue that geoengineering expresses hubris and arrogance towards nature, geoengineering is an evil in the modest sense.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-hubris"
+}
+
+// --- Keith M5 argument gists ---
+<Fallback Strategy Argument>: Because the marginal costs of albedo modification remain roughly constant as mitigation deepens while abatement costs rise steeply, geoengineering can be incorporated into integrated assessment as a fallback strategy that permits a moderate response to the climate problem.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "A-fallback-strategy"
+}
+
+<Cost Comparison Irrelevant>: Because the cost-of-mitigation comparison in principle omits the social and political costs that dominate real abatement decisions, the comparison between geoengineering and abatement costs is largely irrelevant to real decisions about abatement.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "A-com-irrelevance-caveat"
+}
+
+<Security and Liability Concerns>: Because some geoengineering schemes raise direct security concerns and issues of sovereignty and liability, their implementation would create significant political tension.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "A-unilateral-concerns"
+}
+
+<Moral Hazard Objection>: Because the availability of geoengineering as an alternative may reduce the incentive to mitigate, geoengineering may weaken the will to pursue abatement.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "A-moral-hazard"
+}
+
+<Pragmatic Ethical Objections>: Because geoengineering raises the slippery-slope concern that deployment would spread beyond its intended use, treats climate problems as a merely technical fix, and would intervene despite unpredictable effects, pragmatic ethical considerations count against geoengineering.
+{
+  annotation_ids:
+    work/annotations/keith_geoengineering.yml:
+      - "A-pragmatic-objections"
+}
+
+<Symptom-Treating Objection>: Because pursuing geoengineering represents a kind of blindness that treats symptoms rather than causes, like weaning the addict with methadone while keeping the addiction, geoengineering is an evil in the modest sense.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "A-symptom-treating"
+}
+
 /*******************************/
 /***      Argument Map       ***/
 /*******************************/
+
+[AFA9]
+  <+ <Arm the Future Argument Research>
+    <+ <Arm the Future Argument>
+  <+ <Research First Argument Now>
+    <+ <Research First Argument>
+      <- <Knowledge Displacement Objection>
+      <- <Trivial Research Objection>
+      <- <Morally Bad Projects Objection>
+      <- <Research-Deployment Line Blurred>
+  <- <Self-Fulfilling Prophecy Objection>
+  // RFC 0002 Decision 2: undermining attack on [AFA9]'s justification, not an
+  // assertoric attack on the claim — the hedged conclusion of the
+  // reconstruction (survival-argument-analogy.argdown, (16)) casts doubt on
+  // the warrant of the recommendation. Edge relabelled from attack to undercut
+  // (`<_`); undercuts are among the relations-unchecked (acceptable).
+  <_ <Survival Argument Analogy>
+
+// These attacks bear on the AFA's unstated assumptions that research *suffices*
+// and that research is *alone required* — not on [AFA9] itself; the two
+// assumption claims are defined as inline attack targets in the objections' own
+// reconstruction files.
+[Research Suffices]
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-research-suffices"
+}
+  // intentionally unwired: [AFA9] does not entail this sufficiency clause (not an AFA conclusion)
+  <- <Additional Liabilities Objection>
+
+[Research Alone Required]
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-research-alone-required"
+}
+  // intentionally unwired: [AFA9] does not entail this alone-required clause (not an AFA conclusion)
+  <- <Moral Schizophrenia Objection>
+
+[AFA8]
+  <+ <Research First Argument>
+
+<Research First Argument Now>: Because being in a position to deploy geoengineering does not require committing to deployment, and we can acquire that position only through serious research, we need to start doing serious research on geoengineering now.
+
+[AFA7]
+  + <Arm the Future Argument>
+  <- <Denial>
+  <- <The Unthinkable>
+  <- <Inflicting Marring Objection>
+  <- <Climate Marring Objection>
+  <- <Tarnishing Choice Objection>
+  <- <Marring Deployers Objection>
+  <- <Fouled Nest Objection>
+
+[Marring Evil]
+  <+ <Marring Evil Dispute>
+
+[AFA6]
+  <+ <Cost-Effectiveness Argument>
+    // the §III objections attack the premise that geoengineering is the cheap solution.
+    <- <Ocean Acidification Objection>
+    <- <Price of the Knife Objection>
+    <- <Unilateralism Objection>
+    <- <Hubris to Nature Objection>
+  <- <Opacity>
+
+[AFA4]
+  <- <Which Nightmare Objection>
+  <- <Other Options Objection>
+  // grounded in fallback-strategy-argument.argdown
+  // ([Fallback Enters if Mitigation Falls Short] +> [AFA4]).
+  <+ [Fallback Enters if Mitigation Falls Short]
+
+[AFA3]
+  <- <Profound Skepticism Objection>
+
+// unreconstructed (no argument file yet): background claim-level edge;
+// relations unchecked by validation. Corpus: Gardiner §IV.1, ll. 113–115.
+[AFA Underdetermined]
+  <+ <Emergency Arguments Manipulable>
+
+// split of [AFA Underdetermined]: the §VII verdict is a distinct corpus
+// conclusion with its own annotation span.
+[AFA Not Straightforward]: The AFA is not the straightforward and decisive case for geoengineering research it is often presented as.
+{
+  annotation_ids:
+    work/annotations/gardiner_arming-the-future.yml:
+      - "C-afa-not-straightforward"
+}
+
+[Geoengineering an Evil in the Modest Sense]
+  <+ <Hubris and Blindness Objection>
+  <+ <Symptom-Treating Objection>
+  // re-pointed (M7): the §III objection nodes were split — the evil-verdict
+  // verdicts support the claim, the objections keep the attack on cost-effectiveness
+  <+ <Ocean Acidification Evil Verdict>
+  <+ <Price of the Knife Evil Verdict>
+  <+ <Unilateralism Evil Verdict>
+  <+ <Hubris to Nature Evil Verdict>
+
+// serial premise: the verdict of <Hubris to Nature Objection> is premise (1) of
+// <Hubris to Nature Evil Verdict> (concession pattern as documented in its file)
+// serial premise: the verdict of <Hubris to Nature Objection> is premise (1) of
+// <Hubris to Nature Evil Verdict> (concession pattern as documented in its file);
+// the objection's own attack edge on <Cost-Effectiveness Argument> stays at [AFA6].
+<Hubris to Nature Objection>
+  +> <Hubris to Nature Evil Verdict>
+
+// --- Keith M5 cluster ---
+// Keith's caveats (novel risks, unilateral concerns, moral hazard) attack his
+// own pro-conclusion, the confidence in a moderate response that the fallback
+// strategy grounds. No annotated relation grounds an edge to the Research
+// First side; the debate with RFC 0001 runs via the claim node.
+[Moderate Response Confidence]
+  <+ <Fallback Strategy Argument>
+    <+ <Marginal Cost Comparison>
+  // bridge: renders the annotated claim support (C-schelling-simplify
+  // supports C-moderate-response-confidence) as an explicit argument;
+  // unreconstructed, background — relations unchecked by validation
+  <+ <Simplification Buys Confidence>
+    <+ [Geoengineering Simplifies Politics]
+  <- [Novel Risks Resist Quantification]
+  <- <Security and Liability Concerns>
+  <- <Moral Hazard Objection>
+
+// Claim bridge: first conjunct of the fallback argument's conclusion (4),
+// grounded in fallback-strategy-argument.argdown. No annotation_ids of its
+// own — the span A-fallback-strategy is carried by <Fallback Strategy Argument>.
+[Fallback Enters if Mitigation Falls Short]: Geoengineering (albedo modification) can be incorporated into integrated assessments of climate change as a fallback strategy, and it will enter if climate change is more severe than we expect or if the cost of mitigation is much larger than we expect.
+
+// contextual input to Keith's unilateralism discussion
+[Unilateral Implementability]
+  // intentionally unwired: [Unilateral Implementability] does not entail [Administratively Simple] ("a few countries acting alone" ≠ administratively simple)
+
+// contextual premise for the Keith cost comparison
+[Low Cost Relative to Abatement]
+  // hypothesised support for <Marginal Cost Comparison>: relations unchecked
+  // by validation (claim appears in no argument file)
+  + <Marginal Cost Comparison>
+
+// Keith's survey verdict
+[Ethics Gap]
+  // intentionally unwired (M7): the hypothesised entailment [Ethics Gap] +>
+  // [Absence of Debate] was removed — the entailment fails (no argument file
+  // grounds it; the claim appears in no argument file)
+
+// wired via <Unreviewed Interference Warrants Caution> (evidential bridge).
+[Great Caution Warranted]
+  // bridge: renders the annotated claim support (C-debate-absence
+  // supports C-caution-verdict) as an explicit argument; unreconstructed,
+  // background — relations unchecked by validation
+  <+ <Unreviewed Interference Warrants Caution>
+    <+ [Absence of Debate]
+
+// isolated: its only edge (to [Great Caution Warranted]) was dropped when its
+// reconstruction was reframed as report-and-deflate. Node kept: its
+// annotation_ids and gist must stay resolvable for the annotations.
+<Pragmatic Ethical Objections>
+
+// unreconstructed bridge (background): reduces the evidential edge
+// [Geoengineering Simplifies Politics] -> [Moderate Response Confidence]
+// to an argument; relations unchecked by validation.
+<Simplification Buys Confidence>: Because geoengineering reduces the climate problem to international cost sharing, and the fallback permits a moderate response when the stakes are shared, Schelling's simplification licenses more confidence in a moderate response.
+
+// unreconstructed bridge (background): reduces the evidential edge
+// [Absence of Debate] -> [Great Caution Warranted] to an argument;
+// relations unchecked by validation.
+<Unreviewed Interference Warrants Caution>: Because the extent of intervention that geoengineering involves has gone largely undebated, great caution is warranted in its further development.

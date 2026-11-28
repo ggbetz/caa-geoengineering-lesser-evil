@@ -1,0 +1,45 @@
+/*
+  Logical reconstruction: <Profound Skepticism Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-profound-skepticism (Gardiner, Arming the Future, §IV.3, corpus l. 151).
+  Object-level form: the argument concludes the negation of the AFA's premise
+  [AFA3] (formula "noChange").
+  Strengthening (from-doubt-to-denial): premise (3) and the conclusion are
+  implicit bridging premises not stated as such by Gardiner. Gardiner argues
+  that the profound political skepticism behind organizing policy around
+  geoengineering research alone is unjustified and self-undermining, and should
+  not be conceded without argument — he does not assert outright that emissions
+  progress will come. The assertoric negation "(not noChange)" follows the map
+  gist ("there is little reason to think that emission reductions cannot be
+  achieved, contrary to the AFA's premise about future progress").
+  Grounding: the map attack -> [AFA3] holds because the conclusion (4) asserts
+  "(not noChange)", contradicting that premise.
+*/
+
+<Profound Skepticism Objection> {implicit_premises: [3]}
+
+(1) The suggestion that the problem of political inertia is so bad that we should organize our policy around geoengineering research alone (deferring or ignoring other ethical considerations) embodies a profound skepticism: the thought that neither mitigation, nor adaptation, nor alternative energy, nor compensation, nor geopolitical reform, nor even more extensive geoengineering research has a realistic chance of political success.  // Gardiner §IV.3, span A-profound-skepticism
+{
+  formula: "profoundSkepticism"
+  declarations:
+    "(declare-const profoundSkepticism Bool)": "organizing policy around geoengineering research alone embodies a profound skepticism: neither mitigation, nor adaptation, nor alternative energy, nor compensation, nor geopolitical reform, nor even more extensive geoengineering research has a realistic chance of political success"
+}
+(2) But this profound skepticism should not be conceded without argument, and it is self-undermining: why accept that none of these alternatives has a realistic chance of political success? And if things are really so bad, there is no reason to think that "moderate geoengineering research only" has better prospects — the skepticism gives no better prospects to the very policy it underwrites.
+{
+  formula: "selfUndermining"
+  declarations:
+    "(declare-const selfUndermining Bool)": "the profound skepticism is self-undermining and should not be conceded without argument: it gives no reason to think that moderate geoengineering research only has better prospects than the alternatives it dismisses"
+}
+(3) If organizing policy around geoengineering research alone embodies a profound skepticism, and that skepticism is self-undermining and should not be conceded without argument, then it is not the case that there is little reason to think that progress on reducing emissions will change in the near future.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and profoundSkepticism selfUndermining) (not noChange))"
+  declarations:
+    "(declare-const noChange Bool)": "there is little reason to think that progress on reducing emissions will change in the near future"
+}
+-- {"from": [1,2,3], "scheme": "Modus ponens"} --
+(4) It is not the case that there is little reason to think that progress on reducing emissions will change in the near future: the profound political skepticism behind organizing policy around geoengineering research alone is unjustified, self-undermining, and should not be conceded without argument.
+{
+  formula: "(not noChange)"
+}
+  -> [AFA3]
+  {formula: "noChange"}  // grounds the map attack edge

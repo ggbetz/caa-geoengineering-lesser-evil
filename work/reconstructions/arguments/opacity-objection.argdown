@@ -1,0 +1,51 @@
+/*
+  Logical reconstruction: <Opacity>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-opacity (Gardiner, Arming the Future, §V "1. Opacity",
+  corpus l. 169). First of the three obstacles a lesser-evil argument must
+  overcome; the annotated relation attacks [C-afa6] = map claim [AFA6]
+  (formula "(lessBad geo cat)").
+  Nature of the attack: undercutting, not contradiction. Gardiner does not
+  assert that geoengineering is NOT less bad than living with catastrophe; he
+  argues that in the abstract form in which lesser-evil arguments present the
+  ranking, we cannot tell whether it is correct — the ranking is unsupported.
+  The conclusion therefore bears on the JUSTIFICATION of [AFA6], and the
+  relation -> [AFA6] is declared anyway to ground the map attack edge; the
+  target formula is quoted undeclared, as in moral-schizophrenia-objection.
+  Strengthenings: premise (3) is an implicit bridging premise not stated as
+  such by Gardiner (his text says the inscrutable form and the underdescribed
+  options "create concerns"; the bridge makes the epistemic upshot explicit).
+  Grounding: the map attack -> [AFA6] is grounded by the declared inline
+  attack on statement (4).
+*/
+
+<Opacity> {implicit_premises: [3]}
+
+(1) A lesser-evil argument, in the abstract form in which it is usually presented, asks us simply to compare two bad options and rank one as the lesser, but does not ask for — or give — the reasons for its ranking.  // span A-opacity (Gardiner §V.1)
+{
+  formula: "noReasons"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis at the relevant future decision point"
+    "(declare-const cat Option)": "allowing the catastrophic impacts of climate change to occur"
+    "(declare-const geo Option)": "engaging in geoengineering (the Core Proposal)"
+    "(declare-const noReasons Bool)": "the lesser-evil argument, in its abstract form, provides no reasons for its ranking of the two options"
+    "(declare-const underdescribed Bool)": "the options of the forced choice (geoengineering and living with the catastrophic impacts of climate change) are frequently underdescribed"
+    "(declare-const cannotTell Bool)": "we cannot tell whether geoengineering is the less bad option"
+}
+(2) In the geoengineering case, the options of the forced choice are themselves frequently underdescribed.  // span A-opacity (Gardiner §V.1)
+{
+  formula: "underdescribed"
+}
+(3) When two bad options are underdescribed and no reasons are given for ranking one as the lesser, we cannot tell whether the ranking is correct.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and noReasons underdescribed) cannotTell)"
+}
+-- {"from": [1,2,3], "scheme": "Epistemic objection (undercut): inscrutable ranking"} --
+(4) We cannot tell whether geoengineering is the less bad option.
+{
+  formula: "cannotTell"
+}
+  -> [AFA6]
+  {
+    formula: "(lessBad geo cat)"
+  }  // grounds the map attack edge; undercut, not contradiction: the conclusion challenges the support for the ranking, not the ranking itself — target formula quoted undeclared, as in moral-schizophrenia-objection.argdown, so the relation is left machine-unchecked

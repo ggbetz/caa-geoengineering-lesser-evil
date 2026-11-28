@@ -1,0 +1,45 @@
+/*
+  Logical reconstruction: <Research-Deployment Line Blurred>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-research-deployment-blur (Gardiner, Arming the Future, §III).
+  Strengthening: premise (3) is an implicit bridging premise (if-then connecting
+  the two stated premises to the negation of the separability conjunct).
+  Grounding rationale: the conclusion `not sep` contradicts the shared
+  [Research-First Package] (which conjuncts `sep`), so the inline `->` grounds the
+  map's attack edge from this argument to <Research First Argument>.
+*/
+
+<Research-Deployment Line Blurred> {implicit_premises: [3]}
+
+(1) In our culture, big projects that are started tend to get done — people like to justify their sunk costs, and starting usually creates a set of institutions whose mission it is to promote such projects, so sometimes the best time to prevent a project proceeding is before the costs are sunk and the institutions created — and if the results of geoengineering research are published in mainstream journals freely available online or in libraries across the world, nothing stops some rogue scientist, engineer or government deciding to use that research.
+{
+  formula: "momentumAndRogue"
+  declarations:
+    "(declare-const momentumAndRogue Bool)": "institutional momentum: big projects that are started tend to get done, and published research results are available to rogue scientists, engineers or governments"
+}
+(2) There are unresolved worries about who gets to make the moratorium's decisions and why, and about how they are enforced; and there are worries about conducting geoengineering research in isolation from public input, and in particular divorced from discussions about the ethics of deployment — a background assumption it is not clear why we should accept, since many people do not accept it for other important scientific issues such as stem cells, genetic enhancement, and biological warfare.
+{
+  formula: "governanceUnresolved"
+  declarations:
+    "(declare-const governanceUnresolved Bool)": "the moratorium's decision-making, enforcement and insulation from public and ethical input are unresolved worries"
+}
+(3) If big started projects tend to get done and their results are available to rogue actors, and the governance of a research-only moratorium is unresolved in these ways, then geoengineering activities cannot really be limited to scientific research in the way the research-first model suggests. // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and momentumAndRogue governanceUnresolved) (not sep))"
+  declarations:
+    "(declare-const sep Bool)": "questions about research on geoengineering can be separated from those concerning deployment: research and publication can go on under a moratorium on testing or deploying geoengineering"
+}
+-- {"from": [1,2,3], "scheme": "Modus ponens"} --
+(4) [Separation Does Not Hold]: Geoengineering activities cannot really be limited to scientific research in the way the research-first model suggests: institutional momentum, the availability of published results to rogue actors, and unresolved governance and enforcement mean that the research/deployment separation does not hold.
+{
+  formula: "(not sep)"
+}
+  -> [Research-First Package]
+     {
+       formula: "(and (=> d (and r g)) ks sep)"
+       declarations:
+         "(declare-const d Bool)": "we will be in a position to deploy geoengineering should the scenario arise"
+         "(declare-const r Bool)": "serious scientific research on geoengineering options has been started soon"
+         "(declare-const g Bool)": "the research has yielded good, weeded-out concrete proposals"
+         "(declare-const ks Bool)": "that serious scientific research on geoengineering options enhances knowledge — helping to weed out bad proposals and to encourage good ones — is by itself a sufficient reason to support it"
+     }

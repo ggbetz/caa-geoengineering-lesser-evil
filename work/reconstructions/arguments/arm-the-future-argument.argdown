@@ -1,0 +1,60 @@
+/*
+  Logical reconstruction: <Arm the Future Argument>, part 1.
+  Owned by: reconstructor. Included from main.argdown.
+  Split (Milestone R1) of the former 16-statement single-file reconstruction of
+  Gardiner's nine-step basic argument (§IV.1, spans C-afa1..C-afa9): part 1 is
+  the lesser-evil conditional inference concluding in [AFA7]; the serial tail
+  — the forced-choice forecast ([AFA2]-[AFA4]) and the research chain
+  ([AFA8]) from [AFA7] to [AFA9] — lives in
+  arm-the-future-argument-research.argdown (<Arm the Future Argument Research>).
+  The forecast chain is reconstructed in part 2 because [AFA7] itself needs
+  only the comparative ranking of the two options: its antecedent is the
+  hypothesis "if we are forced to choose", not the forecast that we will be.
+  Umbrella function: the map's feeder edges <Cost-Effectiveness Argument> +>
+  [AFA6] and <Research First Argument> -> [AFA8] are grounded by the shared
+  statements below ([AFA6] here, [AFA8] in part 2); this file supplies the
+  AFA's lesser-evil step and does not duplicate the feeders' content.
+  [AFA1] ("Reducing global emissions is by far the best way to address climate
+  change") sets the evaluative backdrop of the AFA but does no inferential work
+  in part 1; it is therefore not reconstructed as a premise. If the mapper
+  wants it attached to the argument, that is a map-side change.
+  Strengthenings/clarifications (implicit premises and readings not stated as
+  such by Gardiner):
+  - (3) is the general lesser-evil principle underlying Gardiner's move from
+    [AFA5]-[AFA6] to [AFA7].
+  Comparative readings flagged: [AFA5]/[AFA6] ("bad", "less bad") are read as
+  an all-things-considered comparative ranking of exactly the two options of
+  the forced choice — the reading the §V opacity objection targets.
+*/
+
+<Arm the Future Argument>
+{
+  implicit_premises: [3]
+}
+
+(1) [AFA5]: Both of these options are bad.
+{
+  formula: "(and (bad cat) (bad geo))"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis at the relevant future decision point"
+    "(declare-const cat Option)": "allowing the catastrophic impacts of climate change to occur"
+    "(declare-const geo Option)": "engaging in geoengineering (the Core Proposal)"
+    "(declare-fun bad (Option) Bool)": "the option is bad"
+    "(declare-fun lessBad (Option Option) Bool)": "the first option is less bad than the second"
+}
+(2) [AFA6]: Geoengineering is less bad.
+{
+  formula: "(lessBad geo cat)"
+}
+(3) If we are forced to choose between two options that are both bad, we should choose the less bad one.  // implicit premise: the general lesser-evil principle (strengthening)
+{
+  formula: "(forall ((x Option) (y Option)) (=> (and (bad x) (bad y) (lessBad x y) (forced x y)) (shouldChoose x)))"
+  declarations:
+    "(declare-fun forced (Option Option) Bool)": "we face a forced choice between the first and the second option"
+    "(declare-fun shouldChoose (Option) Bool)": "we should choose the option"
+}
+-- {"from": [1,2,3], "scheme": "Universal instantiation (lesser-evil principle)"} --
+(4) [AFA7]: If we are forced to choose, we should choose geoengineering.
+{
+  formula: "(=> (forced geo cat) (shouldChoose geo))"
+}

@@ -1,0 +1,53 @@
+/*
+  Logical reconstruction: <Ocean Acidification Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Coarse-scale reconstruction with SMT formalization. Premises (1) and (2) paraphrase
+  the span annotated as A-acidification-objection (Gardiner §III).
+  Strengthenings: (1) is a concessive premise — Gardiner grants the cost-effectiveness
+  argument's claims (cheap, admin simple) in order to turn them; bridge (3)
+  is an implicit bridging premise not stated by Gardiner.
+  Grounding: the map attack -> [Bridging Cost-Effectiveness] holds because the
+  conclusion (4) conjoins (cheap am) and (adminSimple am) with (not (mostCE am)),
+  which contradicts the universal bridging premise [Bridging Cost-Effectiveness]
+  by instantiation.
+  Granularity and split: the former conjunctive conclusion "(and (cheap am)
+  (adminSimple am) (not (mostCE am)) (reasonToAvoid am))" was split — the "Not
+  the cheap solution" verdict (main conclusion, (4)) and the §III "evil in the
+  modest sense" verdict. The relevance check then showed the two verdicts are
+  two arguments with different conclusions — the attack branch does not feed the
+  evil verdict — so the evil-verdict branch moved to
+  <Ocean Acidification Evil Verdict> (new file). Mapper: split the map node
+  after [Not the Cheap Solution] (attack edge stays here) and re-point the
+  support edge to the new node.
+*/
+
+<Ocean Acidification Objection>
+
+(1) Albedo modification is relatively cheap and administratively simple to deploy.  // Gardiner §III, span A-acidification-objection (concession)
+{
+  formula: "(and (cheap am) (adminSimple am))"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis"
+    "(declare-const am Option)": "albedo modification (geoengineering by sulphur insertion into the stratosphere)"
+    "(declare-fun cheap (Option) Bool)": "the option is relatively cheap to deploy"
+    "(declare-fun adminSimple (Option) Bool)": "the option is administratively simple to deploy (possible without international agreement)"
+}
+(2) Albedo modification does not remove emissions from the atmosphere, but rather allows their accumulation to continue accelerating, so some important effects of CO2 emissions — such as ocean acidification, and its implications for marine organisms and systems — remain untouched by it.  // Gardiner §III, span A-acidification-objection
+{
+  formula: "(leavesUntouched am)"
+  declarations:
+    "(declare-fun leavesUntouched (Option) Bool)": "the option leaves some important effects of CO2 emissions, such as ocean acidification, untouched"
+}
+(3) An option for addressing the climate crisis that leaves some important effects of CO2 emissions untouched at best deals with only one part of the problem, and is not the most cost-effective solution to the climate crisis.  // implicit bridging premise (strengthening)
+{
+  formula: "(forall ((o Option)) (=> (leavesUntouched o) (not (mostCE o))))"
+  declarations:
+    "(declare-fun mostCE (Option) Bool)": "the option is the most cost-effective solution to the climate crisis"
+}
+-- {"from": [1,2,3], "scheme": "Universal instantiation with conjunction"} --
+(4) [Not the Cheap Solution]: Albedo modification, though relatively cheap and administratively simple to deploy, is not the most cost-effective solution to the climate crisis — it leaves some important effects of CO2 emissions, such as ocean acidification, untouched.
+{
+  formula: "(and (cheap am) (adminSimple am) (not (mostCE am)) (leavesUntouched am))"
+}
+  -> [Bridging Cost-Effectiveness]
+  {formula: "(forall ((o Option)) (=> (and (cheap o) (adminSimple o)) (mostCE o)))"}  // grounds map attack <Ocean Acidification Objection> -> <Cost-Effectiveness Argument>

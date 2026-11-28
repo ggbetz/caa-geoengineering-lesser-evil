@@ -1,0 +1,48 @@
+/*
+  Logical reconstruction: <Unilateralism Evil Verdict>.
+  Owned by: reconstructor. Included from main.argdown; no map gist yet —
+  mapper to add the node (split from <Unilateralism Objection> after
+  [Not Administratively Simple], which keeps the attack edge; this argument
+  takes the support edge +> [Geoengineering an Evil in the Modest Sense]).
+  Source span: A-unilateralism (Gardiner §III, arming-the-future), premise (1)
+  below; the §III "evil in the modest sense" verdict is the shared map claim.
+  Split rationale: granularity pass (M7) split the former conjunctive
+  conclusion of <Unilateralism Objection>; the relevance check then showed the
+  two verdicts are two arguments with different conclusions (the attack branch
+  does not feed the evil verdict), so the evil-verdict branch moved here
+  (split-merge tell: superfluous sub-inference).
+  Strengthening: premise (2) is an implicit bridging premise not stated by
+  Gardiner (the §III verdict bridge).
+  Formalization choice: propositional with one universally quantified bridge,
+  as in <Unilateralism Objection>.
+*/
+
+<Unilateralism Evil Verdict>
+{
+  implicit_premises: [2]
+}
+
+(1) "Unilateral deployment of albedo modification would provoke international debate about which kind of geoengineering should be pursued, and to what extent, raise major issues of liability, and risk serious social, economic, political and military conflict: major countries will not happily stand aside while a single power or corporation modifies the climate without their input and oversight, given that the effects of geoengineering are likely to vary across different countries and regions."
+{
+  formula: "(conflictProne am)"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis"
+    "(declare-const am Option)": "albedo modification (geoengineering by sulphur insertion into the stratosphere)"
+    "(declare-fun conflictProne (Option) Bool)": "unilateral deployment of the option would provoke international debate, liability issues and serious social, economic, political and military conflict"
+}
+(2) // implicit bridging premise (strengthening)
+    "An intervention whose deployment would provoke serious international conflict is something we have serious reason to avoid: an evil in the modest sense."
+{
+  formula: "(forall ((o Option)) (=> (conflictProne o) (reasonToAvoid o)))"
+  declarations:
+    "(declare-fun reasonToAvoid (Option) Bool)": "the option is something we have serious reason to avoid (an evil in the modest sense)"
+}
+-- {"from": [1,2], "scheme": "Universal instantiation (modus ponens over the §III verdict bridge)"} --
+(3) "Albedo modification is something we have serious reason to avoid: an evil in the modest sense."
+{
+  formula: "(reasonToAvoid am)"
+}
+  +> [Geoengineering an Evil in the Modest Sense]
+  {
+    formula: "(reasonToAvoid am)"
+  }  // grounds the map support edge (mapper: re-point <Unilateralism Objection> +> [Geoengineering an Evil in the Modest Sense] to this node)

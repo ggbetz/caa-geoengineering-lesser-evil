@@ -1,0 +1,409 @@
+---
+source: corpus/gardiner_arming-the-future.md
+---
+- kind: section
+  id: S-front-intro
+  title: 'Front matter and §I: An Idea that is Changing the World'
+  summary: 'Framing: the Core Proposal (stratospheric sulphate injection) and the lesser-evil rationale (AFA) sketched in prose; the perfect moral storm and the suspicion of moral corruption set the critical standpoint. Outside the current annotation slice: section-level coverage only.'
+  regex: '^# Is "Arming the Future" with Geoengineering Really the Lesser Evil\?'
+- kind: section
+  id: S-political-inertia
+  title: '§II: The Problem of Political Inertia'
+  summary: 'Background on political inertia and the perfect moral storm as the context in which the Core Proposal emerges. Outside the current annotation slice: section-level coverage only.'
+  regex: '^## II\. The Problem of Political Inertia'
+- kind: section
+  id: S-two-preliminary
+  title: '§III: Two Preliminary Arguments'
+  summary: 'Gardiner motivates calling geoengineering an evil by presenting and initially critiquing two pro-arguments lurking behind the AFA: the Cost-Effectiveness Argument and the Research First Argument.'
+  regex: '^## III\. Two Preliminary Arguments'
+  children:
+    - kind: section
+      id: S-cost-effectiveness
+      title: 'Cost-Effectiveness Argument'
+      summary: 'The pro argument that geoengineering should be pursued as the most cost-effective solution (cheap, administratively simple), followed by four considerations counting against it and the conclusion that geoengineering is an evil in the modest sense, imposing a burden of proof.'
+      regex: '^### 1\. The "Cost-Effectiveness" Argument'
+      children:
+        - kind: argument
+          id: A-cost-effectiveness
+          regex: 'The first argument claims that geoengineering ought to be pursued simply because it is the most cost-effective solution to the climate crisis\..*?acting alone\.'
+          supports: [C-afa6]
+          labels: [Cost-Effectiveness Argument]
+        - kind: argument
+          id: A-acidification-objection
+          regex: 'First, since the albedo modification plan does not remove emissions from the atmosphere.*?the tip of a geoengineering iceberg\.'
+          attacks: [A-cost-effectiveness]
+          labels: [Ocean Acidification Objection]
+        - kind: argument
+          id: A-price-of-knife
+          regex: 'Second, the claim that albedo modification is cheap appears to focus only on the costs of actually delivering sulphur into the stratosphere.*?central reason for rejecting all geoengineering proposals\.'
+          attacks: [A-cost-effectiveness]
+          labels: [Price of the Knife Objection]
+        - kind: argument
+          id: A-unilateralism
+          regex: 'Third, the claim that geoengineering is administratively simple appears morally and politically naïve\..*?conflict is to be avoided\?'
+          attacks: [A-cost-effectiveness]
+          labels: [Unilateralism Objection]
+        - kind: argument
+          id: A-hubris-nature
+          regex: 'Finally, the basic cost-effectiveness argument ignores important issues about the human relationship to nature\..*?further domination of, nature\.'
+          attacks: [A-cost-effectiveness]
+          labels: [Hubris to Nature Objection]
+        - kind: claim
+          id: C-evil-modest-sense
+          regex: 'For these and other reasons, most people have concluded not only that the cost-effectiveness argument does not justify deliberate albedo modification, but also, on the contrary, that such intervention is something we have serious reason to avoid: an "evil" in the most modest sense\.'
+          labels: [Geoengineering an Evil in the Modest Sense]
+    - kind: section
+      id: S-research-first
+      title: 'Research First Argument'
+      summary: 'Cicerone''s argument separating research from deployment (research and publication, moratorium on deployment), followed by objections to knowledge-for-its-own-sake and to the feasibility of limiting geoengineering to research.'
+      regex: '^### 2\. The "Research First" Argument'
+      children:
+        - kind: argument
+          id: A-research-first
+          regex: 'The second lurking argument comes from Ralph Cicerone.*?opened up to public participation\.'
+          # Departure from the text (spec Accuracy): in the text the argument
+          # supports both [AFA8] and [AFA9] directly. The map/reconstruction
+          # splits the support to [AFA9] through the constructed argument
+          # <Research First Argument Now> (deployment-possibility + research
+          # need not commit => start serious research now); this span's
+          # direct support to C-afa9 is therefore dropped here. No annotation
+          # item marks the constructed argument: it has no corpus span of its
+          # own (guidelines allow no unspanned items).
+          supports: [C-afa8]
+          labels: [Research First Argument]
+        - kind: argument
+          id: A-knowledge-displacement
+          regex: 'The first is that it is not obvious that any particular research project should be supported just because it enhances knowledge\..*?Some rationale is needed for this displacement\.'
+          attacks: [A-research-first]
+          labels: [Knowledge Displacement Objection]
+        - kind: argument
+          id: A-trivial-research
+          regex: 'Second, some kinds of knowledge-enhancement seem trivial\..*?little sense even to try\.'
+          attacks: [A-research-first]
+          labels: [Trivial Research Objection]
+        - kind: argument
+          id: A-morally-bad-projects
+          regex: 'Third, there are such things as morally bad projects\..*?better aims \(e\.g\., green technology\)\?'
+          attacks: [A-research-first]
+          labels: [Morally Bad Projects Objection]
+        - kind: argument
+          id: A-research-deployment-blur
+          regex: 'The final issue with Cicerone''s argument is that it is not clear that geoengineering activities can really be limited to scientific research in the way that he suggests\..*?it is not clear why we should accept this assumption\.'
+          attacks: [A-research-first]
+          labels: [Research-Deployment Line Blurred]
+        - kind: claim
+          id: C-stronger-arguments-needed
+          regex: 'In summary, stronger arguments are needed for considering substantial investment in geoengineering research, and a more robust account of the conditions under which deployment would be considered is also necessary\.'
+          labels: [Stronger Arguments Needed]
+- kind: section
+  id: S-arming-future
+  title: '§IV: Arming the Future'
+  summary: 'Presentation of the Arm the Future Argument (nine steps), its surface appeal, a caution about arguments from moral emergency, three challenges, and the verdict that the AFA is seriously underdetermined.'
+  regex: '^## IV\. Arming the Future'
+  children:
+    - kind: section
+      id: S-afa-basic
+      title: 'The Basic Argument (AFA)'
+      summary: 'The nine-step Arm the Future Argument as stated by Gardiner, its surface appeal, and the caution that arguments from moral emergency are open to manipulation.'
+      regex: '^### 1\. The Basic Argument'
+      children:
+        - kind: claim
+          id: C-afa1
+          regex: '\(AFA1\) Reducing global emissions is by far the best way to address climate change\.'
+          labels: [AFA1]
+        - kind: claim
+          id: C-afa2
+          regex: '\(AFA2\) In the last fifteen years or so, there has been little progress on reducing emissions\.'
+          labels: [AFA2]
+        - kind: claim
+          id: C-afa3
+          regex: '\(AFA3\) There is little reason to think that this will change in the near future\.'
+          labels: [AFA3]
+        - kind: claim
+          id: C-afa4
+          regex: '\(AFA4\) If very substantial progress on emissions reduction is not made soon.*?or engaging in geoengineering\.'
+          labels: [AFA4]
+        - kind: claim
+          id: C-afa5
+          regex: '\(AFA5\) These are both bad options\.'
+          labels: [AFA5]
+        - kind: claim
+          id: C-afa6
+          regex: '\(AFA6\) But geoengineering is less bad\.'
+          labels: [AFA6]
+        - kind: claim
+          id: C-afa7
+          regex: '\(AFA7\) Therefore, if we are forced to choose, we should choose geoengineering\.'
+          labels: [AFA7]
+        - kind: claim
+          id: C-afa8
+          regex: '\(AFA8\) But if we do not start to do serious scientific research on geoengineering options soon.*?should the above scenario arise\.'
+          labels: [AFA8]
+        - kind: claim
+          id: C-afa9
+          regex: '\(AFA9\) Therefore, we need to start doing such research now\.'
+          labels: [AFA9]
+        - kind: argument
+          id: A-afa-surface-appeal
+          regex: 'The Arm the Future Argument is complex\..*?we can meet our intergenerational obligations\.'
+          supports: [C-afa7]
+          # The annotation item covers the whole AFA presentation (surface
+          # appeal), so a single span cannot also carry the support of the
+          # research conclusion [AFA9] as a second argument item. That support
+          # is realized in the map by the reconstructed serial chain
+          # <Arm the Future Argument> -> <Arm the Future Argument Research> ->
+          # [AFA9]; the map departs from the one-span presentation (spec,
+          # Accuracy of Argument Map, bullet 3).
+          labels: [Arm the Future Argument]
+        - kind: argument
+          # The text attacks the surface-appeal discussion of the AFA at the
+          # meta level; the map recast this as object-level support for the
+          # claim that the AFA is underdetermined. Annotations follow the map
+          # where it departs from the text (spec, Accuracy of Argument Map,
+          # bullet 3).
+          id: A-emergency-manipulation
+          regex: 'At first glance, then, the AFA appears to make a very strong, even overwhelming, case for geoengineering research, and also \(under the stated circumstances\) ultimate deployment\..*?the incentives for moral corruption will be high\.'
+          supports: [C-afa-underdetermined]
+          labels: [Emergency Arguments Manipulable]
+    - kind: section
+      id: S-three-challenges
+      title: '[Three] Challenges'
+      summary: 'Three challenges to the AFA: whether the nightmare scenario is the relevant emergency, whether other options are available, and the additional liabilities of the current generation.'
+      regex: '^### 2\. \[Three\] Challenges'
+      children:
+        - kind: section
+          id: S-which-nightmare
+          title: 'Which Nightmare Objection'
+          summary: 'The first challenge: the nightmare scenario may not be the relevant emergency, and research itself may encourage political inertia, bringing on the nightmare scenario (self-fulfilling prophecy).'
+          regex: '^#### \(i\) Which Nightmare\?'
+          children:
+            - kind: argument
+              id: A-nightmare-questions
+              regex: 'The first challenge concerns whether the nightmare scenario is the relevant emergency\..*?really lesser, all-things-considered\?'
+              attacks: [C-afa4]
+              labels: [Which Nightmare Objection]
+            - kind: argument
+              id: A-self-fulfilling-prophecy
+              regex: 'Second, in one respect the Core Proposal may not be neutral here\..*?We do not want to create a self-fulfilling prophecy\.'
+              attacks: [C-afa9]
+              labels: [Self-Fulfilling Prophecy Objection]
+        - kind: section
+          id: S-other-options
+          title: 'Other Options Objection'
+          summary: 'The second challenge: anticipating rather than being in an emergency, we may prevent it (cheap alternative energy) or prepare non-geoengineering aids for future people, so the two evils may not be the only options.'
+          regex: '^#### \(ii\) Other Options\?'
+          children:
+            - kind: argument
+              id: A-prevent-emergency
+              regex: 'The second challenge to the Core Proposal concerns its account of the current options\..*?Again, the nightmare scenario loses its salience\.'
+              attacks: [C-afa4]
+              labels: [Other Options Objection]
+            - kind: argument
+              id: A-other-options
+              regex: 'Second, considering how the emergency might arise can also help us to put other options on the table.*?their relative merits should be discussed\.'
+              attacks: [C-afa4]
+              labels: [Other Options Objection]
+        - kind: section
+          id: S-additional-liabilities
+          title: 'Additional Liabilities Objection'
+          summary: 'The third challenge: the deployment decision falls to future generations, the crisis would be caused by the current generation''s moral failure, so we owe far more than research (compensation, safety net, riskier interventions).'
+          regex: '^#### \(iii\) Additional Liabilities\?'
+          children:
+            - kind: argument
+              # Retargeted (M5): the map deliberately departs from the text here —
+              # Gardiner does not deny that we should research geoengineering; the
+              # objection bears on the AFA's unstated assumption that research
+              # suffices ([Research Suffices], map claim node; see
+              # work/reconstructions/arguments/additional-liabilities-objection.argdown).
+              # Annotations follow the map where it departs from the text
+              # (spec, Accuracy of Argument Map, bullet 3). Span truncated at the
+              # natural boundary before the assumption-attribution sentence so the
+              # assumption claim (C-research-suffices) can be marked without
+              # overlapping spans; the displaced sentences (the our-own-failure
+              # point and its acknowledgment) moved to A-remedies-owed, which they
+              # introduce ("Many things might be said about this.").
+              id: A-additional-liabilities
+              regex: 'The third challenge facing the Core Proposal concerns additional liabilities\..*?or the United States considered across time\.'
+              attacks: [C-research-suffices]
+              labels: [Additional Liabilities Objection]
+            - kind: claim
+              # Minimal claim item for the map claim node [Research Suffices]
+              # ("research on geoengineering is all that current people owe future
+              # generations" — the AFA's unstated assumption; the map defines it
+              # inline; the map node's annotation_ids reference this item, so the
+              # label mirrors them (alignment symmetry).
+              # Span: Gardiner's meta-level attribution of the assumption to the
+              # AFA (l. 143) — Gardiner states the assumption itself nowhere.
+              id: C-research-suffices
+              labels: [Research Suffices]
+              regex: 'But once the point is made clear, (?<span>the role of the argument becomes to imply that the responsibility of the current generation is \(merely\) to aid future generations in choosing the best kind of geoengineering possible\.)'
+            - kind: argument
+              # Retargeted (M5): same departure as A-additional-liabilities —
+              # attacks the assumption claim [Research Suffices], not [AFA9].
+              # Span extended backwards to include the sentences displaced from
+              # A-additional-liabilities (the our-own-moral-failure point that the
+              # "Many things might be said about this." remark builds on).
+              id: A-remedies-owed
+              regex: 'Unfortunately, this conclusion tends to obscure a vital moral feature of the situation:.*?even greater burdens, both compensatory and punitive\.'
+              attacks: [C-research-suffices]
+              labels: [Additional Liabilities Objection]
+    - kind: section
+      id: S-refining-afa
+      title: 'Refining the AFA?'
+      summary: 'Deepening objections: the profound political skepticism behind research-only policy is unjustified, and demanding the lesser evil while refusing prior moral demands is moral schizophrenia; verdict: the AFA is seriously underdetermined.'
+      regex: '^### 3\. Refining the AFA\?'
+      children:
+        - kind: claim
+          # Minimal claim item for the map claim node [Research Alone Required]
+          # ("the research-only demand is all that morality asks" — the AFA's
+          # unstated assumption; the map node's annotation_ids reference this
+          # item, so the label mirrors them (alignment symmetry). Span: Gardiner's
+          # meta-level statement of the research-only policy the AFA rests on —
+          # research alone, deferring other ethical considerations (l. 151).
+          id: C-research-alone-required
+          labels: [Research Alone Required]
+          regex: '… (?<span>\[T\]he suggestion that the problem of political inertia is so bad that we should organize our policy around geoengineering research alone \(deferring or ignoring other ethical considerations\))'
+        - kind: argument
+          # Span re-anchored (M5) so that the AFA-position statement
+          # (C-research-alone-required) could be marked without overlapping
+          # spans; the detached verdict clause ("embodies a profound skepticism
+          # that should not be conceded without argument") stays unmarked, as a
+          # bare verdict.
+          id: A-profound-skepticism
+          regex: 'After all, the thought is that neither mitigation.*?has better prospects\?'
+          attacks: [C-afa3]
+          labels: [Profound Skepticism Objection]
+        - kind: argument
+          # Retargeted (M5): the map deliberately departs from the text here —
+          # the objection bears on the AFA's unstated assumption that the
+          # research-only demand is all that morality asks ([Research Alone
+          # Required], map claim node; see
+          # work/reconstructions/arguments/moral-schizophrenia-objection.argdown).
+          # Annotations follow the map where it departs from the text
+          # (spec, Accuracy of Argument Map, bullet 3).
+          id: A-moral-schizophrenia
+          regex: '\[N\]ot only is such profound skepticism questionable, but its truth would have further important moral implications\..*?underlying this proposal\?'
+          attacks: [C-research-alone-required]
+          labels: [Moral Schizophrenia Objection]
+        - kind: claim
+          id: C-afa-underdetermined
+          regex: 'For such reasons, I conclude that, as it stands the AFA is seriously underdetermined, and that efforts to rectify this face substantial obstacles\.'
+          labels: [AFA Underdetermined]
+- kind: section
+  id: S-underestimating-evil
+  title: '§V: Underestimating Evil?'
+  summary: 'General obstacles facing lesser evil arguments as such: opacity of the comparison, the Kantian denial option, Williams''s unthinkable, and marring evils (Sophie''s Choice).'
+  regex: '^## V\. Underestimating Evil\?'
+  children:
+    - kind: section
+      id: S-opacity
+      title: 'Opacity'
+      summary: 'The first obstacle: lesser evil arguments in abstract form are inscrutable; rankings are unsupported and options underdescribed.'
+      regex: '^### 1\. Opacity'
+      children:
+        - kind: argument
+          id: A-opacity
+          regex: 'The first is the problem of opacity\..*?Such opacity creates concerns\.'
+          attacks: [C-afa6]
+          labels: [Opacity]
+    - kind: section
+      id: S-denial
+      title: 'Denial'
+      summary: 'The second obstacle: the Kantian refusal to choose a lesser evil under any circumstances may not be irrational, and similar attitudes seem plausible in other cases.'
+      regex: '^### 2\. Denial'
+      children:
+        - kind: argument
+          id: A-denial
+          regex: 'The second obstacle facing lesser evil arguments is the problem of denial\..*?reasons that seem at least possibly morally appropriate\.'
+          attacks: [C-afa7]
+          labels: [Denial]
+    - kind: section
+      id: S-unthinkable
+      title: 'The Unthinkable'
+      summary: 'The third obstacle: some evils may be unthinkable even if lesser, and planning for a self-caused nightmare may itself be dishonourable; the Survival Argument analogy shows hypothetical lesser evil arguments evading responsibility.'
+      regex: '^### 3\. The Unthinkable'
+      children:
+        - kind: argument
+          id: A-unthinkable
+          regex: 'At first glance, it may seem that these points stand or fall with the assertion of the strong and uncompromising view that evil ought never to be done\..*?from arising\.'
+          attacks: [C-afa7]
+          labels: [The Unthinkable]
+        - kind: argument
+          id: A-survival-analogy
+          regex: 'To illustrate the appeal of this attitude, consider a related lesser evil argument\..*?the Arm the Future Argument may share\.'
+          attacks: [C-afa9]
+          labels: [Survival Argument Analogy]
+    - kind: section
+      id: S-marring-evils
+      title: 'Marring Evils'
+      summary: 'The third obstacle developed through Sophie''s Choice: a life can be marred by choosing the lesser evil; inflicting a marring choice on others is a special wrong, possibly especially serious in the climate case.'
+      regex: '^### 4\. Marring Evils'
+      children:
+        - kind: argument
+          id: A-sophies-choice
+          regex: 'In his novel Sophie''s Choice, William Styron tells the tragic tale.*?unable to come to terms with the decision she made\.'
+          labels: [Marring Evil Dispute]
+        - kind: argument
+          id: A-marring-dispute
+          regex: 'Sophie''s Choice is a modern literary classic\..*?the one that ultimately leads her to suicide\.'
+          labels: [Marring Evil Dispute]
+        - kind: claim
+          id: C-marring-evil-definition
+          regex: 'I propose using the phrase .marring evil. in a special, technical sense.*?considered as a whole\.'
+          labels: [Marring Evil]
+        - kind: argument
+          id: A-inflicting-marring
+          regex: '\[I\]f such evils exist, this raises a question about whether putting someone in a marring situation.*?counts as an evil that blights our lives\.'
+          attacks: [C-afa7]
+          labels: [Inflicting Marring Objection]
+        - kind: argument
+          id: A-climate-marring
+          regex: 'This … may turn out to be especially serious in the case of climate change\..*?It may also be a blighting evil\.'
+          attacks: [C-afa7]
+          labels: [Climate Marring Objection]
+- kind: section
+  id: S-climate-of-evil
+  title: '§VI: A Climate of Evil'
+  summary: 'Application of the marring-evil worry to geoengineering: hubris and symptom-treating objections from climate scientists, and what choosing geoengineering would show about and do to the agents involved.'
+  regex: '^## VI\. A Climate of Evil'
+  children:
+    - kind: argument
+      id: A-hubris
+      regex: 'Some possibilities emerge from considering how many climate scientists \(some specifically responding to the Core Proposal\) argue against geoengineering\..*?our insatiable use of energy'
+      supports: [C-evil-modest-sense]
+      labels: [Hubris and Blindness Objection]
+    - kind: argument
+      id: A-symptom-treating
+      regex: 'Second, climate scientists frequently claim that pursuing geoengineering represents a kind of blindness.*?weaning the addict'
+      supports: [C-evil-modest-sense]
+      labels: [Symptom-Treating Objection]
+    - kind: argument
+      id: A-tarnishing-choice
+      regex: 'In short, one worry that these scientists have about the decision to pursue geoengineering concerns what it might show about us.*?"Has it really come to this\?"'
+      attacks: [C-afa7]
+      labels: [Tarnishing Choice Objection]
+    - kind: argument
+      id: A-marring-deployers
+      regex: 'Consider now those who choose geoengineering as the lesser evil in some nightmare scenario\..*?other marring cases\.'
+      attacks: [C-afa7]
+      labels: [Marring Deployers Objection]
+    - kind: argument
+      id: A-fouled-nest
+      regex: '\[W\]e have, in elementary terms, "fouled the nest"\..*?tarnishes humanity as such\.'
+      attacks: [C-afa7]
+      labels: [Fouled Nest Objection]
+- kind: section
+  id: S-conclusion
+  title: '§VII: But… Should We Do It?'
+  summary: 'Recapitulation: the AFA is not the straightforward and decisive case for geoengineering research it is often presented as.'
+  regex: '^## VII\. But… Should We Do It\?'
+  children:
+    - kind: claim
+      id: C-afa-not-straightforward
+      regex: 'In conclusion, the purpose of this paper has been to survey some of the moral landscape relevant to geoengineering\..*?I have argued that this is not so\.'
+      labels: [AFA Not Straightforward]
+- kind: section
+  id: S-references
+  title: References
+  summary: 'Reference list; no argumentative content annotated.'
+  regex: '^## REFERENCES'

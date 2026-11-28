@@ -1,0 +1,46 @@
+/*
+  Logical reconstruction: <Symptom-Treating Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-symptom-treating (Gardiner, Arming the Future, §VI "A Climate
+  of Evil", l. 211), supporting [Geoengineering an Evil in the Modest Sense]
+  (C-evil-modest-sense). This span carries what pursuing geoengineering *fails
+  to address*: a "kind of blindness, a failure on the part of humanity to
+  address the underlying problem" — Kiehl: "we are treating the symptom, not
+  the cause. Our species needs to begin to address the cause(s) behind the
+  problem"; Schneider likens climate change to heroin addiction and
+  geoengineering to choosing "a massive substitution of [planetary] methadone"
+  over "slowly and surely" weaning the addict.
+  Strengthenings flagged:
+  - Premise (2) is an implicit bridging premise (a general principle about
+    symptom-treating options) not stated by Gardiner; he "gestures at the
+    shape the relevant reasons may take" (l. 207) rather than stating the
+    bridge.
+  - Premise (1) hardens "climate scientists frequently claim" into a flat
+    assertoric claim; the map gist ("Because pursuing geoengineering
+    represents a kind of blindness") supports this.
+  Grounding: the map support edge <+ <Symptom-Treating Objection> on
+  [Geoengineering an Evil in the Modest Sense] is grounded by the declared
+  +> from the conclusion (3); the claim node carries no formula.
+*/
+
+<Symptom-Treating Objection> {implicit_premises: [2]}
+
+(1) Pursuing geoengineering represents a kind of blindness — a failure to address the underlying problem: it treats the symptom, not the cause, leaving the causes behind the climate problem unaddressed; it is like choosing "a massive substitution of planetary methadone" over slowly and surely weaning the addict, masking the addiction instead of ending it.  // span A-symptom-treating
+{
+  formula: "(and symptomOnly blindness)"
+  declarations:
+    "(declare-const symptomOnly Bool)": "pursuing geoengineering treats only the symptoms of the climate problem and fails to address its underlying causes"
+    "(declare-const blindness Bool)": "pursuing geoengineering represents a kind of blindness — a failure on the part of humanity to address the underlying problem (masking the addiction instead of weaning it)"
+}
+(2) A course of action that treats only the symptoms of a problem while failing to address its underlying causes — masking the addiction instead of weaning it — is something we have serious reason to avoid: an evil in the modest sense.  // implicit bridging premise (strengthening): general principle about symptom-treating options (see comment block)
+{
+  formula: "(=> symptomOnly evilModest)"
+  declarations:
+    "(declare-const evilModest Bool)": "the option is an evil in the modest sense — something we have serious reason to avoid (the shared claim node [Geoengineering an Evil in the Modest Sense])"
+}
+-- {"from": [1,2], "scheme": "Modus ponens over a general principle about symptom-treating options"} --
+(3) Deliberate albedo modification is an evil in the modest sense: something we have serious reason to avoid.
+{
+  formula: "evilModest"
+}
+  +> [Geoengineering an Evil in the Modest Sense]  // grounds the map support edge; the claim node carries no formula

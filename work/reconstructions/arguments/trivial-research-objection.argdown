@@ -1,0 +1,40 @@
+/*
+  Logical reconstruction: <Trivial Research Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-trivial-research (Gardiner, Arming the Future, §III).
+  Strengthening: premise (2) is an implicit bridging premise (general principle:
+  knowledge-enhancement that may turn out trivial does not by itself justify
+  supporting the research).
+  Grounding rationale: the conclusion `not ks` contradicts the shared
+  [Research-First Package] (which conjuncts `ks`), so the inline `->` grounds the
+  map's attack edge from this argument to <Research First Argument>.
+*/
+
+<Trivial Research Objection> {implicit_premises: [2]}
+
+(1) Some kinds of knowledge-enhancement are trivial — a project to count (not estimate) the number of blades of grass in each individual backyard in Washington State is not one we have reason to support — and some experts claim that geoengineering research may turn out to be trivial in this way: it is highly unlikely to yield the kind of results needed to justify action on the timescale envisioned, and the rate of technological progress is so fast that it may make little sense even to try.
+{
+  formula: "trivialRisk"
+  declarations:
+    "(declare-const trivialRisk Bool)": "geoengineering research may turn out to be trivial: highly unlikely to yield the kind of results needed to justify action on the timescale envisioned"
+}
+(2) Knowledge-enhancement that may turn out to be trivial in this way — highly unlikely to yield the kind of results needed to justify action on the envisioned timescale — is not by itself a sufficient reason to support the research that yields it: so that geoengineering research is not justified merely as knowledge-enhancement. // implicit bridging premise (strengthening)
+{
+  formula: "(=> trivialRisk (not ks))"
+  declarations:
+    "(declare-const ks Bool)": "that serious scientific research on geoengineering options enhances knowledge — helping to weed out bad proposals and to encourage good ones — is by itself a sufficient reason to support it"
+}
+-- {"from": [1,2], "scheme": "Modus ponens"} --
+(3) [Knowledge Not Sufficient — Triviality]: That geoengineering research enhances knowledge is not by itself a sufficient reason to support it: the knowledge-enhancement it promises may turn out to be trivial.
+{
+  formula: "(not ks)"
+}
+  -> [Research-First Package]
+     {
+       formula: "(and (=> d (and r g)) ks sep)"
+       declarations:
+         "(declare-const d Bool)": "we will be in a position to deploy geoengineering should the scenario arise"
+         "(declare-const r Bool)": "serious scientific research on geoengineering options has been started soon"
+         "(declare-const g Bool)": "the research has yielded good, weeded-out concrete proposals"
+         "(declare-const sep Bool)": "questions about research on geoengineering can be separated from those concerning deployment: research and publication can go on under a moratorium on testing or deploying geoengineering"
+     }

@@ -1,0 +1,62 @@
+/*
+  Logical reconstruction: <Moral Schizophrenia Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-moral-schizophrenia (Gardiner, Arming the Future, §IV.3, corpus l. 153).
+  Target (implicit-assumption repair): the annotated relation attacks
+  [C-afa9] = map claim [AFA9] (formula "orn" = "we need to start doing serious
+  research on geoengineering now"), but the mapped target is really the AFA's
+  UNSTATED ASSUMPTION that the research-only demand is all that morality asks.
+  CHOICE (per guidelines): that assumption cannot be a premise of the AFA (it
+  would be idle there, and Gardiner's AFA does not say it), so it is made
+  explicit HERE as the defined inline attack target [Research Alone Required]
+  (formula "(and orn ornAlone)"), combining the AFA's own conclusion [AFA9] with
+  the unstated alone clause. The attack holds at formula level (the conclusion
+  negates ornAlone). Gardiner does not say we must not do geoengineering
+  research, so no attack on [AFA9] itself is declared. The map attack is
+  retargeted to [Research Alone Required] accordingly; the inline attack below
+  targets the assumption claim at formula level.
+  Strengthenings: premise (2) grants the profound skepticism for the sake of the
+  objection (per impossibile: it is the AFA's own premise about political
+  inertia, cf. <Profound Skepticism Objection>); premises (3) and (4) are
+  implicit bridging premises not stated as such by Gardiner (premise (1)
+  paraphrases his conditional).
+*/
+
+<Moral Schizophrenia Objection> {implicit_premises: [3, 4]}
+
+(1) If the profound skepticism underwriting the research-only policy is true — so that a large number of alternative policies (mitigation, adaptation, alternative energy, compensation, geopolitical reform) would be preferable, but none are available because of our own political inertia — then the scale of our moral failure in choosing modest research at this point is immense.  // Gardiner §IV.3, span A-moral-schizophrenia
+{
+  formula: "(=> profoundSkepticism immenseFailure)"
+  declarations:
+    "(declare-const profoundSkepticism Bool)": "the profound skepticism underwriting the research-only policy is true: neither mitigation, nor adaptation, nor alternative energy, nor compensation, nor geopolitical reform, nor even more extensive geoengineering research has a realistic chance of political success, so that a large number of preferable alternative policies are unavailable because of our own political inertia"
+    "(declare-const immenseFailure Bool)": "the scale of our moral failure in choosing modest research at this point is immense"
+}
+(2) The profound skepticism underwriting the research-only policy is true: a large number of alternative policies would be preferable, but none are available because of our own political inertia.  // granted for the sake of the objection (per impossibile): the AFA's own premise about political inertia
+{
+  formula: "profoundSkepticism"
+}
+(3) When the alternative policies would be preferable but for one's own political inertia, and one conspicuously refuses all prior (and many nonevil) moral demands, the sense in which one is morally required to pursue the modest research-only policy is sharply attenuated.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> immenseFailure attenuated)"
+  declarations:
+    "(declare-const attenuated Bool)": "the sense in which we are now morally required to pursue the modest research-only policy is sharply attenuated"
+}
+(4) A policy whose moral force is sharply attenuated — demanding the lesser evil for future people while conspicuously refusing all prior (and many nonevil) moral demands to them — is a form of moral schizophrenia, and does not yield an all-things-considered requirement to pursue it.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> attenuated (and schizophrenia (not ornAlone)))"
+  declarations:
+    "(declare-const schizophrenia Bool)": "there is a worrying moral schizophrenia underlying the research-only proposal"
+    "(declare-const ornAlone Bool)": "starting serious research on geoengineering now and nothing else is what morality requires — the AFA's unstated assumption that the research-only demand is all that morality asks"
+}
+-- {"from": [1,2,3,4], "scheme": "Hypothetical syllogism with conjunction (per impossibile: granting the AFA's own premise)"} --
+(5) We should not simply start doing geoengineering research now and nothing else: the sense in which we are now morally required to pursue the modest research-only policy is sharply attenuated, and the AFA's demand that we need to start doing serious research on geoengineering now — and that alone, nothing else — does not hold; there is a worrying moral schizophrenia underlying the proposal.
+{
+  formula: "(and attenuated (not ornAlone))"
+}
+  -> [Research Alone Required]: We are morally required to start serious research on geoengineering now, and the research-only demand is all that morality asks: starting serious research on geoengineering now and nothing else is what morality requires.
+  {
+    formula: "(and orn ornAlone)"
+    declarations:
+      "(declare-const orn Bool)": "we need to start doing serious research on geoengineering now"
+      "(declare-const ornAlone Bool)": "starting serious research on geoengineering now and nothing else is what morality requires — the AFA's unstated assumption that the research-only demand is all that morality asks"
+  }  // the AFA's unstated assumption (standing assumption of its practical upshot, not a premise of the AFA — see comment block and the choice documented there); the conclusion negates ornAlone, so the attack holds at formula level

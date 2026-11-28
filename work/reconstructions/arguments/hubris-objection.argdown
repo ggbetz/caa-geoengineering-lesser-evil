@@ -1,0 +1,44 @@
+/*
+  Logical reconstruction: <Hubris Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-hubris (Gardiner, Arming the Future, §VI "A Climate of Evil",
+  ll. 207–211), supporting [Geoengineering an Evil in the Modest Sense]
+  (C-evil-modest-sense). This span carries what pursuing geoengineering
+  *manifests about us*: climate scientists arguing against geoengineering
+  "commonly imply that pursuing geoengineering manifests arrogance and
+  recklessness" — Kiehl: "the ultimate state of hubris to believe we can
+  control Earth"; "telling the (rest of the) world not to worry about our
+  insatiable use of energy".
+  Strengthenings flagged:
+  - Premise (2) is an implicit bridging premise (a general character-based
+    principle) not stated by Gardiner; he "gestures at the shape the relevant
+    reasons may take" (l. 207) rather than stating the bridge.
+  - Premise (1) hardens the scientists' hedged "it is common to imply" into a
+    flat assertoric claim; the map gist ("Because climate scientists argue
+    that geoengineering expresses hubris and arrogance") supports this.
+  Grounding: the map support edge <+ <Hubris Objection> on
+  [Geoengineering an Evil in the Modest Sense] is grounded by the declared
+  +> from the conclusion (3); the claim node carries no formula.
+*/
+
+<Hubris Objection> {implicit_premises: [2]}
+
+(1) Pursuing geoengineering manifests arrogance and recklessness — hubris: it would take on "the ultimate state of hubris to believe we can control Earth", and it would amount to telling the rest of the world not to worry about our insatiable use of energy rather than addressing it.  // span A-hubris
+{
+  formula: "(and am hubris)"
+  declarations:
+    "(declare-const am Bool)": "we pursue (choose) deliberate albedo modification (geoengineering)"
+    "(declare-const hubris Bool)": "pursuing that option manifests arrogance and recklessness (hubris)"
+}
+(2) A course of action whose pursuit manifests such arrogance and recklessness — hubris towards nature — is something we have serious reason to avoid: an evil in the modest sense.  // implicit bridging premise (strengthening): general character-based principle (see comment block)
+{
+  formula: "(=> hubris evilModest)"
+  declarations:
+    "(declare-const evilModest Bool)": "the option is an evil in the modest sense — something we have serious reason to avoid (the shared claim node [Geoengineering an Evil in the Modest Sense])"
+}
+-- {"from": [1,2], "scheme": "Modus ponens over a general character-based principle (argument from manifested vice)"} --
+(3) Deliberate albedo modification is an evil in the modest sense: something we have serious reason to avoid.
+{
+  formula: "evilModest"
+}
+  +> [Geoengineering an Evil in the Modest Sense]  // grounds the map support edge; the claim node carries no formula

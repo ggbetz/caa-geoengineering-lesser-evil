@@ -1,0 +1,41 @@
+/*
+  Logical reconstruction: <Self-Fulfilling Prophecy Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-self-fulfilling-prophecy (Gardiner, Arming the Future, §IV.2(i)
+  second paragraph, corpus/gardiner_arming-the-future.md l. 127).
+  Strengthenings: premise (3) is an implicit bridging premise; and the
+  conclusion's assertoric form is a strengthening — Gardiner's own text is more
+  hedged ("If this is so, we may have strong reason to limit or resist such
+  research at this stage"); the assertoric "we should not start ... now" follows
+  the map gist's conclusion.
+  Grounding: the conclusion (not orn) contradicts [AFA9] ("we need to start
+  doing serious research on geoengineering now"), grounding the map attack edge
+  from this argument to [AFA9].
+*/
+
+<Self-Fulfilling Prophecy Objection>
+
+(1) The Arm the Future Argument proceeds as if the decision to do research will have no influence on the likelihood of the nightmare situation's arising; but it is not clear what justifies this assumption.  // Gardiner §IV.2(i), span A-self-fulfilling-prophecy
+{
+  formula: "neutralityUnjustified"
+  declarations:
+    "(declare-const neutralityUnjustified Bool)": "it is not clear what justifies the AFA's assumption that the decision to do geoengineering research will have no influence on the likelihood of the nightmare situation's arising"
+    "(declare-const orn Bool)": "we need to start doing serious research on geoengineering now"
+}
+(2) Many people worry that substantial research on geoengineering will itself encourage political inertia on mitigation, and so bring on the nightmare scenario and deployment.  // Gardiner §IV.2(i), span A-self-fulfilling-prophecy
+{
+  formula: "researchBringsNightmare"
+  declarations:
+    "(declare-const researchBringsNightmare Bool)": "substantial research on geoengineering may itself encourage political inertia on mitigation, and so bring on the nightmare scenario and deployment"
+}
+(3) If it is not clear what justifies the assumption that the decision to do research will have no influence on the likelihood of the nightmare situation's arising, and substantial research on geoengineering may itself encourage political inertia on mitigation and so bring on the nightmare scenario and deployment, then we should not start doing serious research on geoengineering now — we do not want to create a self-fulfilling prophecy.  // implicit bridging premise (strengthening): self-fulfilling prophecy
+{
+  formula: "(=> (and neutralityUnjustified researchBringsNightmare) (not orn))"
+}
+-- {"from": [1,2,3], "scheme": "Modus ponens"} --
+(4) We should not start doing serious research on geoengineering now: doing so may create a self-fulfilling prophecy, bringing on the very nightmare scenario the research is meant to prepare for.
+{
+  formula: "(not orn)"
+}
+  -> [AFA9]
+     {formula: "orn"}  // grounds the map attack edge

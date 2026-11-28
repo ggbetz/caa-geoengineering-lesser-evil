@@ -1,0 +1,57 @@
+/*
+  Logical reconstruction: <Other Options Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source spans: A-prevent-emergency AND A-other-options (Gardiner, Arming the
+  Future, §IV.2(ii), ll. 129–137). One reconstruction covers both spans: two
+  parallel inferential lines (prevention; other options on the table) that
+  converge on the shared conclusion — both annotated relations attack [C-afa4].
+  The opening lines of the passage (ll. 129–133: the AFA concedes the nightmare
+  is not yet upon us; pond analogy) are folded into premise (1); the pond-wall
+  and Manhattan-Project analogies appear there as the text gives them.
+  Strengthenings flagged:
+  - Premise (3) is an implicit bridging premise (a generalized dilemma) not
+    stated by Gardiner. Structural strengthening: Gardiner presents each line
+    (prevention; other options) as independently sufficient to deprive the
+    nightmare scenario of its salience; the reconstruction makes the bridge fire
+    on the two lines JOINTLY, so that both inferential lines do work in the one
+    inference (required for premise relevance). Each single line would also
+    sustain his hedged point; the joint bridge is the conservative reading of
+    the converging reconstruction.
+  - The assertoric conclusion (4) strengthens Gardiner's hedges ("perhaps we
+    can prevent", "may be irrelevant", "there may be a presumption"): he argues
+    that the two evils lose their salience, not flatly that no forced choice is
+    possible. The assertoric form follows the map gist's attack on [AFA4]
+    (formula mayFace); a hedged reading would weaken the attack to an undermining.
+  - Premise (2)'s "not evil in any sense" hardens Gardiner's "may be a
+    presumption in favor of alternatives that are (by contrast with
+    geoengineering) not 'evil in any sense'".
+*/
+
+<Other Options Objection>
+
+(1) The Arm the Future Argument explicitly concedes that the nightmare scenario is not yet upon us, so we are merely anticipating the emergency rather than being in it; and when one is only anticipating an emergency, it is perfectly appropriate to consider how the emergency might arise — sometimes the best way to plan for an emergency is to prevent its arising (as one might erect a small wall to stop toddlers falling into a pond). In the present case, even given the failure to reduce emissions directly, a good option of this kind is available: we can prevent the emergency by indirect means, by investing in a massive "Manhattan Project" that produces very cheap alternative energy by 2030.  // span A-prevent-emergency
+{
+  formula: "(and anticipating preventable)"
+  declarations:
+    "(declare-const anticipating Bool)": "we are merely anticipating the climate emergency rather than being in it (the AFA concedes the nightmare scenario is not yet upon us)"
+    "(declare-const preventable Bool)": "a good option is available that will prevent the emergency situation from arising (a massive 'Manhattan Project' for very cheap alternative energy by 2030)"
+}
+(2) Considering how the emergency might arise also puts other options on the table for dealing with it even if it does ultimately come about: we could prepare future people for a massive emergency deployment of existing alternative energy technology (a Strategic Solar Panel Reserve), or establish a robust international climate assistance and refugee program, or both together with any number of other alternatives — options that are, by contrast with geoengineering, not evil in any sense, and whose relative merits should be discussed.  // span A-other-options
+{
+  formula: "optionsAvail"
+  declarations:
+    "(declare-const optionsAvail Bool)": "other options for dealing with the emergency even if it comes about are (or can be put) on the table — emergency deployment of existing alternative technology, international climate assistance and refugee program — alternatives that are not evil in any sense"
+}
+(3) If, while merely anticipating an emergency, a good option is available that will prevent its arising, and other, non-evil options are also available for dealing with it even if it comes about, then the nightmare scenario loses its salience: we do not face a forced choice between allowing the catastrophic impacts of climate change and geoengineering.  // implicit bridging premise (strengthening): generalized dilemma; fires on the two lines jointly (see comment block)
+{
+  formula: "(=> (and preventable optionsAvail) (not mayFace))"
+  declarations:
+    "(declare-const mayFace Bool)": "we may at some point face a forced choice between living with the catastrophic impacts of climate change and geoengineering"
+}
+-- {"from": [1,2,3], "scheme": "Generalized dilemma (modus ponens over a disjunctive bridge)"} --
+(4) It is not the case that we may face a forced choice between living with the catastrophic impacts of climate change and geoengineering: the two evils are not the only alternatives.
+{
+  formula: "(not mayFace)"
+}
+  -> [AFA4]
+  {formula: "mayFace"}  // grounds the map attack edge

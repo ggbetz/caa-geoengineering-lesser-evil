@@ -1,0 +1,67 @@
+/*
+  Logical reconstruction: <Marring Deployers Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-marring-deployers (Gardiner, Arming the Future, §VI, corpus l. 221), labeled [Marring Evils].
+  Target mismatch (documented, not forced): the annotated relation attacks
+  [C-afa7] = map claim [AFA7] (formula "(=> (forced geo cat) (shouldChoose geo))"),
+  but the conclusion below is the epistemic/normative verdict that the AFA's
+  verdict SHOULD NOT BE ACCEPTED, not the first-order negation "if forced, we
+  may still decline geoengineering". One can fail to accept a true claim, so
+  "not accept" does not strictly contradict "should choose". The substantive
+  pressure is on the normative force of the lesser-evil verdict given the
+  marring character of the choice; the inline attack -> [AFA7] is declared
+  anyway to ground the map attack edge (target formula quoted undeclared, as in
+  moral-schizophrenia-objection.argdown), and is left machine-unchecked.
+  Strengthenings: premise (4) strengthens Gardiner's "this may be a marring
+  evil" into the affirmative classification needed for a valid chain, under the
+  technical definition granted in premise (1); premise (5) is an implicit
+  bridging premise not stated as such by Gardiner. Premise (2) paraphrases the
+  span's "harm accrues to different individuals" scenario; premise (3) its
+  "harmed through our agency" consequence.
+  Grounding: the map attack <Marring Evils> -> [AFA7] is grounded by the
+  declared inline attack below.
+*/
+
+<Marring Deployers Objection>
+{
+  implicit_premises: [4, 5]
+}
+
+(1) [Marring Evil]: A marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole.  // span A-marring-deployers: the span's marring vocabulary ("hard to live with", cf. other marring cases) relies on this technical notion
+{
+  formula: "marringDef"
+  declarations:
+    "(declare-const marringDef Bool)": "DEFINITIONAL constant for the technical notion: a marring evil is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole"
+}
+(2) If the harms of geoengineering accrue to individuals other than those with whom the lesser-evil comparison is concerned, then when we choose geoengineering in the forced choice, innocents are harmed through our agency.  // Gardiner §VI: "Suppose, for example, that geoengineering really does cause less harm than climate catastrophe, but that this harm accrues to different individuals"
+{
+  formula: "(=> harmsDifferent innocentsThroughUs)"
+  declarations:
+    "(declare-const harmsDifferent Bool)": "in the forced choice, the harms of geoengineering accrue to individuals other than those with whom the lesser-evil comparison is concerned"
+    "(declare-const innocentsThroughUs Bool)": "when we choose geoengineering in the forced choice, innocents are harmed through our agency"
+}
+(3) In the forced choice, the harms of geoengineering accrue to individuals other than those with whom the lesser-evil comparison is concerned.  // Gardiner §VI: the scenario the span asks us to suppose
+{
+  formula: "harmsDifferent"
+}
+(4) Given the technical notion of a marring evil (1), if innocents are harmed through our agency when we choose the lesser evil, then choosing geoengineering in the forced case would be a marring evil in that technical sense — an evil such that the person forced to choose it can be blighted, unable to come to terms with the choice considered as a whole — something people find, as the expression goes, "hard to live with", even if it is a "lesser" evil overall.  // implicit bridging premise (strengthening): Gardiner's "this may be a marring evil" strengthened to the affirmative classification needed for the chain
+{
+  formula: "(=> (and innocentsThroughUs marringDef) marringGeo)"
+  declarations:
+    "(declare-const marringGeo Bool)": "choosing geoengineering in the forced case would be a marring evil in the technical sense of (1) — an evil such that the person forced to choose it can be blighted, unable to come to terms with the choice considered as a whole — something people find hard to live with, even if a lesser evil overall"
+}
+(5) If choosing geoengineering in the forced case would be a marring evil in the technical sense — something the choosers find hard to live with — then we should not accept that we should choose geoengineering if forced.  // implicit bridging premise (strengthening): a verdict whose upshot is an evil the choosers cannot come to terms with should not be accepted as a recommendation
+{
+  formula: "(=> marringGeo notAccept)"
+  declarations:
+    "(declare-const notAccept Bool)": "we should not accept that we should choose geoengineering if forced"
+}
+-- {"from": [1,2,3,4,5], "scheme": "Definitional classification and defeater (chain of modus ponenses: harms through our agency + technical definition of marring evil -> marring choice -> verdict unacceptable)"} --
+(6) We should not accept that we should choose geoengineering if forced.
+{
+  formula: "notAccept"
+}
+  -> [AFA7]
+  {
+    formula: "(=> (forced geo cat) (shouldChoose geo))"
+  }  // grounds the map attack edge; target formula quoted undeclared, as in moral-schizophrenia-objection.argdown, so the relation is left machine-unchecked (see target-mismatch note above)

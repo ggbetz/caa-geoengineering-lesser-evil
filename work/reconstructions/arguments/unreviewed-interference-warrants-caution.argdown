@@ -1,0 +1,52 @@
+/*
+  Logical reconstruction: <Unreviewed Interference Warrants Caution>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Evidential bridge: renders the annotated claim support (C-debate-absence
+  supports C-caution-verdict, keith_geoengineering.yml) as an explicit argument,
+  grounding the map edge
+  <Unreviewed Interference Warrants Caution> +> [Great Caution Warranted].
+  Source spans: C-debate-absence (Keith, corpus l. 597 — "The disappearance of
+  geoengineering thus signals a lamentable absence of debate about the
+  appropriate extent of human intervention in the management of planetary
+  systems, rather than a rejection of such intervention") and C-caution-verdict
+  (corpus l. 605 — Keith's summary verdict). Premise (1) reuses the map claim
+  node [Absence of Debate] verbatim (the annotation span's label); the conclusion
+  (3) restates the map claim node [Great Caution Warranted] verbatim
+  (same-statement grounding). Premise (2) is an implicit bridging premise not
+  stated as such by Keith — the caution-licensing step from the gist ("the
+  extent of intervention … has gone largely undebated → great caution
+  warranted"). The concessive "although the need for improved environmental
+  problem solving is undeniable" is carried in the claim node's wording; it does
+  no inferential work and is left outside the formalization.
+  Formalization choice: propositional only — the licensing of caution by an
+  undebated extent of intervention is a normative warrant not perspicuously
+  captured beyond the propositional bridge; documented as a deliberate
+  coarse-scale choice.
+*/
+
+<Unreviewed Interference Warrants Caution>
+{
+  implicit_premises: [2]
+}
+
+(1) [Absence of Debate]: The disappearance of geoengineering signals a lamentable absence of debate about deliberate large-scale intervention, not a rejection of such intervention.  // corpus l. 597, span C-debate-absence
+{
+  formula: "undebated"
+  declarations:
+    "(declare-const undebated Bool)": "the appropriate extent of human intervention in the management of planetary systems has gone largely undebated (the disappearance of geoengineering signals this absence of debate, not a rejection of such intervention)"
+}
+(2) An intervention whose appropriate extent has gone largely undebated should be undertaken only with great caution: where questions about the extent of intervention in the management of planetary systems are left largely undebated, great caution is warranted about the further development of such intervention.  // implicit bridging premise (strengthening): caution-licensing principle
+{
+  formula: "(=> undebated caution)"
+  declarations:
+    "(declare-const caution Bool)": "great caution is warranted about deliberate planetary intervention (its further development)"
+}
+-- {"from": [1,2], "scheme": "Caution-licensing (modus ponens)"} --
+(3) [Great Caution Warranted]: Although the need for improved environmental problem solving is undeniable, great caution is warranted about deliberate planetary intervention.  // corpus l. 605, span C-caution-verdict
+{
+  formula: "caution"
+}
+  // same-statement grounding: the conclusion restates the map claim node
+  // [Great Caution Warranted] verbatim, grounding the map edge
+  // <Unreviewed Interference Warrants Caution> +> [Great Caution Warranted]
+

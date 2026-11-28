@@ -1,0 +1,69 @@
+/*
+  Logical reconstruction: <Inflicting Marring Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-inflicting-marring (Gardiner, Arming the Future, §V.4, l. 199);
+  concept grounded by <Marring Evil Dispute> and the map claim [Marring Evil]
+  (C-marring-evil-definition, l. 195).
+  Target mismatch (documented, not forced): the annotated relation attacks
+  [C-afa7] = map claim [AFA7] (formula "(=> (forced geo cat) (shouldChoose
+  geo))" = "If we are forced to choose, we should choose geoengineering."),
+  but the objection's conclusion does not literally contradict that
+  conditional. The inflicting-blights reasoning attacks the ACCEPTABILITY of
+  the lesser-evil principle as applied to the AFA's forced choice: we should
+  not ACCEPT that we should choose geoengineering if forced. The inline attack
+  -> [AFA7] {formula: "(=> (forced geo cat) (shouldChoose geo))"} is declared anyway to ground the
+  map attack edge; it does not express a formula-level contradiction (target
+  formula's consequent quoted undeclared, as in moral-schizophrenia-objection,
+  so the relation is left machine-unchecked).
+  Strengthenings flagged:
+  - Premise (4) is an implicit bridging premise (strengthening) linking the
+    AFA's own forced-choice scenario to the marring-situation category; the
+    text (l. 201) applies marring situations to climate change via other
+    cases (Bangladeshi parents; a future generation burning fossil fuel), so
+    the application to the AFA's geoengineering choice is an extension.
+  - Premise (5) is an implicit bridging premise (strengthening) converting the
+    stronger-reason / blighting-evil verdict into non-acceptance of the AFA's
+    lesser-evil verdict.
+  Grounding: the map attack -> [AFA7] is grounded by the declared inline
+  attack; its relation to the conclusion is the documented mismatch above.
+  Formalization note: the lint requires a formula on every numbered premise,
+  so [Marring Evil] is formalized as the definitional constant marringDef.
+*/
+
+<Inflicting Marring Objection> {implicit_premises: [4, 5]}
+
+(1) [Marring Evil]: A marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole.
+{
+  formula: "marringDef"
+  declarations:
+    "(declare-const marringDef Bool)": "a marring evil (definition, C-marring-evil-definition, l. 195) is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole"
+    "(declare-const marringWrong Bool)": "putting someone in a marring situation is a special kind of moral wrong that greatly increases the moral gravity of the action: we have much stronger reason to avoid it than a situation of merely (normally) bad options"
+    "(declare-const inflictingEvil Bool)": "unnecessarily inflicting a marring choice on others — ignoring the much stronger reason to avoid it — itself counts as an evil that blights our lives"
+    "(declare-const geoMarring Bool)": "the forced choice between geoengineering and living with the catastrophic impacts of climate change that the AFA anticipates would be a marring situation: geoengineering would be chosen as the lesser evil, and such a choice can blight the chooser's life"
+    "(declare-const notAccept Bool)": "we should not accept that we should choose geoengineering if forced"
+}
+(2) Putting someone in a marring situation — one where they might be required (or have strong reason) to incur such an evil — constitutes a special kind of moral wrong, or at least one which greatly increases the moral gravity of the action: there is a significant moral difference between putting others in a situation where they must choose between (normally) bad options, and putting them in a situation where their choice will tarnish or even blight their lives; other things being equal, we have much stronger reason to avoid the latter situation.  // span A-inflicting-marring; presupposes (1)
+{
+  formula: "marringWrong"
+}
+(3) Indeed, this reason may be so strong that ignoring it — and so unnecessarily inflicting a marring choice on others — itself counts as an evil that blights our lives.  // span A-inflicting-marring
+{
+  formula: "inflictingEvil"
+}
+(4) If a marring evil is, by definition, an evil such that the person forced to choose it can be blighted, then the forced choice between geoengineering and living with the catastrophic impacts of climate change that the AFA anticipates would be such a marring situation: geoengineering would be chosen as the lesser evil, and the person forced to choose it can be blighted, unable to come to terms with the choice considered as a whole.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> marringDef geoMarring)"
+}
+(5) If putting someone in a marring situation is a special kind of moral wrong that we have much stronger reason to avoid, and unnecessarily inflicting a marring choice on others is itself an evil that blights our lives, and the AFA's anticipated forced choice would be such a marring situation, then we should not accept the lesser-evil verdict for that situation: we should not accept that we should choose geoengineering if forced.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and marringWrong inflictingEvil geoMarring) notAccept)"
+}
+-- {"from": [1,2,3,4,5], "scheme": "Practical objection (stronger-reason / moral remainder against the lesser-evil principle)"} --
+(6) We should not accept that we should choose geoengineering if forced.
+{
+  formula: "notAccept"
+}
+  -> [AFA7]
+  {
+    formula: "(=> (forced geo cat) (shouldChoose geo))"
+  }  // target formula's consequent quoted undeclared: grounds the map attack edge; the objection attacks the acceptability of the lesser-evil principle, not the conditional formula itself (see comment block)

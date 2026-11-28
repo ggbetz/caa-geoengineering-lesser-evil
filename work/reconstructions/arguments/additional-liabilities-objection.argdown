@@ -1,0 +1,68 @@
+/*
+  Logical reconstruction: <Additional Liabilities Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source spans: A-additional-liabilities AND A-remedies-owed (Gardiner, Arming
+  the Future, §IV.2(iii), ll. 139–147). One reconstruction covers both spans:
+  premises (1)-(2) are the A-additional-liabilities material, premise (3) and
+  the conclusion fold in the A-remedies-owed material (perpetrator's duties,
+  compensation fund, global safety net, graver risks, punitive liability).
+
+  TARGET (implicit-assumption repair): the annotated relations (both spans)
+  attack [C-afa9] = map claim [AFA9] (formula "orn": "we need to start doing
+  serious research on geoengineering now"). But Gardiner does not deny that we
+  should research geoengineering; he denies that research is ENOUGH — the real
+  target is the AFA's UNSTATED ASSUMPTION that research on geoengineering is all
+  that current people owe future generations. CHOICE (per guidelines): that
+  assumption cannot be a premise of the AFA (it would be idle there, and
+  Gardiner's AFA does not say it), so it is made explicit HERE as the defined
+  inline attack target [Research Suffices] (formula "(and orn ornSuffices)"),
+  combining the AFA's own conclusion [AFA9] with the unstated sufficiency
+  clause. The attack holds at formula level (the conclusion negates ornSuffices).
+  The map edge is retargeted to [Research Suffices] accordingly.
+
+  Strengthenings flagged:
+  - Premise (3) is an implicit bridging premise (the perpetrator's-duties
+    principle); Gardiner argues it with the ordinary moral judgment about
+    perpetrators ("we usually do not think it enough ... to offer the victims
+    an evil way out"), not as a stated premise.
+  - The knowingly-failing aggravation clause (liability to even greater
+    burdens, compensatory and punitive) is folded into premise (3); it is
+    Gardiner's "second remark", conditional on a partly self-interested,
+    calculated failure — the reconstruction asserts it unconditionally.
+  - The conclusion's assertoric "owe more" hardens Gardiner's "much more
+    seems required".
+*/
+
+<Additional Liabilities Objection>
+
+(1) The Arm the Future Argument concedes that it is probably not the current generation that will actually make the decision to deploy the lesser evil: if the nightmare scenario arises, it will confront future generations, not us; the argument obscures this by referring to what "we" will be forced to choose, where "we" is some temporally extended sense such as humanity as such.  // span A-additional-liabilities
+{
+  formula: "futureDecides"
+  declarations:
+    "(declare-const futureDecides Bool)": "the decision to deploy geoengineering, should the nightmare scenario arise, will fall to future generations rather than to the current generation (which the AFA's temporally extended 'we' obscures)"
+}
+(2) The potential crisis is to be brought about by the current generation's own moral failure — its failure to pursue better climate policies.  // span A-additional-liabilities
+{
+  formula: "ourFailure"
+  declarations:
+    "(declare-const ourFailure Bool)": "the potential climate crisis, should it arise, would be brought about by the current generation's own moral failure (its failure to pursue better climate policies)"
+}
+(3) If the deployment decision will fall to future generations, and the potential crisis would be brought about by the current generation's own moral failure, then the current generation owes future generations much more than research on geoengineering: substantial obligations to help them find better alternatives and to compensate them — potentially a very substantial compensation fund, a massive climate assistance and refugee program amounting to a global safety net, and readiness to run graver risks ourselves (attempting risky geoengineering on ourselves); and a failure made knowingly, partly because a lesser-evil solution will still be available to the victims, makes the current generation liable to even greater burdens, compensatory and punitive — so it is not the case that research on geoengineering is all that current people owe future generations.  // implicit bridging premise (strengthening): the perpetrator's-duties principle; its final clause negates the AFA's unstated assumption (see comment block)
+{
+  formula: "(=> (and futureDecides ourFailure) (and oweMore (not ornSuffices)))"
+  declarations:
+    "(declare-const oweMore Bool)": "the current generation owes future generations much more than research on geoengineering: substantial help toward better alternatives, a very substantial compensation fund, potentially a massive climate assistance and refugee program amounting to a global safety net, and readiness to run graver risks ourselves"
+    "(declare-const ornSuffices Bool)": "research on geoengineering is all that current people owe future generations — the AFA's unstated assumption that the research-only demand suffices"
+}
+-- {"from": [1,2,3], "scheme": "Practical syllogism (perpetrator's obligations)"} --
+(4) [Much More Than Research]: Current people owe future generations much more than research on geoengineering: a very substantial compensation fund, potentially a massive climate assistance and refugee program amounting to a global safety net, and readiness to run graver risks ourselves — and, where the failure is calculated, liability to even greater burdens, compensatory and punitive; research on geoengineering is not all that current people owe future generations.
+{
+  formula: "(and oweMore (not ornSuffices))"
+}
+  -> [Research Suffices]: Research on geoengineering is all that current people owe future generations: we need to start doing serious research on geoengineering now, and having done so we need not and should not do more — e.g. deploy geoengineering or pursue other major means of addressing the crisis.
+  {
+    formula: "(and orn ornSuffices)"
+    declarations:
+      "(declare-const orn Bool)": "we need to start doing serious research on geoengineering now"
+      "(declare-const ornSuffices Bool)": "research on geoengineering is all that current people owe future generations — the AFA's unstated assumption that the research-only demand suffices"
+  }  // the AFA's unstated assumption (standing assumption of its practical upshot, not a premise of the AFA — see comment block and the choice documented there); the conclusion negates ornSuffices, so the attack holds at formula level

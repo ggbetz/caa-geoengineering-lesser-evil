@@ -1,0 +1,45 @@
+/*
+  Logical reconstruction: <Knowledge Displacement Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-knowledge-displacement (Gardiner, Arming the Future, §III).
+  Strengthening: premise (3) is an implicit bridging premise (if-then connecting
+  the two stated premises to the negation of the knowledge-sufficiency conjunct).
+  Grounding rationale: the conclusion `not ks` contradicts the shared
+  [Research-First Package] (which conjuncts `ks`), so the inline `->` grounds the
+  map's undercuts/attacks edge from this argument to <Research First Argument>.
+*/
+
+<Knowledge Displacement Objection> {implicit_premises: [3]}
+
+(1) In the real world, resources for research are limited: we cannot fully fund everything, so projects compete with one another for funding and expertise; if we prioritize geoengineering research, other knowledge-enhancing projects will be displaced.
+{
+  formula: "displacesOthers"
+  declarations:
+    "(declare-const displacesOthers Bool)": "prioritizing geoengineering research would displace other knowledge-enhancing projects, research resources being limited"
+}
+(2) Some rationale is needed for such a displacement, and the mere fact that the favored project enhances knowledge does not supply it.
+{
+  formula: "noKnowledgeRationale"
+  declarations:
+    "(declare-const noKnowledgeRationale Bool)": "the mere fact that a research project enhances knowledge does not supply the rationale needed for displacing other knowledge-enhancing projects"
+}
+(3) If prioritizing geoengineering research would displace other knowledge-enhancing projects, and the mere fact of knowledge-enhancement does not supply the rationale needed for that displacement, then that geoengineering research enhances knowledge is not by itself a sufficient reason to support it. // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and displacesOthers noKnowledgeRationale) (not ks))"
+  declarations:
+    "(declare-const ks Bool)": "that serious scientific research on geoengineering options enhances knowledge — helping to weed out bad proposals and to encourage good ones — is by itself a sufficient reason to support it"
+}
+-- {"from": [1,2,3], "scheme": "Modus ponens"} --
+(4) [Knowledge Not Sufficient]: That geoengineering research enhances knowledge is not by itself a sufficient reason to support it: prioritizing it would displace other knowledge-enhancing projects, and some rationale is needed for this displacement.
+{
+  formula: "(not ks)"
+}
+  -> [Research-First Package]
+     {
+       formula: "(and (=> d (and r g)) ks sep)"
+       declarations:
+         "(declare-const d Bool)": "we will be in a position to deploy geoengineering should the scenario arise"
+         "(declare-const r Bool)": "serious scientific research on geoengineering options has been started soon"
+         "(declare-const g Bool)": "the research has yielded good, weeded-out concrete proposals"
+         "(declare-const sep Bool)": "questions about research on geoengineering can be separated from those concerning deployment: research and publication can go on under a moratorium on testing or deploying geoengineering"
+     }

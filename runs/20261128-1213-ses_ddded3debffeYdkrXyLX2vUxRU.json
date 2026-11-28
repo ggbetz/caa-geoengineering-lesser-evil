@@ -1,0 +1,1724 @@
+{
+  "schema": 1,
+  "id": "ses_ddded3debffeYdkrXyLX2vUxRU",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.2",
+    "commit": "f542376",
+    "dirty": false
+  },
+  "client": "run",
+  "label": null,
+  "started": "2026-11-28T12:13:04Z",
+  "ended": "2026-11-28T13:52:39Z",
+  "human_turns": 1,
+  "sessions": [
+    {
+      "id": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "parent": null,
+      "role": "project-manager",
+      "title": "Argumentation corpus analysis run",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:13:04Z",
+      "ended": "2026-11-28T13:52:39Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 130,
+          "tokens": {
+            "input": 215610,
+            "output": 38102,
+            "reasoning": 6779,
+            "cache_read": 9311552,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 141,
+      "tool_failures": 7,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddecf4d1ffeTzaPkmQHroaVTO",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Create synopsis stub",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:13:23Z",
+      "ended": "2026-11-28T12:13:31Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 5,
+          "tokens": {
+            "input": 9167,
+            "output": 601,
+            "reasoning": 53,
+            "cache_read": 31232,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 5,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddecaca6ffeeb8FPaN7F75Hf9",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "research-assistant",
+      "title": "Survey corpus themes",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:13:41Z",
+      "ended": "2026-11-28T12:14:00Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 43281,
+            "output": 3195,
+            "reasoning": 265,
+            "cache_read": 167936,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 12,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddec420dffeQyzVrET7bZlGDN",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Draft coarse synopsis",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:14:08Z",
+      "ended": "2026-11-28T12:14:40Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 7,
+          "tokens": {
+            "input": 22726,
+            "output": 3984,
+            "reasoning": 155,
+            "cache_read": 95872,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 11,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddeba7dfffe9toMKVN9dq2dKc",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "governance-steward",
+      "title": "RFC: key argument selection",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:14:48Z",
+      "ended": "2026-11-28T12:15:49Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 27736,
+            "output": 3391,
+            "reasoning": 851,
+            "cache_read": 142080,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 12,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddeb8d25ffeHymKsXAyhHdjUE",
+      "parent": "ses_dddeba7dfffe9toMKVN9dq2dKc",
+      "role": "research-assistant",
+      "title": "Method basis for argument-selection RFC",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:14:55Z",
+      "ended": "2026-11-28T12:15:24Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 11,
+          "tokens": {
+            "input": 21007,
+            "output": 1783,
+            "reasoning": 1258,
+            "cache_read": 145779,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 17,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddea90fcffedx6bzBXS480DeG",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "governance-steward",
+      "title": "Stage-two spec checkpoint",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:15:59Z",
+      "ended": "2026-11-28T12:16:05Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 3,
+          "tokens": {
+            "input": 22563,
+            "output": 924,
+            "reasoning": 191,
+            "cache_read": 7168,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 5,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddea65bcffepY2ZljHKFadrI5",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "First-pass annotations slice",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:16:10Z",
+      "ended": "2026-11-28T12:18:03Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 13,
+          "tokens": {
+            "input": 64370,
+            "output": 6361,
+            "reasoning": 12846,
+            "cache_read": 401088,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddde88799ffe5Kr80pFUMJUdZ4",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Build initial argument map",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:18:13Z",
+      "ended": "2026-11-28T12:19:36Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 23,
+          "tokens": {
+            "input": 38922,
+            "output": 5720,
+            "reasoning": 6653,
+            "cache_read": 677632,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_ddde7181fffeEHN8BI5ZUIoBNa",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Fix alignment labels, Keith stub",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:19:47Z",
+      "ended": "2026-11-28T12:20:24Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 16,
+          "tokens": {
+            "input": 97584,
+            "output": 4002,
+            "reasoning": 957,
+            "cache_read": 504704,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 28,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddde67250ffe6G7xhcNjCufbWv",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Fix Research First edge direction",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:20:29Z",
+      "ended": "2026-11-28T12:20:43Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 20896,
+            "output": 668,
+            "reasoning": 449,
+            "cache_read": 77504,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddde60d9dffeuMISlIbGyM8mRE",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Draft first reconstructions",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:20:55Z",
+      "ended": "2026-11-28T12:22:46Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 24,
+          "tokens": {
+            "input": 32961,
+            "output": 3155,
+            "reasoning": 11923,
+            "cache_read": 624512,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 29,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddde43ef0ffevR4vXKgs215jug",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Split Research First Argument",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:22:53Z",
+      "ended": "2026-11-28T12:24:07Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 30,
+          "tokens": {
+            "input": 17362,
+            "output": 5026,
+            "reasoning": 4029,
+            "cache_read": 451712,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 31,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddde31793ffe16LV3ePLEqPyWI",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Retarget RFA edges in map",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:24:09Z",
+      "ended": "2026-11-28T12:25:01Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 31,
+          "tokens": {
+            "input": 17128,
+            "output": 2305,
+            "reasoning": 2639,
+            "cache_read": 408640,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 31,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_ddde22eebffeWEFJTbLrXOU5aI",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Resolve RFA alignment warnings",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:25:09Z",
+      "ended": "2026-11-28T12:25:20Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 25044,
+            "output": 886,
+            "reasoning": 220,
+            "cache_read": 96192,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 13,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddde1dce9ffe6Ouu50TNAT4aND",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Formalize CE and RFA arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:25:30Z",
+      "ended": "2026-11-28T12:27:06Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 25,
+          "tokens": {
+            "input": 15780,
+            "output": 4149,
+            "reasoning": 8245,
+            "cache_read": 515264,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 29,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddde02f58ffe7IvtIL9O619Oha",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Reconstruct AFA umbrella",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:27:20Z",
+      "ended": "2026-11-28T12:30:13Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 59,
+          "tokens": {
+            "input": 40955,
+            "output": 6303,
+            "reasoning": 13621,
+            "cache_read": 2288704,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 64,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddddd6c99ffeaIdyL5hTIH9fv9",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Annotate Keith sections",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:30:21Z",
+      "ended": "2026-11-28T12:31:52Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 23,
+          "tokens": {
+            "input": 38410,
+            "output": 3585,
+            "reasoning": 6578,
+            "cache_read": 631488,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 30,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddddbd23cffezKYxfHDYd60Arx",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Extend map with Keith nodes",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:32:06Z",
+      "ended": "2026-11-28T12:33:07Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 27,
+          "tokens": {
+            "input": 18051,
+            "output": 4076,
+            "reasoning": 4130,
+            "cache_read": 569728,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 28,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddddac2a3ffeYnUcA3sVvCRt25",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Reconstruct objections batch 1",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:33:15Z",
+      "ended": "2026-11-28T12:42:19Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 39,
+          "tokens": {
+            "input": 150612,
+            "output": 14201,
+            "reasoning": 53796,
+            "cache_read": 2355968,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 53,
+      "tool_failures": 1,
+      "tool_refusals": 2
+    },
+    {
+      "id": "ses_dddd57878ffe2Om0f53833volw",
+      "parent": "ses_ddddac2a3ffeYnUcA3sVvCRt25",
+      "role": "reconstructor",
+      "title": "Reconstruct acidification + knife objections",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:39:02Z",
+      "ended": "2026-11-28T12:39:34Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 19,
+          "tokens": {
+            "input": 18500,
+            "output": 2733,
+            "reasoning": 75,
+            "cache_read": 247040,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddd4dcb7ffednSzNqV24F9119",
+      "parent": "ses_ddddac2a3ffeYnUcA3sVvCRt25",
+      "role": "reconstructor",
+      "title": "Reconstruct unilateralism + hubris objections",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:39:42Z",
+      "ended": "2026-11-28T12:40:35Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 27,
+          "tokens": {
+            "input": 22657,
+            "output": 4736,
+            "reasoning": 372,
+            "cache_read": 388352,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 27,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddd3ef5fffe9HUZeJRWDDygT4",
+      "parent": "ses_ddddac2a3ffeYnUcA3sVvCRt25",
+      "role": "reconstructor",
+      "title": "Reconstruct knowledge-displacement + trivial-research objections",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:40:42Z",
+      "ended": "2026-11-28T12:41:22Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 22,
+          "tokens": {
+            "input": 19302,
+            "output": 2849,
+            "reasoning": 381,
+            "cache_read": 278784,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 22,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddd336cbffeGKrumYZFjllYuD",
+      "parent": "ses_ddddac2a3ffeYnUcA3sVvCRt25",
+      "role": "reconstructor",
+      "title": "Reconstruct morally-bad-projects + blur objections",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:41:30Z",
+      "ended": "2026-11-28T12:42:04Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 20,
+          "tokens": {
+            "input": 19764,
+            "output": 2586,
+            "reasoning": 235,
+            "cache_read": 269568,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 20,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddd253cfffe3Gn35dBbCbxreq",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Reconstruct objections batch 2",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:42:28Z",
+      "ended": "2026-11-28T12:48:41Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 28,
+          "tokens": {
+            "input": 55540,
+            "output": 7288,
+            "reasoning": 5477,
+            "cache_read": 872896,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 33,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddd15fd7ffeTuYuN3R22XzKSQ",
+      "parent": "ses_dddd253cfffe3Gn35dBbCbxreq",
+      "role": "reconstructor",
+      "title": "Reconstruct Which Nightmare + Self-Fulfilling Prophecy",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:43:30Z",
+      "ended": "2026-11-28T12:44:56Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 35,
+          "tokens": {
+            "input": 40066,
+            "output": 3529,
+            "reasoning": 9393,
+            "cache_read": 1044032,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 42,
+      "tool_failures": 0,
+      "tool_refusals": 3
+    },
+    {
+      "id": "ses_dddcfef0dffeaQ2z8288ISwe8d",
+      "parent": "ses_dddd253cfffe3Gn35dBbCbxreq",
+      "role": "reconstructor",
+      "title": "Reconstruct Other Options + Additional Liabilities",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:45:05Z",
+      "ended": "2026-11-28T12:46:42Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 33,
+          "tokens": {
+            "input": 31724,
+            "output": 5640,
+            "reasoning": 9674,
+            "cache_read": 961472,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 39,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddce571affeMstxFRSsdGUCqz",
+      "parent": "ses_dddd253cfffe3Gn35dBbCbxreq",
+      "role": "reconstructor",
+      "title": "Reconstruct Profound Skepticism + Moral Schizophrenia",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:46:49Z",
+      "ended": "2026-11-28T12:47:51Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 20,
+          "tokens": {
+            "input": 26290,
+            "output": 4766,
+            "reasoning": 5676,
+            "cache_read": 472896,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddcc8904ffeM9zXrcX2t17LOc",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Reconstruct objections batch 3",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:48:47Z",
+      "ended": "2026-11-28T13:01:32Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 41,
+          "tokens": {
+            "input": 62311,
+            "output": 10998,
+            "reasoning": 10517,
+            "cache_read": 1725184,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 53,
+      "tool_failures": 4,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dddcbc702ffdIklXOtlDgSEHN4",
+      "parent": "ses_dddcc8904ffeM9zXrcX2t17LOc",
+      "role": "reconstructor",
+      "title": "Reconstruct Opacity + Denial",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:49:37Z",
+      "ended": "2026-11-28T12:50:32Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 23,
+          "tokens": {
+            "input": 83505,
+            "output": 4948,
+            "reasoning": 2748,
+            "cache_read": 400192,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 27,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddcadb8cffecXVWkeulIbjATS",
+      "parent": "ses_dddcc8904ffeM9zXrcX2t17LOc",
+      "role": "reconstructor",
+      "title": "Reconstruct Unthinkable + Survival Analogy",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:50:37Z",
+      "ended": "2026-11-28T12:52:54Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 34,
+          "tokens": {
+            "input": 136021,
+            "output": 9379,
+            "reasoning": 10624,
+            "cache_read": 1029376,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 35,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddc8b819ffenh3Z88u4C4zgJD",
+      "parent": "ses_dddcc8904ffeM9zXrcX2t17LOc",
+      "role": "reconstructor",
+      "title": "Reconstruct Marring Evil Dispute + Inflicting Marring",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:52:57Z",
+      "ended": "2026-11-28T12:55:26Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 49,
+          "tokens": {
+            "input": 103718,
+            "output": 10237,
+            "reasoning": 8890,
+            "cache_read": 1430464,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 49,
+      "tool_failures": 2,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dddc663c3ffe9i2La4xVVH4aWB",
+      "parent": "ses_dddcc8904ffeM9zXrcX2t17LOc",
+      "role": "reconstructor",
+      "title": "Reconstruct Climate Marring + Tarnishing Choice",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:55:30Z",
+      "ended": "2026-11-28T12:58:22Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 31,
+          "tokens": {
+            "input": 133619,
+            "output": 22635,
+            "reasoning": 21686,
+            "cache_read": 1548864,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 32,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dddc3b0beffeTTUBY9UokY05EP",
+      "parent": "ses_dddcc8904ffeM9zXrcX2t17LOc",
+      "role": "reconstructor",
+      "title": "Reconstruct Marring Deployers + Fouled Nest",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:58:27Z",
+      "ended": "2026-11-28T12:59:28Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 18,
+          "tokens": {
+            "input": 67725,
+            "output": 4334,
+            "reasoning": 4716,
+            "cache_read": 265152,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 19,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dddc2b300ffeHGcA6aqcXyW5uF",
+      "parent": "ses_dddcc8904ffeM9zXrcX2t17LOc",
+      "role": "reconstructor",
+      "title": "Reconstruct Hubris + Symptom-Treating",
+      "outcome": "succeeded",
+      "started": "2026-11-28T12:59:32Z",
+      "ended": "2026-11-28T13:00:53Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 43,
+          "tokens": {
+            "input": 98089,
+            "output": 5803,
+            "reasoning": 2784,
+            "cache_read": 876160,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 44,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dddc0c928ffeL0XQDYGMdyXrZ7",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Split Marring Evils node",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:01:37Z",
+      "ended": "2026-11-28T13:02:20Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 21,
+          "tokens": {
+            "input": 40392,
+            "output": 2928,
+            "reasoning": 1702,
+            "cache_read": 360192,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 26,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dddc017c7ffel0N6TWp0E1HFUE",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Relabel marring items",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:02:23Z",
+      "ended": "2026-11-28T13:02:45Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 25059,
+            "output": 1389,
+            "reasoning": 74,
+            "cache_read": 86720,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 18,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddbfb010ffejRNmkGVUmVuMU8",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Reconstruct Keith arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:02:49Z",
+      "ended": "2026-11-28T13:09:24Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 45,
+          "tokens": {
+            "input": 74297,
+            "output": 8812,
+            "reasoning": 64308,
+            "cache_read": 2649600,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 54,
+      "tool_failures": 0,
+      "tool_refusals": 2
+    },
+    {
+      "id": "ses_dddbb0421ffeqNK6UC24vF27Hp",
+      "parent": "ses_dddbfb010ffejRNmkGVUmVuMU8",
+      "role": "reconstructor",
+      "title": "Batch 4 pair 1: Fallback + Cost Comparison",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:07:55Z",
+      "ended": "2026-11-28T13:08:11Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 13855,
+            "output": 2532,
+            "reasoning": 49,
+            "cache_read": 103488,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddbaafc2ffeg8IDiwP5QNMn0Q",
+      "parent": "ses_dddbfb010ffejRNmkGVUmVuMU8",
+      "role": "reconstructor",
+      "title": "Batch 4 pair 2: Security + Moral Hazard",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:08:17Z",
+      "ended": "2026-11-28T13:08:32Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 12771,
+            "output": 2192,
+            "reasoning": 77,
+            "cache_read": 94336,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 9,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddba602affeuZuCMGww2jTkcZ",
+      "parent": "ses_dddbfb010ffejRNmkGVUmVuMU8",
+      "role": "reconstructor",
+      "title": "Batch 4 pair 3: Pragmatic Ethical Objections",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:08:37Z",
+      "ended": "2026-11-28T13:08:48Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 6,
+          "tokens": {
+            "input": 14325,
+            "output": 1707,
+            "reasoning": 77,
+            "cache_read": 60800,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 6,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddb98badffedD0V6wzJpYntba",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Fix Keith map grounding",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:09:32Z",
+      "ended": "2026-11-28T13:11:43Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 41,
+          "tokens": {
+            "input": 44885,
+            "output": 4294,
+            "reasoning": 9066,
+            "cache_read": 976000,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 48,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddb784a2ffevLdhNlOFjS4Hq0",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Relabel A-com-marginal-cost",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:11:45Z",
+      "ended": "2026-11-28T13:11:55Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 17795,
+            "output": 703,
+            "reasoning": 0,
+            "cache_read": 67328,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 8,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddb74825ffee7dc6WDqe2FJyE",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Explicit AFA assumptions",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:12:00Z",
+      "ended": "2026-11-28T13:15:21Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 36,
+          "tokens": {
+            "input": 63032,
+            "output": 7506,
+            "reasoning": 20196,
+            "cache_read": 1526336,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 42,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddb42fe6ffe0O4fceiVIG5v6J",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Retarget AFA attack edges",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:15:23Z",
+      "ended": "2026-11-28T13:16:50Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 25,
+          "tokens": {
+            "input": 30592,
+            "output": 2097,
+            "reasoning": 5744,
+            "cache_read": 344384,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 28,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddb2d34cffenRDLsysmaolV2q",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Retarget annotated attacks",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:16:52Z",
+      "ended": "2026-11-28T13:19:13Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 35,
+          "tokens": {
+            "input": 57627,
+            "output": 6754,
+            "reasoning": 20931,
+            "cache_read": 1182208,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 36,
+      "tool_failures": 1,
+      "tool_refusals": 2
+    },
+    {
+      "id": "ses_dddb0a61bffeVVyQFpjpzZMZ4e",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Link assumption claim nodes",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:19:15Z",
+      "ended": "2026-11-28T13:19:34Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 11,
+          "tokens": {
+            "input": 10834,
+            "output": 1330,
+            "reasoning": 166,
+            "cache_read": 92160,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 13,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddb053b7ffeDc5nqPOjmaNrW7",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Label assumption claim items",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:19:36Z",
+      "ended": "2026-11-28T13:19:49Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 24743,
+            "output": 1207,
+            "reasoning": 73,
+            "cache_read": 85760,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddafdc51ffewlHjlkAyopaKvH",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "review-lead",
+      "title": "M6 quality review",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:20:07Z",
+      "ended": "2026-11-28T13:26:54Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 46,
+          "tokens": {
+            "input": 92024,
+            "output": 8471,
+            "reasoning": 12654,
+            "cache_read": 2400256,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 53,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_dddadd0adffehGR2kOW6fowSGS",
+      "parent": "ses_dddafdc51ffewlHjlkAyopaKvH",
+      "role": "research-assistant",
+      "title": "Critic pass over CAA",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:22:21Z",
+      "ended": "2026-11-28T13:24:35Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 53,
+          "tokens": {
+            "input": 86035,
+            "output": 10506,
+            "reasoning": 5625,
+            "cache_read": 2435200,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 66,
+      "tool_failures": 2,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda9713bffeg6Pl57ICJG4riA",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "governance-steward",
+      "title": "RFC 0002 R1 reworks",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:27:07Z",
+      "ended": "2026-11-28T13:28:38Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 17035,
+            "output": 2504,
+            "reasoning": 678,
+            "cache_read": 110848,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 12,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda94aa1ffeDP94HDpyqk50XE",
+      "parent": "ses_ddda9713bffeg6Pl57ICJG4riA",
+      "role": "research-assistant",
+      "title": "Method basis for RFC 0002",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:27:17Z",
+      "ended": "2026-11-28T13:28:23Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 23,
+          "tokens": {
+            "input": 36468,
+            "output": 3687,
+            "reasoning": 3451,
+            "cache_read": 521472,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 34,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda7faf7ffe4pnfbytDgLiY7w",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Execute RFC 0002 reworks",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:28:43Z",
+      "ended": "2026-11-28T13:29:48Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 19,
+          "tokens": {
+            "input": 35710,
+            "output": 4877,
+            "reasoning": 5553,
+            "cache_read": 384256,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 23,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda6e1e2ffebHmhXNz6j5xBhx",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "R1 map restructuring",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:29:55Z",
+      "ended": "2026-11-28T13:31:44Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 29,
+          "tokens": {
+            "input": 30202,
+            "output": 4618,
+            "reasoning": 5909,
+            "cache_read": 768832,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 41,
+      "tool_failures": 1,
+      "tool_refusals": 2
+    },
+    {
+      "id": "ses_ddda530d9ffeu5Yelt2XyDLFZ4",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Relabel AFA surface span",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:31:46Z",
+      "ended": "2026-11-28T13:31:59Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 20567,
+            "output": 1185,
+            "reasoning": 86,
+            "cache_read": 88832,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 11,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda4e7d3ffe7ZXEMjlUhPqgmg",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Split AFA for AFA7 edge",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:32:05Z",
+      "ended": "2026-11-28T13:33:33Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 33,
+          "tokens": {
+            "input": 37499,
+            "output": 7453,
+            "reasoning": 5070,
+            "cache_read": 655616,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 34,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda38047ffeBIykmvFa2cX8JM",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Retarget umbrella edges",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:33:37Z",
+      "ended": "2026-11-28T13:35:24Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 22,
+          "tokens": {
+            "input": 20457,
+            "output": 3319,
+            "reasoning": 3990,
+            "cache_read": 331072,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 22,
+      "tool_failures": 0,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_ddda2b346ffeCj6PeaJSF6aYYE",
+      "parent": "ses_ddda38047ffeBIykmvFa2cX8JM",
+      "role": "research-assistant",
+      "title": "Explain CUE implicitIsPremise conflict",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:34:29Z",
+      "ended": "2026-11-28T13:35:07Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 5,
+          "tokens": {
+            "input": 20997,
+            "output": 1410,
+            "reasoning": 4374,
+            "cache_read": 48640,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 8,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda1d835ffe0jQlPeaECVOdZJ",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Fix implicit premise list",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:35:25Z",
+      "ended": "2026-11-28T13:35:33Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 5,
+          "tokens": {
+            "input": 17016,
+            "output": 986,
+            "reasoning": 62,
+            "cache_read": 34048,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 8,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda1b01fffew9fTux2Gc6nTew",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Fix surface-appeal supports",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:35:35Z",
+      "ended": "2026-11-28T13:35:51Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 10,
+          "tokens": {
+            "input": 29975,
+            "output": 642,
+            "reasoning": 0,
+            "cache_read": 96000,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddda13c4affe3ot91jgK4EYqzg",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Consolidation pass: map",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:36:05Z",
+      "ended": "2026-11-28T13:38:23Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 45,
+          "tokens": {
+            "input": 37833,
+            "output": 7416,
+            "reasoning": 9947,
+            "cache_read": 1627456,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 65,
+      "tool_failures": 3,
+      "tool_refusals": 1
+    },
+    {
+      "id": "ses_ddd9f13afffew6DPNbXan75z5p",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Consolidation label updates",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:38:27Z",
+      "ended": "2026-11-28T13:38:38Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 22521,
+            "output": 1081,
+            "reasoning": 12,
+            "cache_read": 71168,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 10,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd9ecedaffeJrLWCDy2Xauilv",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Consolidation pass: arguments",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:38:44Z",
+      "ended": "2026-11-28T13:39:41Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 43,
+          "tokens": {
+            "input": 32252,
+            "output": 4566,
+            "reasoning": 2507,
+            "cache_read": 925696,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 51,
+      "tool_failures": 5,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd9de479ffePKCspfWCB3vOWA",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "annotator",
+      "title": "Update stale synopsis",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:39:44Z",
+      "ended": "2026-11-28T13:39:56Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 9,
+          "tokens": {
+            "input": 5632,
+            "output": 946,
+            "reasoning": 99,
+            "cache_read": 60672,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 8,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd9da27bffeN1A6jY7mHxyIC5",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "review-lead",
+      "title": "R1 close re-review",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:40:01Z",
+      "ended": "2026-11-28T13:41:50Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 29,
+          "tokens": {
+            "input": 93639,
+            "output": 5598,
+            "reasoning": 3470,
+            "cache_read": 1102720,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 38,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd9baad8ffeo1xb10VcMKCm5l",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Document unwired nodes",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:42:10Z",
+      "ended": "2026-11-28T13:42:19Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 7,
+          "tokens": {
+            "input": 10614,
+            "output": 737,
+            "reasoning": 95,
+            "cache_read": 57984,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 9,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd9b7acbffe4O5wQsBM5tdBY7",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "M7 granularity + bridges",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:42:22Z",
+      "ended": "2026-11-28T13:48:41Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 128,
+          "tokens": {
+            "input": 103151,
+            "output": 24658,
+            "reasoning": 31789,
+            "cache_read": 8430848,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 140,
+      "tool_failures": 9,
+      "tool_refusals": 2
+    },
+    {
+      "id": "ses_ddd95a36cffeLwWJZBeBv19EF7",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "mapper",
+      "title": "Apply evil-verdict splits to map",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:48:45Z",
+      "ended": "2026-11-28T13:49:37Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 28,
+          "tokens": {
+            "input": 45782,
+            "output": 3834,
+            "reasoning": 5375,
+            "cache_read": 590080,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 32,
+      "tool_failures": 1,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd94ce6fffeYv1eSU2LLPw5JH",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Title evil-verdict premise",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:49:40Z",
+      "ended": "2026-11-28T13:50:33Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 24,
+          "tokens": {
+            "input": 21340,
+            "output": 2883,
+            "reasoning": 1826,
+            "cache_read": 348928,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 24,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_ddd93ee47ffexY2HRAGaIRBAQY",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "reconstructor",
+      "title": "Declare claim-path relations",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:50:37Z",
+      "ended": "2026-11-28T13:51:27Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 30,
+          "tokens": {
+            "input": 22949,
+            "output": 3069,
+            "reasoning": 3955,
+            "cache_read": 461568,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 34,
+      "tool_failures": 0,
+      "tool_refusals": 5
+    },
+    {
+      "id": "ses_ddd93168fffePAZG2y6SxOmQFp",
+      "parent": "ses_ddded3debffeYdkrXyLX2vUxRU",
+      "role": "review-lead",
+      "title": "M7 final assessment",
+      "outcome": "succeeded",
+      "started": "2026-11-28T13:51:32Z",
+      "ended": "2026-11-28T13:52:18Z",
+      "models": {
+        "huggingface-router/glm-flash-medium": {
+          "messages": 8,
+          "tokens": {
+            "input": 44667,
+            "output": 2950,
+            "reasoning": 772,
+            "cache_read": 169472,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 11,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

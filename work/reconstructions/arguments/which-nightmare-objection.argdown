@@ -1,0 +1,39 @@
+/*
+  Logical reconstruction: <Which Nightmare Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-nightmare-questions (Gardiner, Arming the Future, §IV.2(i),
+  corpus/gardiner_arming-the-future.md ll. 121–127).
+  Gardiner's four questions (l. 123 — how likely the emergency is to arise; is it
+  the most relevant emergency; are the two evils the only alternatives; is the
+  lesser evil really lesser all-things-considered) are kept inside premise (1).
+  Strengthenings: premise (2) is an implicit bridging premise; and it turns
+  Gardiner's epistemic doubt ("the answers ... seem very much in doubt", l. 125)
+  into the outright denial that we may face a forced choice — needed to conclude
+  the negation of the map claim [AFA4] on the object level ([CORE-OBJECT-LEVEL]).
+  Target note: the map node [AFA4] is worded as the AFA's conditional, but the
+  attack formula used here is its forced-choice consequent "mayFace" — the
+  modality the AFA itself treats as carried by "may face" (see the comment on
+  <Arm the Future Argument>, premises (4)-(6)). If the mapper prefers the attack
+  to target the conditional as such, that is a map-side change to route.
+*/
+
+<Which Nightmare Objection>
+
+(1) Whether the nightmare scenario is the relevant emergency is very much in doubt: we should not simply accept as a stipulation that a policy that is said to be an evil should be endorsed because under some circumstances it would be a lesser evil than some other policy, but instead ask important questions such as — how likely is this emergency situation (where one has actually to decide between these two options) to arise? Is it the most relevant emergency situation? Is it true that the two evils are the only alternatives? Is the lesser evil really lesser, all-things-considered? — and, as it happens, the answers to these questions seem very much in doubt in the present case.  // Gardiner §IV.2(i), span A-nightmare-questions
+{
+  formula: "answersInDoubt"
+  declarations:
+    "(declare-const answersInDoubt Bool)": "the answers to the four emergency questions — how likely the nightmare emergency is to arise, whether it is the most relevant emergency, whether the two evils are the only alternatives, and whether the lesser evil is really lesser all-things-considered — are very much in doubt in the present case"
+    "(declare-const mayFace Bool)": "we may at some point face a forced choice between living with the catastrophic impacts of climate change and geoengineering"
+}
+(2) If the answers to those questions — how likely the emergency situation (where one has actually to decide between the two options) is to arise, whether it is the most relevant emergency situation, whether the two evils are the only alternatives, and whether the lesser evil is really lesser all-things-considered — are very much in doubt, then it is not the case that we may at some point face a forced choice between living with the catastrophic impacts of climate change and geoengineering.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> answersInDoubt (not mayFace))"
+}
+-- {"from": [1,2], "scheme": "Modus ponens"} --
+(3) It is not the case that we may at some point face a forced choice between living with the catastrophic impacts of climate change and geoengineering: the answers to the emergency questions the forced-choice premise rests on are very much in doubt.
+{
+  formula: "(not mayFace)"
+}
+  -> [AFA4]
+     {formula: "mayFace"}  // grounds the map attack edge

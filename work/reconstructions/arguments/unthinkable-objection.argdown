@@ -1,0 +1,92 @@
+/*
+  Logical reconstruction: <The Unthinkable>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-unthinkable (Gardiner, Arming the Future, §V.3, corpus
+  ll. 177–181). One reconstruction covers the whole span: two parallel
+  inferential lines converge on the shared conclusion — (i) Williams's
+  "unthinkable": some evils are lesser yet unthinkable, so merely showing
+  lesser is not enough to justify choosing (l. 179); (ii) Williams's focus on
+  what options should be entertained: advance planning for a nightmare to be
+  brought on by one's own future moral failure is itself dishonourable
+  (l. 181). Both lines are annotated as the one span A-unthinkable, which
+  attacks [C-afa7] = map claim [AFA7]; the converging-lines structure follows
+  the <Other Options Objection> precedent.
+  Target mismatch (documented, not forced): the conclusion denies that we
+  should ACCEPT [AFA7] ("If we are forced to choose, we should choose
+  geoengineering.", formula "(=> (forced geo cat) (shouldChoose geo))"), not
+  the conditional itself. The substantive denial is that geoengineering should
+  not be chosen even if forced — i.e. against "(shouldChoose geo)". The inline
+  attack -> [AFA7] {formula: "(=> (forced geo cat) (shouldChoose geo))"} is declared anyway to
+  ground the map attack edge; it does not express a formula-level
+  contradiction, so the target formula is quoted undeclared (as in
+  moral-schizophrenia-objection.argdown) and left machine-unchecked.
+  Strengthenings flagged:
+  - Premise (3) asserts outright that geoengineering is a lesser yet
+    unthinkable evil; Gardiner only says "perhaps some evils are 'lesser'
+    than others in some respects, but still nonetheless unthinkable" and
+    leaves the application to the reader. The assertoric form follows the
+    map gist's attack on [AFA7]; a hedged reading would weaken the attack to
+    an undermining.
+  - Premises (2), (5), (6) and (8) are implicit bridging premises not stated
+    as such by Gardiner ((2) instantiates his stated conditional; (5) and (6)
+    unpack the Williams points; (8) is the conjunctive bridge — the
+    conservative reading of the converging reconstruction, firing on the two
+    lines JOINTLY so that both do inferential work; each single line would
+    also sustain his hedged point).
+  Grounding: the map attack -> [AFA7] is grounded by the declared inline
+  attack below; its relation to the conclusion is the documented mismatch
+  above.
+*/
+
+<The Unthinkable> {implicit_premises: [2, 5, 6, 8]}
+
+(1) Some evils are "unthinkable" in Williams's sense: entertaining certain alternatives — regarding them indeed as alternatives — is itself something one regards as dishonourable or morally absurd; and such evils may still be "lesser" than others in some respects.  // span A-unthinkable, l. 179
+{
+  formula: "someUnth"
+  declarations:
+    "(declare-const someUnth Bool)": "some evils are unthinkable in Williams's sense (entertaining them as alternatives is dishonourable or morally absurd) even though they are lesser than alternatives in some respects"
+    "(declare-const geoUnth Bool)": "geoengineering is one of the unthinkable evils: though lesser than allowing the catastrophic impacts of climate change, regarding it as a legitimate alternative is dishonourable"
+    "(declare-const insuf Bool)": "merely showing that geoengineering is the lesser evil is not enough to justify choosing it"
+}
+(2) If some evils are lesser yet unthinkable, then, in the case of geoengineering: merely showing that geoengineering is the lesser evil — which is all the Arm the Future Argument's comparison does — is not enough to justify choosing it.  // implicit bridging premise (strengthening): universal instantiation of Gardiner's stated conditional ("merely showing that an evil is lesser will not be enough to justify action"), l. 179
+{
+  formula: "(=> (and someUnth geoUnth) insuf)"
+}
+(3) Geoengineering is such an evil: it is lesser than allowing the catastrophic impacts of climate change, but regarding it as a legitimate alternative is dishonourable.  // span A-unthinkable; strengthening: assertoric form of Gardiner's "perhaps" (see comment block)
+{
+  formula: "geoUnth"
+}
+-- {"from": [1,2,3], "scheme": "Williams's unthinkable (modus ponens)"} --
+(4) Merely showing that geoengineering is the lesser evil is not enough to justify choosing it.
+{
+  formula: "insuf"
+}
+(5) The nightmare scenario the Arm the Future Argument anticipates would be brought about by our own future moral failure (the AFA itself concedes this: the failure to reduce emissions, AFA2-AFA3).  // implicit bridging premise (strengthening); span A-unthinkable, l. 181
+{
+  formula: "selfCaused"
+  declarations:
+    "(declare-const selfCaused Bool)": "the nightmare scenario the AFA anticipates would be brought about by our own future moral failure"
+    "(declare-const dishon Bool)": "advance planning for geoengineering — treating it as a legitimate alternative while the nightmare is still preventable — is dishonourable"
+}
+(6) If a nightmare scenario would be brought about by one's own future moral failure, then advance planning for it — regarding its remedy as a legitimate alternative and starting to plan for geoengineering while mitigation and adaptation are still on the table — is itself morally inappropriate: it is dishonourable to regard such an option as a legitimate alternative; instead all our energies should go into preventing the nightmare from arising.  // implicit bridging premise (strengthening): Williams's focus on what options should be entertained, applied (span A-unthinkable, l. 181)
+{
+  formula: "(=> selfCaused dishon)"
+}
+-- {"from": [5,6], "scheme": "Dishonourable planning (modus ponens)"} --
+(7) Advance planning for geoengineering is dishonourable: the nightmare it would prepare for is to be brought on by our own future moral failure.
+{
+  formula: "dishon"
+}
+(8) If merely showing that geoengineering is the lesser evil is not enough to justify choosing it, and advance planning for geoengineering is dishonourable because the nightmare would be self-caused, then we should not accept that we should choose geoengineering if forced.  // implicit bridging premise (strengthening): conjunctive bridge over the two converging lines (see comment block)
+{
+  formula: "(=> (and insuf dishon) (not accept))"
+  declarations:
+    "(declare-const accept Bool)": "we should accept that we should choose geoengineering if forced"
+}
+-- {"from": [4,7,8], "scheme": "Converging lines (modus ponens over a conjunctive bridge)"} --
+(9) We should not accept that we should choose geoengineering if forced.
+{
+  formula: "(not accept)"
+}
+  -> [AFA7]
+  {formula: "(=> (forced geo cat) (shouldChoose geo))"}  // grounds the map attack edge; target formula quoted undeclared — documented mismatch (see comment block)

@@ -1,0 +1,189 @@
+---
+source: corpus/keith_geoengineering.md
+---
+- kind: section
+  id: S-front-matter
+  title: 'Front matter, Abstract and Introduction'
+  summary: 'Title, key words, abstract and the introduction sketching the review''s plan (definition, history, taxonomy of proposals, assessment frameworks) and the fuzziness of the geoengineering/mitigation boundary. History and taxonomy are background for later argumentative work; no arguments marked here yet.'
+  regex: '^# GEOENGINEERING THE CLIMATE: History and Prospect'
+- kind: section
+  id: S-defining
+  title: 'Defining Geoengineering'
+  summary: 'Definition of geoengineering by scale, intent and countervailing character, and the distinction between geoengineering and industrial carbon management drawn at the emission of CO2 to the active biosphere.'
+  regex: '^## 2\. DEFINING GEOENGINEERING'
+  children:
+    - kind: section
+      id: S-defining-etymology
+      title: 'Etymology and Definition'
+      summary: 'Scale and intent as central defining attributes, with examples; three core attributes (scale, intent, countervailing measure) as markers of geoengineering.'
+      regex: '^### 2\.1 Etymology and Definition'
+    - kind: section
+      id: S-defining-carbon-management
+      title: 'Geoengineering and Carbon Management'
+      summary: 'Industrial carbon management (ICM) distinguished from geoengineering via the four-part schematic: control of CO2 emissions pre-emission (ICM) vs. post-emission (geoengineering).'
+      regex: '^### 2\.2 Geoengineering and Carbon Management'
+- kind: section
+  id: S-history
+  title: 'History'
+  summary: 'Post-WWII history of weather and climate modification as precursor to geoengineering, in the USSR and the United States, terraforming as a sister literature, and the treatment of geoengineering in climate assessments (PSAC65 through IPCC TAR).'
+  regex: '^## 3\. HISTORY'
+  children:
+    - kind: section
+      id: S-history-introduction
+      title: 'History: Introduction'
+      summary: 'Scope and continuity question: how the older concerns about weather and climate modification relate to current geoengineering debate.'
+      regex: '^### 3\.1 Introduction'
+    - kind: section
+      id: S-history-ussr
+      title: 'History: USSR'
+      summary: 'Soviet weather and climate modification work, from Leningrad''s Institute of Rainmaking to grand climate-modification projects such as removing the arctic sea ice.'
+      regex: '^### 3\.2 USSR'
+    - kind: section
+      id: S-history-usa
+      title: 'History: United States'
+      summary: 'US cloud-seeding boom, cold-war politicisation, the Vietnam cloud-seeding campaign and its backlash, and the intertwining of concern with CO2-induced climate change.'
+      regex: '^### 3\.3 United States'
+    - kind: section
+      id: S-history-terraforming
+      title: 'Terraforming'
+      summary: 'Terraforming as a marginal but continuous literature sharing technologies and ethical concerns with geoengineering.'
+      regex: '^### 3\.4 Terraforming'
+    - kind: section
+      id: S-history-assessments
+      title: 'Geoengineering in Assessments'
+      summary: 'Survey of climate assessments from PSAC65 (geoengineering the sole suggested response) through NAS77/NAS83/NAS92 to the IPCC FAR/SAR, showing shifting treatment of countervailing measures.'
+      regex: '^### 3\.5 Geoengineering in Assessments'
+- kind: section
+  id: S-taxonomy
+  title: 'Taxonomy and Review of Proposals'
+  summary: 'Taxonomy of climate-manipulation proposals (radiative flux alteration vs. internal dynamics) and a technical review of albedo modification, emissivity/carbon control and energy transport schemes. Largely technical; argumentative parts marked in a later pass.'
+  regex: '^## 4\. TAXONOMY AND REVIEW OF PROPOSALS TO MANIPULATE THE CLIMATE'
+  children:
+    - kind: section
+      id: S-taxonomy-overview
+      title: 'Taxonomy'
+      summary: 'Classification of proposals by mode of action; the fundamental difference between controlling CO2 and controlling its effects.'
+      regex: '^### 4\.1 Taxonomy'
+    - kind: section
+      id: S-taxonomy-albedo
+      title: 'Energy Balance: Albedo'
+      summary: 'Albedo modification schemes: aim and effect, stratospheric aerosols, space-based scattering systems, and surface albedo.'
+      regex: '^### 4\.2 Energy Balance: Albedo'
+    - kind: section
+      id: S-taxonomy-emissivity
+      title: 'Energy Balance: Emissivity'
+      summary: 'Control of CO2: terrestrial and oceanic carbon capture, geochemical sequestration, and carbon capture and sequestration from fossil fuels.'
+      regex: '^### 4\.3 Energy Balance: Emissivity'
+    - kind: section
+      id: S-taxonomy-transport
+      title: 'Energy Transport'
+      summary: 'Alteration of land surface properties and other, more speculative, means of altering energy transport such as weather modification.'
+      regex: '^### 4\.4 Energy Transport'
+- kind: section
+  id: S-evaluating
+  title: 'Evaluating Geoengineering'
+  summary: 'Assessment frameworks: economic cost comparison, technical and social risks, politics and law (unilateral implementation and moral hazard), and environmental ethics (pragmatic objections and two modes of deeper ethical analysis).'
+  regex: '^## 5\. EVALUATING GEOENGINEERING'
+  children:
+    - kind: section
+      id: S-evaluating-economics
+      title: 'Evaluating: Economics'
+      summary: 'Cost-of-mitigation comparison across geoengineering options; marginal cost behaviour distinguishes geoengineering from conventional mitigation and grounds its role as a fallback strategy.'
+      regex: '^### 5\.1 Economics'
+      children:
+        - kind: claim
+          id: C-com-low-cost
+          regex: 'It is noteworthy that for some methods, particularly albedo modification, the costs are very low compared to emissions abatement\.'
+          labels: [Low Cost Relative to Abatement]
+        - kind: argument
+          id: A-com-irrelevance-caveat
+          regex: 'In principle, the COM permits a direct comparison among geoengineering methods and between geoengineering and abatement\..*?largely irrelevant to real decisions about abatement\.'
+          attacks: [A-com-marginal-cost]
+          labels: [Cost Comparison Irrelevant]
+        - kind: argument
+          id: A-com-marginal-cost
+          regex: 'Examination of the shape of the marginal COM functions.*?illustrated in Figure 4A\.'
+          supports: [A-fallback-strategy]
+          labels: [Marginal Cost Comparison]
+        - kind: argument
+          id: A-fallback-strategy
+          regex: 'Geoengineering might, in principle, be incorporated into integrated assessments.*?moderate levels of fossil-fuel combustion\.'
+          labels: [Fallback Strategy Argument]
+          children:
+            - kind: claim
+              id: C-moderate-response-confidence
+              regex: 'The existence of a fallback strategy permits more confidence in adopting a moderate response to the climate problem:.*?moderate levels of fossil-fuel combustion\.'
+              labels: [Moderate Response Confidence]
+    - kind: section
+      id: S-evaluating-risk
+      title: 'Evaluating: Risk'
+      summary: 'Side-effect and failure risks for albedo modification and CO2 control; qualitative risk assessment by analogy and the role of scalability and reversibility.'
+      regex: '^### 5\.2 Risk'
+      children:
+        - kind: claim
+          id: C-novel-risk-unquantifiable
+          regex: 'The risks posed by geoengineering are sufficiently novel.*?quantitative assessment of risk\.'
+          attacks: [C-moderate-response-confidence]
+          labels: [Novel Risks Resist Quantification]
+        - kind: claim
+          id: C-risk-comparison-unexplored
+          regex: 'We have examined the risk of geoengineering in isolation.*?the risks of abatement or adaptation per se\.'
+    - kind: section
+      id: S-evaluating-politics
+      title: 'Evaluating: Politics and Law'
+      summary: 'Unilateral implementation concerns (security, sovereignty, liability) and geoengineering as moral hazard that may weaken mitigation will.'
+      regex: '^### 5\.3 Politics and Law'
+      children:
+        - kind: claim
+          id: C-unilateral-implementability
+          regex: 'Unlike other responses to climate change \(e\.g\. abatement or adaptation\), geoengineering could be implemented by one or a few countries acting alone\.'
+          labels: [Unilateral Implementability]
+        - kind: argument
+          id: A-unilateral-concerns
+          regex: 'Some geoengineering schemes raise direct security concerns.*?significant political tension\.'
+          attacks: [C-moderate-response-confidence]
+          labels: [Security and Liability Concerns]
+        - kind: claim
+          id: C-schelling-simplify
+          regex: 'Schelling has argued that in this case geoengineering might simplify the politics.*?\(61, p\. 305\)\.'
+          supports: [C-moderate-response-confidence]
+          labels: [Geoengineering Simplifies Politics]
+        - kind: argument
+          id: A-moral-hazard
+          regex: 'Separate from the possibility of independent action is the concern that geoengineering may present a moral hazard\..*?given knowledge of geoengineering as an alternative \(2, 62\)\.'
+          attacks: [C-moderate-response-confidence]
+          labels: [Moral Hazard Objection]
+    - kind: section
+      id: S-evaluating-ethics
+      title: 'Evaluating: Environmental Ethics'
+      summary: 'Three pragmatic objections (slippery slope, technical fix, unpredictability) and two deeper modes of ethical analysis: the eroding natural/artificial distinction and integrative environmental ethics.'
+      regex: '^### 5\.4 Environmental Ethics'
+      children:
+        - kind: claim
+          id: C-ethics-gap
+          regex: 'Discussion of the advisability of geoengineering has been almost exclusively limited.*?serious ethical arguments about geoengineering are almost nonexistent\.'
+          labels: [Ethics Gap]
+        - kind: argument
+          id: A-pragmatic-objections
+          regex: '1\. The slippery slope argument\..*?worse than manipulation that occurs as a side effect\.'
+          labels: [Pragmatic Ethical Objections]
+- kind: section
+  id: S-summary
+  title: 'Summary and Implications'
+  summary: 'The waning of the term geoengineering masks increasing acceptance of countervailing measures; the case for drawing the line at post-emission CO2 control; a call for explicit debate and caution about active planetary management.'
+  regex: '^## 6\. SUMMARY AND IMPLICATIONS'
+  children:
+    - kind: claim
+      id: C-debate-absence
+      regex: 'The disappearance of geoengineering thus signals a lamentable absence of debate.*?rather than a rejection of such intervention\.'
+      supports: [C-caution-verdict]
+      labels: [Absence of Debate]
+    - kind: claim
+      id: C-caution-verdict
+      regex: 'Although the need for improved environmental problem solving is undeniable.*?balancing one interference with another\.'
+      labels: [Great Caution Warranted]
+- kind: section
+  id: S-back-matter
+  title: 'Acknowledgments, Notes and Literature Cited'
+  summary: 'Acknowledgments, acronym notes and references; no argumentative content annotated.'
+  regex: '^## ACKNOWLEDGMENTS'

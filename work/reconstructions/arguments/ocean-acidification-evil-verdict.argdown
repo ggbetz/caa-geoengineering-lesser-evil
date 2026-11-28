@@ -1,0 +1,45 @@
+/*
+  Logical reconstruction: <Ocean Acidification Evil Verdict>.
+  Owned by: reconstructor. Included from main.argdown; no map gist yet —
+  mapper to add the node (split from <Ocean Acidification Objection> after
+  [Not the Cheap Solution], which keeps the attack edge; this argument takes
+  the support edge +> [Geoengineering an Evil in the Modest Sense]).
+  Source span: A-acidification-objection (Gardiner §III), premise (2) below;
+  the §III "evil in the modest sense" verdict is the shared map claim.
+  Split rationale: granularity pass (M7) split the former conjunctive
+  conclusion of <Ocean Acidification Objection>; the relevance check then
+  showed the two verdicts are two arguments with different conclusions (the
+  attack branch does not feed the evil verdict), so the evil-verdict branch
+  moved here (split-merge tell: superfluous sub-inference).
+  Strengthening: premise (2) is an implicit bridging premise not stated by
+  Gardiner (the §III verdict bridge).
+  Formalization choice: propositional with one universally quantified bridge,
+  as in <Ocean Acidification Objection>.
+*/
+
+<Ocean Acidification Evil Verdict>
+{
+  implicit_premises: [2]
+}
+
+(1) Albedo modification does not remove emissions from the atmosphere, but rather allows their accumulation to continue accelerating, so some important effects of CO2 emissions — such as ocean acidification, and its implications for marine organisms and systems — remain untouched by it.  // Gardiner §III, span A-acidification-objection
+{
+  formula: "(leavesUntouched am)"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis"
+    "(declare-const am Option)": "albedo modification (geoengineering by sulphur insertion into the stratosphere)"
+    "(declare-fun leavesUntouched (Option) Bool)": "the option leaves some important effects of CO2 emissions, such as ocean acidification, untouched"
+}
+(2) An option for addressing the climate crisis that leaves some important effects of CO2 emissions untouched is something we have serious reason to avoid: an evil in the modest sense.  // implicit bridging premise (strengthening)
+{
+  formula: "(forall ((o Option)) (=> (leavesUntouched o) (reasonToAvoid o)))"
+  declarations:
+    "(declare-fun reasonToAvoid (Option) Bool)": "the option is something we have serious reason to avoid (an evil in the modest sense)"
+}
+-- {"from": [1,2], "scheme": "Universal instantiation (modus ponens over the §III verdict bridge)"} --
+(3) Albedo modification is an evil in the modest sense: something we have serious reason to avoid.
+{
+  formula: "(reasonToAvoid am)"
+}
+  +> [Geoengineering an Evil in the Modest Sense]
+  {formula: "(reasonToAvoid am)"}  // grounds the map support edge (mapper: re-point <Ocean Acidification Objection> +> [Geoengineering an Evil in the Modest Sense] to this node)

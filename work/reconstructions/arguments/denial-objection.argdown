@@ -1,0 +1,55 @@
+/*
+  Logical reconstruction: <Denial Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-denial (Gardiner, Arming the Future, §V "2. Denial",
+  corpus l. 173). Second of the three obstacles a lesser-evil argument must
+  overcome; the annotated relation attacks [C-afa7] = map claim [AFA7]
+  (formula "(=> (forced geo cat) (shouldChoose geo))").
+  Target mismatch (documented, not forced): the inline attack -> [AFA7] with
+  the target formula quoted undeclared does NOT express a formula-level
+  contradiction. Gardiner's objection is Kantian denial: one may coherently
+  and not irrationally refuse to choose a lesser evil under ANY circumstances
+  ("a lesser evil is still an evil, and therefore not to be chosen"), so the
+  acceptability of the general lesser-evil principle underlying [AFA7] — not
+  the truth of the conditional — is what is disputed. The relation is declared
+  anyway to ground the map attack edge, as in moral-schizophrenia-objection.
+  Strengthenings: premise (4) is an implicit bridging premise not stated as
+  such by Gardiner (he argues the denial position is hard to show irrational
+  and that resistance is at least possibly morally appropriate; the bridge
+  makes the upshot for [AFA7]'s acceptability explicit).
+  Grounding: the map attack -> [AFA7] is grounded by the declared inline
+  attack on statement (5).
+*/
+
+<Denial Objection> {implicit_premises: [4]}
+
+(1) According to the denial position, a lesser evil is still an evil, and an evil is not to be chosen: one may coherently refuse to accept that the lesser evil should be chosen under any circumstances.  // span A-denial (the denial position, Kant's attitude to the enquiring murderer)
+{
+  formula: "refusalCoherent"
+  declarations:
+    "(declare-const refusalCoherent Bool)": "one may coherently refuse to accept that the lesser evil should be chosen under any circumstances (a lesser evil is still an evil, and therefore not to be chosen)"
+    "(declare-const notShownIrrational Bool)": "it is difficult to show how or why the uncompromising attitude is irrational, or otherwise in error"
+    "(declare-const possiblyAppropriate Bool)": "there are situations in which resisting the lesser-evil demand is at least possibly morally appropriate"
+    "(declare-const notAcceptable Bool)": "the lesser-evil principle — and with it the claim that if we are forced to choose, we should choose geoengineering — is not to be accepted"
+}
+(2) In the paradigm case (Kant's enquiring murderer), it is difficult to show how or why such an uncompromising attitude is irrational, or otherwise in error.  // span A-denial
+{
+  formula: "notShownIrrational"
+}
+(3) There are situations in which the same uncompromising attitude seems more plausible: resisting the lesser-evil demand (as in the case of killing one's own innocent grandmother in cold blood to prevent a great evil) is at least possibly morally appropriate.  // span A-denial
+{
+  formula: "possiblyAppropriate"
+}
+(4) When the refusal to accept the lesser-evil principle is coherent, cannot be shown to be irrational, and is at least possibly morally appropriate in some cases, the principle is not to be accepted.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and refusalCoherent notShownIrrational possiblyAppropriate) notAcceptable)"
+}
+-- {"from": [1,2,3,4], "scheme": "Direct objection (denial of the lesser-evil principle)"} --
+(5) We should not accept that we should choose geoengineering if forced.
+{
+  formula: "notAcceptable"
+}
+  -> [AFA7]
+  {
+    formula: "(=> (forced geo cat) (shouldChoose geo))"
+  }  // grounds the map attack edge; target mismatch documented above: the objection disputes the acceptability of the lesser-evil principle rather than asserting the negation of the conditional — target formula quoted undeclared, as in moral-schizophrenia-objection.argdown, so the relation is left machine-unchecked

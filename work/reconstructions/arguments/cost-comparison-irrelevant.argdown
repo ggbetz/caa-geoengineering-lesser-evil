@@ -1,0 +1,20 @@
+/*
+  Logical reconstruction: <Cost Comparison Irrelevant>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-com-irrelevance-caveat (Keith, corpus l.525).
+  Premises (1)–(2) paraphrase the span; (4) is the annotated caveat as worded.
+  Strengthening: premise (3) is an implicit bridging premise not stated as such
+  by Keith (omission defeats decision-relevance).
+  Nature of the attack: an undercut of the cost comparison's decision-relevance,
+  disclosed per house pattern (see the comment on the declared attack below).
+  Formalization choice: none — background caveat material is left unformalized.
+*/
+
+<Cost Comparison Irrelevant> {implicit_premises: [3]}
+
+(1) In principle, the cost-of-mitigation comparison permits a direct comparison among geoengineering methods and between geoengineering and abatement.  // corpus l.525, span A-com-irrelevance-caveat
+(2) In practice, differences in the distribution of costs and benefits as well as the nonmonetary aspects of geoengineering — the social and political costs that dominate real abatement decisions — are omitted by that comparison.  // corpus l.525, span A-com-irrelevance-caveat
+(3) A cost comparison that omits the costs that dominate real decisions cannot guide those decisions.  // implicit bridging premise (strengthening)
+-- {"from": [1,2,3], "scheme": "Omission defeats decision-relevance"} --
+(4) [Irrelevant Cost Comparison]: The comparison between geoengineering and abatement costs is largely irrelevant to real decisions about abatement.  // corpus l.525, span A-com-irrelevance-caveat
+  -> [Bridging Cost-Effectiveness]  // Nature of the attack: undercutting, not contradiction — Keith does not deny delivery-cost cheapness; he challenges the decision-relevance of cost comparisons that omit social and political costs, i.e. the bridging premise that draws the "most cost-effective solution" conclusion from cheapness. Target chosen as the premise the map's target <Marginal Cost Comparison> relies on; grounds the mapper's attack edge <Cost Comparison Irrelevant> -> <Marginal Cost Comparison> (annotation A-com-irrelevance-caveat attacks A-com-marginal-cost); house practice as in opacity-objection.argdown; machine-unchecked.

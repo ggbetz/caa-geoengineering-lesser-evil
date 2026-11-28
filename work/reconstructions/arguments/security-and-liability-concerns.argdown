@@ -1,0 +1,30 @@
+/*
+  Logical reconstruction: <Security and Liability Concerns>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-unilateral-concerns (Keith, Geoengineering the Climate, §5.3
+  "Politics and Law", corpus l.553–557). The annotated relation attacks
+  [C-moderate-response-confidence] = map claim [Moderate Response Confidence];
+  corpus l.553 gives the context: the political concerns arise from
+  geoengineering's status as a FALLBACK strategy ("is geoengineering ... a
+  fallback strategy?"), against which Keith weighs his confidence claim.
+  Nature of the attack: undercutting, not contradiction — see the disclosure
+  comment at the declared relation below.
+  Strengthenings flagged: premise (2) compresses several of Keith's points
+  (security concerns, blame attribution, international law) into one premise;
+  the step to (3) supplies the bridging judgment that these concerns make
+  significant political tension plausible, which Keith states hedgedly
+  ("it seems plausible"). No formalization: background/critical-discussion
+  caveat material, so the inference is not machine-checked (formalization
+  choice stated per house practice).
+  Grounding: the map attack -> [Moderate Response Confidence] is grounded by
+  the declared inline attack on statement (3).
+*/
+
+<Security and Liability Concerns>
+
+(1) Unlike other responses to climate change such as abatement or adaptation, geoengineering could be implemented by one or a few countries acting alone.  // corpus l.553
+(2) Some geoengineering schemes raise direct security concerns — solar shields, for example, might be used as offensive weapons — and the operators of a unilateral geoengineering project could be blamed for harmful climatic events plausibly attributed to the project by an aggrieved party, with international law bearing on the resulting questions of sovereignty and liability.  // corpus l.555, l.557
+-- {"from": [1,2], "scheme": "Political tension from unilateral action and blame attribution"} --
+(3) [Significant Political Tension]: Given current political disputes over shared resources such as fisheries and aquifers, a unilateral geoengineering project could lead to significant political tension.  // corpus l.555
+  -> [Moderate Response Confidence]
+  // Nature of the attack: undercutting, not contradiction — Keith raises the political-tension worry as a caveat on his own fallback-based confidence claim (the confidence tacitly assumes the fallback introduces no such countervailing political risks), not as its outright negation. The relation is declared anyway to ground the mapper's attack edge <Security and Liability Concerns> -> [Moderate Response Confidence] (annotation A-unilateral-concerns attacks C-moderate-response-confidence); house practice as in opacity-objection.argdown; machine-unchecked.

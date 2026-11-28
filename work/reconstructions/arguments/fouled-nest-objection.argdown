@@ -1,0 +1,76 @@
+/*
+  Logical reconstruction: <Fouled Nest Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-fouled-nest (Gardiner, Arming the Future, §VI, corpus l. 223), labeled [Marring Evils].
+  Distinct argument line from <Marring Deployers Objection> (which is about what
+  the lesser-evil choice does to the choosers through harms inflicted on
+  innocents): this one turns on the threshold-crossing recognition of continued
+  failure — geoengineering as the crossing of a new threshold on the spectrum of
+  environmental recklessness, a sad and shameful day that mars the lives of
+  those who make the choice, blights those who bring about the nightmare, and
+  perhaps tarnishes humanity as such.
+  Target mismatch (documented, not forced): the annotated relation attacks
+  [C-afa7] = map claim [AFA7] (formula "(=> (forced geo cat) (shouldChoose geo))"),
+  but the conclusion below is the epistemic/normative verdict that the AFA's
+  verdict SHOULD NOT BE ACCEPTED, not the first-order negation "if forced, we
+  may still decline geoengineering". One can fail to accept a true claim, so
+  "not accept" does not strictly contradict "should choose". The substantive
+  pressure is on the normative force of the lesser-evil verdict given the
+  shameful, blighting character of the choice; the inline attack -> [AFA7] is
+  declared anyway to ground the map attack edge (target formula quoted
+  undeclared, as in moral-schizophrenia-objection.argdown), and is left
+  machine-unchecked.
+  Strengthenings: premise (3) reports the view Gardiner relays ("so the thought
+  goes") as a premise granted for the objection; the modal hedge "perhaps even
+  tarnishes humanity as such" is kept out of the inferential content (it is not
+  needed for the chain). Premise (4) is an implicit bridging premise tying the
+  reported view to the technical definition granted in premise (1); premise (5)
+  is an implicit bridging premise not stated as such by Gardiner.
+  Grounding: the map attack <Marring Evils> -> [AFA7] is grounded by the
+  declared inline attack below.
+*/
+
+<Fouled Nest Objection>
+{
+  implicit_premises: [4, 5]
+}
+
+(1) [Marring Evil]: A marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole.  // span A-fouled-nest: the span's vocabulary ("mars the lives of those who make it", "blights those who bring about the nightmare situation") relies on this technical notion
+{
+  formula: "marringDef"
+  declarations:
+    "(declare-const marringDef Bool)": "DEFINITIONAL constant for the technical notion: a marring evil is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole"
+}
+(2) The decision to geoengineer in the forced-choice scenario constitutes the crossing of a new threshold on the spectrum of environmental recklessness, and so embodies a recognition of our continued and deepening failure.  // Gardiner §VI: "fouled the nest... the decision to geoengineer constitutes the crossing of a new threshold on the spectrum of environmental recklessness, and so embodies a recognition of our continued and deepening failure"
+{
+  formula: "thresholdCrossing"
+  declarations:
+    "(declare-const thresholdCrossing Bool)": "the decision to geoengineer in the forced-choice scenario constitutes the crossing of a new threshold on the spectrum of environmental recklessness, and so embodies a recognition of our continued and deepening failure"
+}
+(3) A decision that constitutes the crossing of a new threshold on the spectrum of environmental recklessness, embodying a recognition of our continued and deepening failure, will make it a sad and shameful day in the life of humanity: it mars the lives of those who make it and blights those who bring about the nightmare situation.  // Gardiner §VI, granted for the objection ("so the thought goes"); the further "perhaps even tarnishes humanity as such" is kept out of the inferential content
+{
+  formula: "(=> thresholdCrossing shamefulMarring)"
+  declarations:
+    "(declare-const shamefulMarring Bool)": "the geoengineering decision will make it a sad and shameful day in the life of humanity: it mars the lives of those who make it and blights those who bring about the nightmare situation"
+}
+(4) Given the technical notion of a marring evil (1), if the geoengineering decision mars the lives of those who make it and blights those who bring about the nightmare situation, then choosing geoengineering in the forced case would be a marring evil in that technical sense — an evil such that the person forced to choose it can be blighted, unable to come to terms with the choice considered as a whole.  // implicit bridging premise (strengthening): ties the reported view to the technical definition granted in (1)
+{
+  formula: "(=> (and shamefulMarring marringDef) marringGeo)"
+  declarations:
+    "(declare-const marringGeo Bool)": "choosing geoengineering in the forced case would be a marring evil in the technical sense of (1) — an evil such that the person forced to choose it can be blighted, unable to come to terms with the choice considered as a whole"
+}
+(5) If choosing geoengineering in the forced case would be a marring evil in the technical sense — a sad and shameful blot on the lives of those who make the choice — then we should not accept that we should choose geoengineering if forced.  // implicit bridging premise (strengthening): a verdict whose upshot is a shameful evil the choosers cannot come to terms with should not be accepted as a recommendation
+{
+  formula: "(=> marringGeo notAccept)"
+  declarations:
+    "(declare-const notAccept Bool)": "we should not accept that we should choose geoengineering if forced"
+}
+-- {"from": [1,2,3,4,5], "scheme": "Threshold-classification and defeater (chain of modus ponenses: threshold-crossing recognition of continued failure -> shameful marring -> marring evil in the technical sense -> verdict unacceptable)"} --
+(6) We should not accept that we should choose geoengineering if forced.
+{
+  formula: "notAccept"
+}
+  -> [AFA7]
+  {
+    formula: "(=> (forced geo cat) (shouldChoose geo))"
+  }  // grounds the map attack edge; target formula quoted undeclared, as in moral-schizophrenia-objection.argdown, so the relation is left machine-unchecked (see target-mismatch note above)

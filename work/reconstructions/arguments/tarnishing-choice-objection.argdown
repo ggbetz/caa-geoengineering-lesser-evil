@@ -1,0 +1,70 @@
+/*
+  Logical reconstruction: <Tarnishing Choice Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-tarnishing-choice (Gardiner, Arming the Future, §VI,
+  corpus ll. 213–219, "In short…" through "'Has it really come to this?'").
+  Distinct from <Climate Marring Objection>: this argument attacks [AFA7]
+  via what the choice to geoengineering would SHOW about us — it would
+  tarnish the choosers (recklessness, hubris, indifference, moral
+  corruption) — not via whom our inaction puts in marring situations.
+  Target mismatch (documented, not forced): the annotated relation attacks
+  [C-afa7] = [AFA7] (formula "(=> (forced geo cat) (shouldChoose geo))"), but
+  the argument's conclusion is not the negation of that conditional; it
+  rejects our ACCEPTING the recommendation — the choice would be a
+  tarnishing, even blighting, evil ("Has it really come to this?"). The
+  inline attack -> [AFA7] {formula: "(=> (forced geo cat) (shouldChoose geo))"} is declared anyway
+  to ground the map attack edge; it does not express a formula-level
+  contradiction (target formula quoted undeclared, as in
+  moral-schizophrenia-objection.argdown).
+  Strengthenings: premise (1) is the map claim [Marring Evil] (verbatim);
+  premises (4) and (5) are implicit bridging premises not stated as such by
+  Gardiner (premises (2) and (3) paraphrase his text; his hedges "might show"
+  are kept in (3)).
+  Formalization note: premise (1) gets the definitional Boolean constant
+  marringDef so that formalization-lint has a formula on every numbered
+  premise and the definition does inferential work in the bridge (5).
+  Grounding: the map attack -> [AFA7] is grounded by the declared inline
+  attack; its relation to the conclusion is the documented mismatch above.
+*/
+
+<Tarnishing Choice Objection> {implicit_premises: [4, 5]}
+
+(1) [Marring Evil]: A marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole.  // map claim node, used verbatim; definitional premise
+{
+  formula: "marringDef"
+  declarations:
+    "(declare-const marringDef Bool)": "a marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole"
+}
+(2) The choice to geoengineer would show something bad about the choosers — our lives, our communities, our generation, our countries, and ultimately our species: what kind of people would make the choice? Would they be reckless, hubristic, and obstinate people? Would this be a generation or country consumed by its own (perhaps shallow) conception of its own interests, and utterly indifferent to the suffering and risks imposed on others? Would it be a species failing to respond to a basic evolutionary challenge?  // span A-tarnishing-choice
+{
+  formula: "showsBad"
+  declarations:
+    "(declare-const showsBad Bool)": "the choice to geoengineer would show something bad about the choosers (recklessness, hubris, obstinacy, shallow self-interest, indifference to the suffering and risks imposed on others)"
+}
+(3) Our willingness to facilitate (or engage in) geoengineering might show that we have failed to take on the challenge facing us and instead have succumbed to moral corruption: the decision to geoengineer might reveal just how far we are prepared to go to avoid confronting climate change directly.  // span A-tarnishing-choice
+{
+  formula: "corruption"
+  declarations:
+    "(declare-const corruption Bool)": "our willingness to facilitate (or engage in) geoengineering might show that we have failed to take on the challenge and succumbed to moral corruption — the decision might reveal just how far we are prepared to go to avoid confronting climate change directly"
+}
+(4) If making the choice would show such things about the choosers — failure to take on the challenge, moral corruption, indifference to the suffering and risks imposed on others — then choosing geoengineering would tarnish the choosers: it would be a tarnishing, even blighting, evil.  // implicit bridging premise (strengthening): subsumption of the geoengineering choice under the tarnishing-evil framework
+{
+  formula: "(=> (and showsBad corruption) tarnishingChoice)"
+  declarations:
+    "(declare-const tarnishingChoice Bool)": "choosing geoengineering would tarnish the choosers: it would be a tarnishing, even blighting, evil"
+}
+(5) If choosing geoengineering would be a tarnishing evil — an evil such that the person forced to choose it can be blighted, unable to come to terms with the choice considered as a whole — then we should not accept that we should choose geoengineering if forced.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and marringDef tarnishingChoice) rejectAccept)"
+  declarations:
+    "(declare-const rejectAccept Bool)": "we should not accept that we should choose geoengineering if forced"
+}
+-- {"from": [1,2,3,4,5], "scheme": "Evaluation from revelation (subsumption under the tarnishing-evil framework, repeated modus ponens)"} --
+(6) We should not accept that we should choose geoengineering if forced.
+{
+  formula: "rejectAccept"
+}
+  -> [AFA7]
+  {
+    formula: "(=> (forced geo cat) (shouldChoose geo))"
+  }  // grounds the map attack edge; substantive contradiction is with accepting the recommendation, not with the conditional itself (the choice would tarnish the choosers) — target formula quoted undeclared, as in moral-schizophrenia-objection.argdown, so the relation is left machine-unchecked

@@ -1,0 +1,64 @@
+/*
+  Logical reconstruction: <Climate Marring Objection>.
+  Owned by: reconstructor. Included from main.argdown; gist defined in map.argdown.
+  Source span: A-climate-marring (Gardiner, Arming the Future, §V, corpus l. 201).
+  The two climate marring cases (Bangladeshi parents placed in Sophie-like
+  situations by our inaction; the future generation our exploiting of our
+  temporal position puts in a position where it must burn fossil fuel and so
+  mar itself) are reconstructed as one argument: both are instances of OUR
+  inaction inflicting marring choices on others, judged in the text as "a
+  serious moral wrong on our part" that "may also be a blighting evil".
+  Target mismatch (documented, not forced): the annotated relation attacks
+  [C-afa7] = [AFA7] (formula "(=> (forced geo cat) (shouldChoose geo))"), but
+  the argument's conclusion is not the negation of that conditional; it rejects
+  our ACCEPTING the recommendation — the geoengineering choice, in a nightmare
+  scenario of our own making, would be a marring evil that the chooser can be
+  blighted by. The inline attack -> [AFA7] {formula: "(=> (forced geo cat) (shouldChoose geo))"} is
+  declared anyway to ground the map attack edge; it does not express a
+  formula-level contradiction (target formula quoted undeclared, as in
+  moral-schizophrenia-objection.argdown).
+  Strengthenings: premises (3) and (4) are implicit bridging premises not
+  stated as such by Gardiner (premises (1) and (2) paraphrase his text).
+  Formalization note: premise (1) is the map claim [Marring Evil] (used
+  verbatim); it gets the definitional Boolean constant marringDef so that
+  formalization-lint has a formula on every numbered premise and the
+  definition does inferential work in the bridge (4).
+  Grounding: the map attack -> [AFA7] is grounded by the declared inline
+  attack; its relation to the conclusion is the documented mismatch above.
+*/
+
+<Climate Marring Objection> {implicit_premises: [3, 4]}
+
+(1) [Marring Evil]: A marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole.  // map claim node, used verbatim; definitional premise
+{
+  formula: "marringDef"
+  declarations:
+    "(declare-const marringDef Bool)": "a marring evil, in the technical sense, is an evil such that the person forced to choose it can be blighted — unable to come to terms with the choice considered as a whole"
+}
+(2) Our inaction on climate change inflicts marring choices on others: the inaction of the high-emitting developed countries may place Bangladeshi parents (or the Bangladeshi government, or other agencies) in situations similar to the one confronting Sophie, as current and past emissions cause Bangladesh to flood and force its people to migrate; and the current generation, by exploiting its temporal position, may put some future generation in a position where it must choose to burn a large amount of fossil fuel to prevent an immediate humanitarian disaster, even knowing that this will impose further catastrophes on some later generation. We are responsible for putting that first future generation in a position where it must inflict a great harm on the second, and so mar itself: this is a serious moral wrong on our part, and it may also be a blighting evil.  // span A-climate-marring
+{
+  formula: "ourWrong"
+  declarations:
+    "(declare-const ourWrong Bool)": "our inaction on climate change inflicts marring choices on others (Bangladeshi parents; a future generation forced to burn fossil fuel and so mar itself), is a serious moral wrong on our part, and may also be a blighting evil"
+}
+(3) The nightmare scenario in which we would be forced to choose geoengineering is such a case: it would result from our own serious moral wrong (our inaction and exploiting of our temporal position), and the lesser-evil choice of geoengineering in it would be a marring evil — one that we, the choosers, can be blighted by, unable to come to terms with the choice considered as a whole.  // implicit bridging premise (strengthening): subsumption of the AFA's forced-choice scenario under the marring-evil framework
+{
+  formula: "geoMarring"
+  declarations:
+    "(declare-const geoMarring Bool)": "the nightmare scenario of the AFA would result from our own serious moral wrong, and the lesser-evil choice of geoengineering in it would be a marring evil that the chooser can be blighted by"
+}
+(4) If the situation in which we would be forced to choose geoengineering would result from our own serious moral wrong, and choosing geoengineering there would be a marring evil — an evil such that the person forced to choose it can be blighted — then we should not accept that we should choose geoengineering if forced.  // implicit bridging premise (strengthening)
+{
+  formula: "(=> (and marringDef ourWrong geoMarring) rejectAccept)"
+  declarations:
+    "(declare-const rejectAccept Bool)": "we should not accept that we should choose geoengineering if forced"
+}
+-- {"from": [1,2,3,4], "scheme": "Subsumption under the marring-evil framework (repeated modus ponens)"} --
+(5) We should not accept that we should choose geoengineering if forced.
+{
+  formula: "rejectAccept"
+}
+  -> [AFA7]
+  {
+    formula: "(=> (forced geo cat) (shouldChoose geo))"
+  }  // grounds the map attack edge; substantive contradiction is with accepting the recommendation, not with the conditional itself (in a scenario of our own making the choice would be a marring evil) — target formula quoted undeclared, as in moral-schizophrenia-objection.argdown, so the relation is left machine-unchecked

@@ -1,0 +1,55 @@
+/*
+  Logical reconstruction: <Hubris to Nature Evil Verdict>.
+  Owned by: reconstructor. Included from main.argdown; no map gist yet —
+  mapper to add the node (split from <Hubris to Nature Objection> after
+  [Not the Less Bad Option], which keeps the attack edge; this argument takes
+  the support edge +> [Geoengineering an Evil in the Modest Sense]).
+  Source span: A-hubris-nature (Gardiner §III, arming-the-future); the §III
+  "evil in the modest sense" verdict is the shared map claim.
+  Split rationale: granularity pass (M7) split the former conjunctive
+  conclusion of <Hubris to Nature Objection>; the relevance check then showed
+  the two verdicts are two arguments with different conclusions (the attack
+  branch does not feed the evil verdict), so the evil-verdict branch moved here
+  (split-merge tell: superfluous sub-inference).
+  Serial premise: premise (1) takes over the "not the less bad option" verdict
+  established by <Hubris to Nature Objection> (concession pattern as in its
+  premise (1), which concedes the Cost-Effectiveness Argument's conclusion).
+  Strengthening: premise (2) is an implicit bridging premise not stated by
+  Gardiner (the §III verdict bridge).
+  Formalization choice: propositional with one universally quantified bridge,
+  as in <Hubris to Nature Objection>.
+*/
+
+<Hubris to Nature Evil Verdict>
+{
+  implicit_premises: [2]
+}
+
+(1) [Not the Less Bad Option Verdict]: "Geoengineering is not the less bad option among the options for addressing the climate crisis: it expresses further domination of nature and might be worse for humanity in the long run than the problem it is supposed to solve."
+    // Serial premise: the verdict of <Hubris to Nature Objection> (NOT implicit — established there).
+    // Relation below is support by restatement: this premise carries that argument's conclusion.
+{
+  formula: "(not (lessBad am))"
+  declarations:
+    "(declare-sort Option 0)": "the options for addressing the climate crisis"
+    "(declare-const am Option)": "albedo modification (geoengineering by sulphur insertion into the stratosphere)"
+    "(declare-fun lessBad (Option) Bool)": "the option is the less bad option among the options for addressing the climate crisis"
+}
+  <+ [Not the Less Bad Option]
+    // Serial support by restatement: the objection's conclusion is this verdict's premise content
+(2) [Not the Less Bad Option Implies Evil]: "An option for addressing the climate crisis that is not the less bad option among the options for addressing it is something we have serious reason to avoid: an evil in the modest sense."
+    // implicit bridging premise (strengthening)
+{
+  formula: "(forall ((o Option)) (=> (not (lessBad o)) (reasonToAvoid o)))"
+  declarations:
+    "(declare-fun reasonToAvoid (Option) Bool)": "the option is something we have serious reason to avoid (an evil in the modest sense)"
+}
+-- {"from": [1,2], "scheme": "Universal instantiation (modus ponens over the §III verdict bridge)"} --
+(3) "Geoengineering is an evil in the modest sense: something we have serious reason to avoid."
+{
+  formula: "(reasonToAvoid am)"
+}
+  +> [Geoengineering an Evil in the Modest Sense]
+  {
+    formula: "(reasonToAvoid am)"
+  }  // grounds the map support edge (mapper: re-point <Hubris to Nature Objection> +> [Geoengineering an Evil in the Modest Sense] to this node)
