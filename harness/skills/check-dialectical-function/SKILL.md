@@ -80,6 +80,7 @@ of the inferential structure (Maxim 10).
    | `ungrounded`, "it follows with …: declare it in the argument file of …" | Declare the named relations in that file, if they hold |
    | `ungrounded`, "split <X> after [I]" | Split the argument (move 3); route the new node and edges to the mapper |
    | `ungrounded`, "has no title" | Give the statement a title, then declare the logical relation |
+   | `ungrounded`, "if it holds …, declare `[S] … [T]` in the argument file of …" (claim-to-claim edge) | Declare that relation in the named file, if it holds for the statements as worded |
    | `ungrounded`, no hint | Declare a logical relation that holds, or report to the project-manager for the mapper to revise the edge |
    | `grounding-skipped` | Fix the named relations first: they are inconsistent or force a statement |
 5. **Validate** structure by loading the `validate-inferences` skill and running

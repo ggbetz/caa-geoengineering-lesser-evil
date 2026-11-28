@@ -51,7 +51,7 @@ roles:
     read: [work/, corpus/, method/]
     write: [work/spec.md, work/rfcs/0000-project-charter.md, work/tmp/]
     recipes: [spec-validate, reconstruction-lint, corpus-stats, corpus-inspect]
-    skills: [onboard-project, compile-method-source, read-argdown, read-markdown]
+    skills: [onboard-project, check-spec-consistency, compile-method-source, read-argdown, read-markdown]
     delegates_to: [research-assistant]
     question: true
     todo: true
@@ -62,7 +62,7 @@ roles:
     read: [work/, corpus/, method/guidelines/, method/background/, method/examples/, method/schemas/]
     write: [work/spec.md, work/rfcs/, work/constraints/, work/tmp/]
     recipes: [spec-lint, spec-fix, spec-validate, map-lint, map-validate, map-stats, map-inspect, annotation-validate, reconstruction-lint, rfc-new]
-    skills: [compile-method-source, encode-constraints, read-annotation, read-argdown, read-markdown]
+    skills: [check-spec-consistency, compile-method-source, encode-constraints, read-annotation, read-argdown, read-markdown]
     delegates_to: [research-assistant]
 
   annotator:

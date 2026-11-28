@@ -113,12 +113,16 @@ Procedure:
 2. **Sources** (skip if none): load the `compile-method-source` skill; one
    invocation per source. Ask the principal directly (question tool) to
    adjudicate extracted rules, conflicts, and missing diagnoses.
-3. Any Argdown snippet added to the spec must compile
+3. **Consistency**: load the `check-spec-consistency` skill and check the
+   compiled sections against *Alignment Requirements*. Show each conflict
+   and your proposed wording to the principal (question tool) and land the
+   wording they choose; note it in the charter's Section Decision row.
+4. Any Argdown snippet added to the spec must compile
    (write it to `work/tmp/snippet.argdown`, run
    `just reconstruction-lint work/tmp/snippet.argdown`; fix or drop).
-4. **Front matter**: set `profile`, `approve_breaking_changes` and
+5. **Front matter**: set `profile`, `approve_breaking_changes` and
    `screening.enabled` in `work/spec.md`; check with `just spec-validate`.
-5. **Charter**: instantiate `work/rfcs/0000-project-charter.md` from
+6. **Charter**: instantiate `work/rfcs/0000-project-charter.md` from
    `method/templates/charter-template.md`: profile, corpus
    note, the approval setting, one Section Decision row per section
    (answer verbatim), one Compiled Sources entry per source.
@@ -138,7 +142,8 @@ Verify:
 
 1. `work/rfcs/0000-project-charter.md` has a Section Decision row for all
    seven sections and a Compiled Sources entry for every source.
-2. `just spec-validate` passes on the compiled `work/spec.md`.
+2. `check-spec-consistency` finds no inconsistent or ambiguous rule.
+3. `just spec-validate` passes on the compiled `work/spec.md`.
 
 Then tell the principal onboarding is complete: the project-manager will
 pick up the spec as it finds it, and mirrors the charter's "Follow-ups for

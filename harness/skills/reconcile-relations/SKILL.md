@@ -71,11 +71,17 @@ The standard seam spine (`invariants.md §3`), here against the reconstructions.
    now needs — do **not** edit the reconstruction. Emit a precise change request
    (which argument, which premise to add/split, why) to the **project-manager**,
    who schedules it for the reconstructor (`invariants.md §3`).
+   Likewise, where you remove an edge that mirrors an annotated
+   `supports`/`attacks`, or change its direction or kind, request the matching
+   annotation change (which file, item and relation, why) from the
+   project-manager, for the annotator: annotations and map must agree
+   (`work/spec.md` → Alignment).
 
    | Result | Fix |
    |---|---|
    | `ungrounded`, "it follows with …: declare it in the argument file of …" | Request the named relations in that file (reconstructor, via project-manager), if they hold |
    | `ungrounded`, "split <X> after [I]" | Request the split (reconstructor, via project-manager); then move the edge to the new part |
+   | `ungrounded`, "if it holds …, declare `[S] … [T]` in the argument file of …" (claim-to-claim edge) | Request that relation in the named file (reconstructor, via project-manager), if it holds; otherwise revise the edge (you) |
    | `ungrounded`, no hint | Revise the edge (you), or request a relation that holds (reconstructor, via project-manager) |
    | `grounding-skipped` | Report to the project-manager; the reconstructor fixes the named relations first |
 

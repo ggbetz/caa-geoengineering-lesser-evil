@@ -18,6 +18,7 @@ summary: Annotation, map and reconstruction of the censorship debate.
 topics: [free speech, censorship]
 language: en
 authors: [{ name: Test Principal, role: principal }]
+license: CC-BY-4.0
 corpus:
   censorship.md:
     citation: 'Trevor Sather (ed.), Pros and Cons: A Debater''s Handbook, 18th edition, Routledge 1999.'
@@ -80,6 +81,8 @@ describe("showcase export", () => {
     expect(r.passed).toBe(true);
     const m = Manifest.parse(json("manifest.json"));
     expect(m.id).toBe("debatelab/caa-censorship@showcase-1");
+    expect(m.license).toBe("CC-BY-4.0");
+    expect(r.results.some((x) => x.id === "showcase.no-license")).toBe(false);
     expect(Object.entries(m.checks.checks).filter(([, o]) => o === "FAILED")).toEqual([]);
     expect(m.checks.all_validate).toBe(true);
     expect(m.corpus).toHaveLength(1);
@@ -164,6 +167,16 @@ describe("showcase export", () => {
     git("tag", "-d", "showcase-2", "showcase-1");
     await expect(run()).rejects.toThrow(/tag HEAD first/);
     git("tag", "showcase-1");
+  });
+
+  it("warns and omits license from the manifest when showcase.yaml has none", async () => {
+    writeFileSync(join(repo, "showcase.yaml"), SHOWCASE_YAML.replace("license: CC-BY-4.0\n", ""));
+    git("commit", "-qam", "drop license");
+    git("tag", "-f", "showcase-1");
+    const r = await run();
+    expect(r.results.some((x) => x.id === "showcase.no-license" && x.severity === "warning")).toBe(true);
+    expect(Manifest.parse(json("manifest.json")).license).toBeUndefined();
+    expect("license" in json("manifest.json")).toBe(false);
   });
 
   it("refuses a corpus file without an entry in showcase.yaml", async () => {

@@ -21,6 +21,11 @@ exchange format (§4.2, §7); verdicts (§4.5); one check pass at export,
 agent tools unchanged (§4.1, §4.5); tag before export (§5); source texts
 as annotated spans only, no licence handling (§4.3).
 
+Amendment (2026-11-27): optional `license` in `showcase.yaml`, copied to
+`manifest.json`, for the analysis only; the template suggests
+`CC-BY-4.0` (§3, §4.3, §4.4, Q7). The corpus stays the owner's
+responsibility.
+
 ## Terms
 
 | Term | Meaning |
@@ -70,6 +75,7 @@ summary: >-
 topics: [public health, vaccination, education policy]
 language: en
 authors: [{ name: Jane Doe, role: principal }]
+license: CC-BY-4.0
 corpus:
   vaccines.md:
     citation: 'The Editors of ProCon. "School vaccine mandates". Encyclopedia Britannica, 7 Oct. 2026.'
@@ -79,6 +85,12 @@ corpus:
 - Citations live here, not in corpus front matter: annotations point into
   corpus lines, and `corpus/` is immutable.
 - `just showcase-export` refuses if a corpus file has no entry.
+- `license` (optional): SPDX identifier for the analysis in the bundle
+  (annotations, Argdown, verdicts, stats, process files). It does not
+  cover the corpus spans (§4.3). The template suggests `CC-BY-4.0`;
+  without the field the export warns (`no-license`) and the manifest has
+  no `license`. The repository's `LICENSE` is not read: in a project made
+  from this template it is the template's code licence (AGPL-3.0).
 - A template upgrade never touches `showcase.yaml`.
 
 ## 4. Showcase bundle
@@ -139,7 +151,8 @@ The bundle carries no corpus files. The export resolves each annotation of
   the release tag: `github.com/<owner>/<repo>/blob/<tag>/corpus/<doc>.md#L<a>-L<b>`.
 - Licence and copyright of the corpus are the CAA repository owner's
   responsibility; the bundle publishes nothing beyond what the public
-  repository already holds.
+  repository already holds. The `license` of `showcase.yaml` (§3) covers
+  the analysis, never the span text.
 
 ### 4.4 `manifest.json`
 
@@ -148,6 +161,7 @@ The bundle carries no corpus files. The export resolves each annotation of
 | `schema` | bundle schema version (`1`) |
 | `id` | `<owner>/<repo>@<release tag>` (tag at `HEAD`, §4.1) |
 | `title`, `summary`, `topics`, `language`, `authors` | `showcase.yaml` |
+| `license` | `showcase.yaml`, if set (§3) |
 | `corpus[]` | file, citation, url, words, `sha256` of the corpus file |
 | `template` | `VERSION`, commit of the exported state |
 | `spec` | `profile`, `formalize`, `approve_breaking_changes`, screening |
@@ -391,10 +405,12 @@ Gallery repository: new, as in §6.
    on the index by default, always shown on variant pages (§6.4).
 6. ~~**Release tag in `id`.**~~ Resolved: tag first. The export reads the
    `showcase-<n>` tag at `HEAD` and refuses without exactly one (§4.1, §5).
-7. ~~**Licences.**~~ Resolved: no licence handling. The gallery lists
-   public repositories only; bundles carry annotated spans, never corpus
-   files, and link to the full text in the repository. Licence and
-   copyright are the repository owner's responsibility (§4.3).
+7. ~~**Licences.**~~ Resolved: no licence handling for the corpus. The
+   gallery lists public repositories only; bundles carry annotated spans,
+   never corpus files, and link to the full text in the repository.
+   Licence and copyright of the corpus are the repository owner's
+   responsibility (§4.3). Amended 2026-11-27: the analysis itself may
+   carry a licence, the optional `license` of `showcase.yaml` (§3).
 
 ## 13. Checks
 

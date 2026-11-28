@@ -59,6 +59,8 @@ A showcase release publishes one CAA state for the gallery (RFC 0015). Requires 
 
 The bundle holds the Argdown files, the annotation spans (no corpus files), check reports and verdicts, spec, RFCs and run logs. Releases are immutable: a new state is a new tag.
 
+`license` in `showcase.yaml` (template: `CC-BY-4.0`) is copied to `manifest.json` and states the terms for reusing the analysis. It does not cover the quoted corpus spans, and it is independent of the repository's `LICENSE` (the template's AGPL-3.0 code licence). Remove the line to state none; the export then warns.
+
 ## All recipes
 
 "Run by" lists the agents allowed to run a recipe.

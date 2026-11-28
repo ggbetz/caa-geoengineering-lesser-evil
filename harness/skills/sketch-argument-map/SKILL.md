@@ -16,9 +16,10 @@ sharpened by `differentiate-theses`) and the annotations, and work *outward*.
 
 ## What good looks like
 
-- **Full coverage** — every pro and con consideration in the corpus appears as
-  an argument node; no argumentative passage is left off the map (the scope
-  requirement; `work/spec.md` → scope).
+- **Full coverage of the task's scope** — every pro and con consideration
+  within the scope your assignment names (from `work/spec.md` → scope) appears
+  as an argument node; within that scope, no argumentative passage is left off
+  the map.
 - **A reason hierarchy, not a flat list** — reasons hang off what they actually
   bear on: depth-1 reasons on the central thesis, depth-2 reasons on depth-1
   reasons, and so on.
@@ -34,8 +35,8 @@ sharpened by `differentiate-theses`) and the annotations, and work *outward*.
 1. **Anchor on the thesis.** Put the central claim(s) at the core. Every reason
    attaches, directly or transitively, to a thesis.
 
-2. **Harvest every consideration.** Sweep the corpus (via the annotations and
-   synopsis) and pull *each* pro and con onto the map. Do not filter for quality
+2. **Harvest every consideration.** Sweep the task's scope (via the annotations
+   and synopsis) and pull *each* pro and con onto the map. Do not filter for quality
    or prune yet — coverage first.
 
 3. **For each consideration, ask the five questions** (they build the hierarchy):

@@ -75,7 +75,8 @@ export async function groundingVerdicts(p: Paths): Promise<{ results: Result[]; 
   const args = new Map<string, Arg>();
   const concluding = new Map<string, string[]>(); // statement -> files of arguments concluding it
   const named = new Map<string, string[]>(); // file -> arguments reconstructed in it
-  const reconstructed = new Set<string>(); // statements occurring in an argument file (pcs or declared relation)
+  const reconstructed = new Map<string, Set<string>>(); // statement -> argument files it occurs in (pcs or declared relation)
+  const occurs = (title: string, file: string) => reconstructed.set(title, (reconstructed.get(title) ?? new Set()).add(file));
   const rels: Rel[] = [];
   for (const file of [mapFile, ...files]) {
     const m = file === mapFile ? map : await loadArgdown(file);
@@ -86,13 +87,14 @@ export async function groundingVerdicts(p: Paths): Promise<{ results: Result[]; 
       args.set(title, { file, conclusion, premises: titles("premise"), intermediates: titles("intermediary-conclusion") });
       if (conclusion) concluding.set(conclusion, [...(concluding.get(conclusion) ?? []), file]);
       named.set(file, [...(named.get(file) ?? []), title]);
-      if (file !== mapFile) for (const s of a.pcs) if (s.title) reconstructed.add(s.title);
+      if (file !== mapFile) for (const s of a.pcs) if (s.title) occurs(s.title, file);
     }
     if (file === mapFile) continue; // relations in the map file ground nothing
     for (const r of m.relations ?? []) {
       if (!RELATIONS[r.relationType] || r.from?.type !== "equivalence-class" || r.to?.type !== "equivalence-class") continue;
       rels.push({ type: r.relationType, from: r.from.title, to: r.to.title, file, line: r.occurrences?.[0]?.startLine });
-      reconstructed.add(r.from.title).add(r.to.title);
+      occurs(r.from.title, file);
+      occurs(r.to.title, file);
     }
   }
 
@@ -187,6 +189,14 @@ export async function groundingVerdicts(p: Paths): Promise<{ results: Result[]; 
       else if (inA) message += `; [${inA.i}], an intermediate conclusion of <${r.from.title}>, ${how} [${inA.t}]: split <${r.from.title}> after [${inA.i}] and let the first part be the source`;
       const untitled = [S, ...targets].filter((t) => UNTITLED.test(t));
       if (untitled.length) message += `; ${untitled.map((t) => `[${t}]`).join(", ")} has no title, so no declared logical relation can reach it: give it one, then declare a relation that holds`;
+      // Claim to claim: the relation itself can be declared in an argument file where one of the claims occurs.
+      if (c2c) {
+        const claim = reconstructed.has(S) ? S : r.to.title; // the check ran, so one of them occurs
+        const occurring = reconstructed.get(claim)!; // files of arguments concluding the claim first
+        const where = [...new Set([...(concluding.get(claim) ?? []).filter((f) => occurring.has(f)), ...occurring])].slice(0, 3)
+          .map((f) => named.get(f)?.length ? `the argument file of ${named.get(f)!.map((a) => `<${a}>`).join(", ")}` : f);
+        message += `; if it holds for the statements as worded, declare \`[${S}] ${op} [${r.to.title}]\` in ${where.join(" or ")}, where [${claim}] occurs`;
+      }
       return { id: "alignment.ungrounded", file: mapFile, severity: "error", message };
     } });
   }

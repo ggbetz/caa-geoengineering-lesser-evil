@@ -41,6 +41,7 @@ Minor decisions and deliberation may be documented in commit messages or left un
 
 *Scope of Annotations*
 - All primary texts shall be covered.
+- Arguments and claims are annotated as spans where they are mapped; the rest of the texts is covered by sections.
 
 *Scope of Argument Map*
 - All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
@@ -55,6 +56,7 @@ Minor decisions and deliberation may be documented in commit messages or left un
 *Scale of Annotations*
 - Annotated argumentative sections shall usually cover extended passages (e.g. several paragraphs).
 - Multi-sentence passages that develop a line of reasoning may be annotated as a single argument span, rather than being split into separate claims or subarguments.
+- Support and attack between spans are annotated at the granularity of the map.
 
 *Scale of Argument Map*
 - The map aims at a fine-scale representation of the key claims and central arguments.
@@ -79,12 +81,12 @@ Minor decisions and deliberation may be documented in commit messages or left un
 ## accuracy
 
 *Accuracy of Annotations*
-- High accuracy and exact fit between annotation and source text are required.
+- High accuracy and exact fit of spans and descriptions to the source text are required; annotated relations follow the map where it departs from the text (*Accuracy of Argument Map*).
 
 *Accuracy of Argument Map*
 - All arguments and claims in maps should be traceable to passages in primary texts.
 - Wording of argument map nodes (propositions, gists) may deviate substantially from primary texts to achieve systematic clarity.
-- Mapped support and attack relations may deviate from dialectic structure as indicated in text, and should reflect actual (rather than intended) support and attack relations between argument map nodes.
+- Mapped support and attack relations may deviate from dialectic structure as indicated in text, and should reflect actual (rather than intended) support and attack relations between argument map nodes. Where the map departs from a textually indicated relation, the annotated relation is revised accordingly, so that annotations and map agree (*Alignment Requirements*).
 
 *Accuracy of Reconstructions*
 - Minimal accuracy for each reconstructed argument: It is required that some premises or conclusions can be traced back to primary texts.

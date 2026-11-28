@@ -61,6 +61,7 @@ reconstruction side.
    | "it follows with …: declare it in the argument file of …" | Declare the named relations in that file, if they hold for the statements as worded |
    | "split <X> after [I]" | Split X at [I]; route the edge change to the split part (step 3) |
    | "has no title … give it one" | Give the statement a title, then declare a logical relation that holds |
+   | "if it holds …, declare `[S] … [T]` in the argument file of …" (claim-to-claim edge) | Declare that relation in the named file, if it holds for the statements as worded; otherwise route an edge revision (step 3) |
    | none | Declare a relation that holds, or reword A's final conclusion or B's premise so that one holds; otherwise route an edge revision (step 3) |
    | `alignment.grounding-skipped` | Fix the named relations first: they are inconsistent or force a statement true or false |
 

@@ -88,8 +88,9 @@ argument*, *objection to X*, *refutation of the objection*, *concession*,
 - **Neutral, non-evaluative language**, exactly as for annotation titles and
   summaries — describe the argumentative moves, do not rate the arguments or
   authors.
-- **Cover the whole corpus** (scope requirement). The outline's sections should
-  partition the primary text without leaving major passages unaccounted for.
+- **Cover the corpus as far as `work/spec.md` → scope requires.** Within that
+  scope, the outline's sections should partition the primary text without
+  leaving major passages unaccounted for.
 - **Not linear-bound, but traceable.** You may regroup and reorder for clarity,
   but every outline entry must still carry a locator back into the primary text.
 - **Provisionality is explicit.** Record which structural choices are firm and

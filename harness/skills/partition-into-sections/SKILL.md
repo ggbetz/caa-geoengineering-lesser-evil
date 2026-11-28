@@ -59,7 +59,8 @@ you write structure only (`annotation.md §1`).
   as the section `title` — labels are the alignment currency coined in the
   synopsis (`invariants.md §1`; reconcile cross-component labels later with
   `align-annotations`).
-- **Cover the whole corpus** (scope requirement; `work/spec.md` → scope).
+- **Cover the texts your assignment names**, as far as `work/spec.md` → scope
+  requires annotations to cover them.
 
 ## Delegate when the method is in question
 

@@ -49,7 +49,7 @@ Not checked: gists, which are defined once, in `map.argdown`. An edge unchecked 
 | `alignment.bad-annotation` | error | An annotation file does not resolve | Fix it first (`validate-annotations`) |
 | `alignment.edge-mismatch` | error | Annotated relation and map edge point opposite ways or have opposite kinds | The mapper fixes the edge, or the annotator the relation, whichever misreads the text |
 | `alignment.edge-missing` | warning | Annotated relation with no map edge or claim-node path between the labelled nodes | As for `edge-mismatch` |
-| `alignment.ungrounded` | error | The declared logical relations do not imply the edge; the message names the statements, the files searched, and hints ("declare it in the argument file of …", "split <X> after [I]", "has no title") | If the relation holds, the reconstructor declares or repairs it in the argument files; otherwise the mapper revises the edge |
+| `alignment.ungrounded` | error | The declared logical relations do not imply the edge; the message names the statements, the files searched, and hints ("declare it in the argument file of …", "split <X> after [I]", "has no title"; for a claim-to-claim edge, "if it holds …, declare `[S] … [T]` in the argument file of …") | If the relation holds, the reconstructor declares or repairs it in the argument files; otherwise the mapper revises the edge |
 | `alignment.grounding-skipped` | info | Declared logical relations are inconsistent or force a statement; no edge is checked until fixed | The reconstructor fixes the named relations |
 | `alignment.grounded` | info | The declared logical relations (file:line) that ground the edge | None |
 | `alignment.relations-unchecked` | info | Count of edges not checked (table above) | None now; see the note above |

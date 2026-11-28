@@ -148,6 +148,8 @@ _Audience: reconstructors, mappers_
 
 An edge `<A> +> <B>` or `<A> -> <B>` claims that A's final conclusion bears on a premise of B. It is grounded when that relation follows from the logical relations between statements (inline `+>`, `><`, `->`) declared in the files of A and B, and of any other argument with the same final conclusion as A.
 
+Edges between arguments are the main case, and the rest of this section is written for them. Edges with a map claim at one or both ends work the same way, with the claim in place of a conclusion or premise (*Edges with a claim*, below).
+
 | Edge | Grounded if it follows that |
 |---|---|
 | `<A> +> <B>` | A's final conclusion entails a premise of B |
@@ -207,11 +209,11 @@ Options 1–3 may require rewording A's final conclusion or a premise of B.
 
 ### Edges with a claim
 
-| Edge | The claim takes the place of |
-|---|---|
-| `<A> +> [T]`, `<A> -> [T]` | A premise of B |
-| `[T] +> <B>`, `[T] -> <B>` | A's final conclusion |
-| `[S] +> [T]`, `[S] -> [T]`, `[S] >< [T]` | Both. Logical relations declared in any argument file count. |
+| Edge | The claim takes the place of | Declare a grounding relation in |
+|---|---|---|
+| `<A> +> [T]`, `<A> -> [T]` | A premise of B | A's file |
+| `[T] +> <B>`, `[T] -> <B>` | A's final conclusion | B's file |
+| `[S] +> [T]`, `[S] -> [T]`, `[S] >< [T]` | Both. Logical relations declared in any argument file count. | A file where S or T occurs, usually that of an argument concluding S |
 
 To ground `[T] +> <B>` or `[T] -> <B>` by a declared relation, write it in B's file, below the structure: the map claim at the top level, the relation to a titled premise of B indented.
 
@@ -221,6 +223,8 @@ To ground `[T] +> <B>` or `[T] -> <B>` by a declared relation, write it in B's f
   +> [No serious harm]
 ```
 
+A claim-to-claim edge often leads from an argument's final conclusion to a map claim that no argument file contains, such as a central thesis (`[C] +> [Thesis]`). If the relation holds for the statements as worded, declare it in the file of the argument concluding C (**Declare**).
+
 ### What never counts
 
 Relations in `map.argdown`, relations with an `<argument>` end, and inferences.
@@ -229,7 +233,7 @@ Relations in `map.argdown`, relations with an `<argument>` end, and inferences.
 
 While the declared logical relations are inconsistent, or force a statement true or false, grounding is not checked (`alignment.grounding-skipped`). Fix that first.
 
-Not checked yet, and counted in `alignment.relations-unchecked`: undercuts, edges with an argument not yet reconstructed, and claim-to-claim edges whose claims occur in no argument file yet (as a premise, conclusion or end of a declared relation). They are checked once that changes.
+Not checked yet, and counted in `alignment.relations-unchecked`: undercuts, edges with an argument not yet reconstructed, and claim-to-claim edges while neither claim occurs in an argument file yet (as a premise, conclusion or end of a declared relation). They are checked once that changes.
 
 ### What the checks do
 

@@ -2,7 +2,7 @@
 
 Maintains project specification, manages RFCs, and aligns CUE constraints.
 
-Load the skill for each step before you start it: `encode-constraints` for CUE constraints, `compile-method-source` for a methods text or example.
+Load the skill for each step before you start it: `encode-constraints` for CUE constraints, `compile-method-source` for a methods text or example, `check-spec-consistency` for any spec change that touches scope, scale, exactness or accuracy.
 
 **Bound by project law** (`method/guidelines/invariants.md`): precedence, artifact ownership, and the clarifying-vs-breaking taxonomy (§4). You alone write `work/spec.md`, `work/rfcs/*`, and `work/constraints/*`; every other artifact is read-only.
 
@@ -69,14 +69,16 @@ You act when the project-manager delegates a governance task from `work/plan.md`
 
 1. Identify the relevant sections in `work/spec.md` and any related RFCs.
 2. Sharpen wording, add examples, or make implicit assumptions explicit — without changing goals, attribute targets, or the rationality standard.
-3. If helpful, add a short note to the relevant RFC or create a small RFC to record context.
+3. If the change touches scope, scale, exactness or accuracy, load `check-spec-consistency` and check the result.
+4. If helpful, add a short note to the relevant RFC or create a small RFC to record context.
 
 ### Breaking / goal-shifting spec change
 
 1. Open or update an RFC in `work/rfcs/*` describing the proposed change, motivations, and implications.
 2. Explore implications in limited scope (e.g. a subset of artifacts).
-3. If the spec front matter sets `approve_breaking_changes: true`, wait for the principal's approval, relayed by the project-manager. If it is `false` (the default), record the RFC as accepted without principal approval (per spec) and proceed. Then update `work/spec.md` and note the decision in the RFC.
-4. Coordinate with the project-manager so `work/plan.md` reflects any follow-up tasks needed to realign artifacts.
+3. If the change touches scope, scale, exactness or accuracy, load `check-spec-consistency` and record its verdicts in the RFC.
+4. If the spec front matter sets `approve_breaking_changes: true`, wait for the principal's approval, relayed by the project-manager. If it is `false` (the default), record the RFC as accepted without principal approval (per spec) and proceed. Then update `work/spec.md` and note the decision in the RFC.
+5. Coordinate with the project-manager so `work/plan.md` reflects any follow-up tasks needed to realign artifacts.
 
 ### CUE constraint update
 

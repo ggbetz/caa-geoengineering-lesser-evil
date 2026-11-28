@@ -70,8 +70,8 @@ When the project-manager requests a review (`method/guidelines/review.md`):
 2. **Critic pass**: before you read the artifacts in depth or the screen results, delegate to research-assistant in the foreground (**critic pass**, skill `critique-caa`), never to the artifacts' authors. Its report points to the critique in `work/tmp/critic-pass.md`.
 3. **Judgment questions**: answer every question `just all-evaluate` lists, per artifact, with evidence (file, ID), using the critic pass.
    Load the skill `read-screens` and read every flag (`suspect`, `unclear`): one line each in the report, kept (a finding) or dismissed, with the reason.
-   If you can view images, `just map-export [SECTION...]` renders the map (or single subdebate sections) to `work/tmp/map[-section].png` for a structural overview (clusters, isolated nodes, duplicate edges); open the PNG with your file-read tool, which returns images to models that can view them. Otherwise use `just map-inspect`.
 4. **Flaw checklist** (`review.md` §3): one line per flaw: found (evidence) or not found (what was examined). For relations by fiat, check every declared `->` and `+>` in the argument files. A finding from an earlier review counts as closed only when the artifact changed; an RFC alone does not close it.
+   **Map view**: if you can view images, run `just map-export` (for large maps one call per subdebate, `just map-export SECTION`) and open each `work/tmp/map[-section].png` with your file-read tool. Use it for Missing opposition (unconnected clusters the text sets against each other), Near-duplicates (parallel nodes with the same neighbours), Accumulation (isolated nodes, dangling chains) and doubled edges. Confirm each finding with `just map-inspect 'Title'` and cite the title, not the image. Otherwise use `just map-inspect` alone. State the view you used in the report (Map view).
 5. **Report** (`review.md` §4) to the project-manager.
 
 ### Review and CI task types

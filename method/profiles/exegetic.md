@@ -42,6 +42,7 @@ Minor decisions and deliberation may be documented in commit messages or left un
 
 *Scope of Annotations*
 - All primary texts shall be covered.
+- Arguments and claims are annotated as spans where they are mapped; the rest of the texts is covered by sections.
 
 *Scope of Argument Map*
 - All arguments and claims advanced in the primary texts shall be mapped, including auxiliary material where it is textually prominent.
@@ -79,12 +80,12 @@ Minor decisions and deliberation may be documented in commit messages or left un
 ## accuracy
 
 *Accuracy of Annotations*
-- High accuracy and exact fit between annotation and source text are required.
+- High accuracy and exact fit of spans and descriptions to the source text are required; annotated relations follow the map where it departs from the text (*Accuracy of Argument Map*).
 
 *Accuracy of Argument Map*
 - All arguments and claims in maps must be traceable to specific passages in primary texts.
 - Wording of argument map nodes shall stay close to the primary texts; deviations require an interpretive reason.
-- Mapped support and attack relations shall reflect the dialectic structure as indicated in the texts; departures (where indicated relations are untenable) are flagged and documented.
+- Mapped support and attack relations shall reflect the dialectic structure as indicated in the texts; departures (where indicated relations are untenable) are flagged and documented, and the annotated relation is revised with the map, so that annotations and map agree (*Alignment Requirements*).
 
 *Accuracy of Reconstructions*
 - Every premise and conclusion of a reconstructed argument is either traceable to primary texts or explicitly marked as an attributed implicit assumption, with the attribution justified.

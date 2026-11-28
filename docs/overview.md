@@ -537,10 +537,12 @@ config:
 swimlane-beta TB
   subgraph onb [onboarding]
     onboard[onboard-project]
+    consist[check-spec-consistency]
   end
   subgraph gs [governance-steward]
     compile[compile-method-source]
     encode[encode-constraints]
+    consist2[check-spec-consistency]
   end
   subgraph ann [annotator]
     synopsis[draft-synopsis]
@@ -576,6 +578,7 @@ swimlane-beta TB
   end
 
   onboard -->|loads| compile
+  onboard -->|loads| consist
   synopsis --> partition --> mark --> wire
   wire --> sketch
   sketch --> splitn --> theses --> group --> wording

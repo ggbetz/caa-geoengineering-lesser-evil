@@ -39,6 +39,7 @@ Minor decisions and deliberation may be documented in commit messages or left un
 
 *Scope of Annotations*
 - Primary texts shall be covered insofar as they bear on the key issues; passages irrelevant to the constructive goal may be left unannotated, provided the selection is recorded in the synopsis.
+- Arguments and claims are annotated as spans where they are mapped; the rest of the texts is covered by sections.
 
 *Scope of Argument Map*
 - All arguments and claims relevant to the key issues shall be mapped, including constructed arguments not explicitly present in the corpus.
@@ -52,6 +53,7 @@ Minor decisions and deliberation may be documented in commit messages or left un
 
 *Scale of Annotations*
 - Annotated argumentative sections shall usually cover extended passages; coarse spans marking idea-bearing passages suffice.
+- Support and attack between spans are annotated at the granularity of the map.
 
 *Scale of Argument Map*
 - The map aims at a fine-scale representation of the constructed key arguments and their dialectical environment.
@@ -76,12 +78,12 @@ Minor decisions and deliberation may be documented in commit messages or left un
 ## accuracy
 
 *Accuracy of Annotations*
-- High accuracy and exact fit between annotation and source text are required.
+- High accuracy and exact fit of spans and descriptions to the source text are required; annotated relations follow the map where it departs from the text (*Accuracy of Argument Map*).
 
 *Accuracy of Argument Map*
 - Constructed arguments and claims shall reference the corpus passages that inspired them where such passages exist; purely novel nodes are permitted and marked as such.
 - Wording of argument map nodes may deviate substantially from primary texts to achieve systematic clarity.
-- Mapped support and attack relations should reflect actual (rather than intended or textually indicated) support and attack relations between argument map nodes.
+- Mapped support and attack relations should reflect actual (rather than intended or textually indicated) support and attack relations between argument map nodes. Where the map departs from a textually indicated relation, the annotated relation is revised accordingly, so that annotations and map agree (*Alignment Requirements*).
 
 *Accuracy of Reconstructions*
 - Logical reconstructions prioritize systematic accuracy throughout: inferential correctness and overall plausibility take precedence over textual traceability; verbatim fidelity is not required.

@@ -65,6 +65,7 @@ Every point carries evidence (`corpus:line` against `work` file and ID).
 | Critic pass | Expected vs. actual CAA; critique points kept |
 | Judgment questions | Answer per question, with evidence |
 | Flaw checklist | Per flaw: found (evidence) or not found (what was examined) |
+| Map view | Image (`map-export`, which sections) or outline only (`map-inspect`) |
 | Screen verdicts | Every flag with a one-line verdict, kept or dismissed; kept findings cite the screen result and the corpus line |
 | Decisions | The reconstruction decisions the CAA rests on (main thesis, partition, granularity, charity, what is left out); per finding, the decision it traces to |
 | Minor revisions | Fixes within the current decisions: target file · change · evidence · priority |

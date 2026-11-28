@@ -57,6 +57,9 @@ reasons by checking what each supports or attacks (Maxim 4).
   settled later, on the map and in the reconstructions (`reconcile-relations`,
   `check-dialectical-function`). Wire the best current reading and flag the
   uncertain edges.
+- **At the map's granularity.** Every relation you wire recurs as a map edge
+  (`work/spec.md` → Alignment). Where the map gathers several units into one
+  node (`work/spec.md` → scale), don't wire relations among those units.
 - **Validate.** Load the `validate-annotations` skill and run
   `just annotation-render`, then `just annotation-validate` — the schema checks
   that every `supports`/`attacks` ID names an argument or claim.

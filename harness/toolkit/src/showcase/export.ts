@@ -199,6 +199,7 @@ export async function exportShowcase(args: Args): Promise<Report> {
     topics: meta.topics,
     language: meta.language,
     authors: meta.authors,
+    ...(meta.license && { license: meta.license }),
     corpus: corpusFiles(p).map((f) => {
       const path = join(p.corpus, f);
       return { file: f, citation: meta.corpus[f].citation, ...(meta.corpus[f].url && { url: meta.corpus[f].url }),
@@ -245,6 +246,7 @@ export async function exportShowcase(args: Args): Promise<Report> {
   const warn = (id: string, message: string) => results.push({ id: `showcase.${id}`, file: META, severity: "warning", message });
   if (!meta.summary.trim()) warn("no-summary", "summary is empty");
   if (!meta.topics.length) warn("no-topics", "topics is empty");
+  if (!meta.license) warn("no-license", "no license: the bundle states no terms for reusing the analysis");
   if (!runLogs.length) warn("no-runs", `no run logs in ${RUNS}/: the gallery lists only bundles with run stats`);
   const failedChecks = Object.entries(manifest.checks.checks).filter(([, o]) => o === "FAILED").map(([c]) => c);
   if (failedChecks.length) {

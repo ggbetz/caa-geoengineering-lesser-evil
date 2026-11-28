@@ -103,6 +103,9 @@ describe("alignment validate", () => {
     expect(errors[4].message).toMatch(/\[Untitled \d+\] has no title, so no declared logical relation can reach it: give it one, then declare a relation that holds$/);
     expect(errors[5].message).toContain("declared in any argument file do not imply that [C15] and [D15] are not both true");
     expect(errors[6].message).toContain("do not imply that exactly one of [C16] and [D16] is true");
+    expect(errors[5].message).toMatch(/; if it holds for the statements as worded, declare `\[C15\] -> \[D15\]` in the argument file of <B12>, where \[C15\] occurs$/);
+    expect(errors[6].message).toContain("declare `[C16] >< [D16]` in the argument file of <B12>, where [C16] occurs");
+    expect(errors.slice(0, 5).some((x) => x.message.includes("if it holds for the statements as worded"))).toBe(false);
     expect(errors.every((x) => x.file === `${dir}/map.argdown`)).toBe(true);
     expect(rs.find((x) => x.id === "alignment.relations-unchecked")?.message).toMatch(/^3 relation/);
     expect(rs.some((x) => x.message.includes("[C17]"))).toBe(false);

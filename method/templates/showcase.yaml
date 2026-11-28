@@ -7,6 +7,10 @@ summary: >-
 topics: [<topic>, <topic>]
 language: en
 authors: [{ name: <Name>, role: principal }]
+# License of the analysis in the bundle (annotations, maps, reconstructions,
+# verdicts), as an SPDX identifier. Not the corpus: quoted spans stay under
+# their authors' copyright. Optional; remove the line to state none.
+license: CC-BY-4.0
 corpus:
   <file>.md:
     citation: '<Author. "Title". Publisher, date.>'

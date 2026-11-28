@@ -1,6 +1,6 @@
 ---
 title: Reconstruction Requirements Specification (RRS)
-subtitle: "Project: Arming the Future? The lesser-evil debate on stratospheric geoengineering"
+subtitle: "Project: <PROJECT_TITLE>"
 owner: governance-steward
 profile: systematic
 formalize: selected  # selected | all — see "Normative Rationality Standard"
@@ -105,9 +105,8 @@ This project aims to create a systematically plausible and fruitful CAA of the p
 3. logical reconstructions of the individual arguments.
 
 The overarching goals of this project are to understand:
-- What do lesser evil arguments for stratospheric sulphate injection — Gardiner's "Arm the Future" argument (AFA) and lesser evil reasoning generally — seek to establish?
-- What exactly are their underlying assumptions?
-- How do Gardiner's objections and Keith's assessments (e.g., of insurance, moral hazard, independent action) bear on these arguments, even where they don't speak of a "lesser evil"?
+- What are the most important key questions discussed in the primary corpus?
+- What are the most plausible and interesting argumentative contributions to these issues?
 
 The CAA shall be a suitable basis for further systematic investigations, facilitating
 - rational belief formation, 
@@ -143,7 +142,7 @@ Minor decisions and deliberation may be documented in commit messages or left un
 project-specific CUE constraints (tighten-only), never relax shipped checks. -->
 
 Some structural and alignment requirements from this RRS are (partly)
-expressed as CUE constraints: `method/schemas/argdown.cue` + `work/constraints/argdown.specs.cue` (`just map-validate`) and `method/schemas/annotation.cue` + `work/constraints/annotation.specs.cue` (`just annotation-validate`). The project files also
+expressed as CUE constraints: `method/schemas/argdown.cue` + `work/constraints/argdown.specs.cue` (`just map-validate`) and `method/schemas/annotation.cue` + `work/constraints/annotation.specs.cue` (if present; `just annotation-validate`). The project files also
 serve as a place for temporary, project- or sprint-specific checks that
 are useful to enforce automatically. When stable requirements change
 and are amenable to automatic checking, contributors are encouraged to
@@ -154,13 +153,14 @@ update them accordingly.
 
 *Scope of Annotations*
 - All primary texts shall be covered.
+- Arguments and claims are annotated as spans where they are mapped; the rest of the texts is covered by sections.
 
 *Scope of Argument Map*
-- All arguments and claims that bear on the lesser evil arguments named in the key questions shall be mapped, including material on other geoengineering methods or on geoengineering in general insofar as it is relevant to them.
+- All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
 - Argumentative material related to auxiliary topics may be omitted. 
 
 *Scope of Logical Reconstructions*
-- The core lesser evil arguments in the argument map, including the AFA, are logically reconstructed.
+- Main arguments in argument map are logically reconstructed.
 - Auxiliary arguments in map that are judged to be of minor relevance do not have to be reconstructed in standard form.
 
 
@@ -169,6 +169,7 @@ update them accordingly.
 *Scale of Annotations*
 - Annotated argumentative sections shall usually cover extended passages (e.g. several paragraphs).
 - Multi-sentence passages that develop a line of reasoning may be annotated as a single argument span, rather than being split into separate claims or subarguments.
+- Support and attack between spans are annotated at the granularity of the map.
 
 *Scale of Argument Map*
 - The map aims at a fine-scale representation of the key claims and central arguments.
@@ -195,12 +196,12 @@ update them accordingly.
 ## Accuracy Requirements
 
 *Accuracy of Annotations*
-- High accuracy and exact fit between annotation and source text are required.
+- High accuracy and exact fit of spans and descriptions to the source text are required; annotated relations follow the map where it departs from the text (*Accuracy of Argument Map*).
 
 *Accuracy of Argument Map*
 - All arguments and claims in maps should be traceable to passages in primary texts.
 - Wording of argument map nodes (propositions, gists) may deviate substantially from primary texts to achieve systematic clarity.
-- Mapped support and attack relations may deviate from dialectic structure as indicated in text, and should reflect actual (rather than intended) support and attack relations between argument map nodes.
+- Mapped support and attack relations may deviate from dialectic structure as indicated in text, and should reflect actual (rather than intended) support and attack relations between argument map nodes. Where the map departs from a textually indicated relation, the annotated relation is revised accordingly, so that annotations and map agree (*Alignment Requirements*).
 
 *Accuracy of Reconstructions*
 - Minimal accuracy for each reconstructed argument: It is required that some premises or conclusions can be traced back to primary texts.
@@ -223,6 +224,6 @@ Annotations, argument maps, and logical reconstructions shall be tightly aligned
 Mechanical checks (all run by `just all-validate`): cross-linking and label consistency are checked by
 `just alignment-validate`; annotation-text fit by
 `just annotation-validate`; structural constraints on
-Argdown exports by `method/schemas/argdown.cue` + `work/constraints/argdown.specs.cue` (`just map-validate`) and on annotation files by `method/schemas/annotation.cue` + `work/constraints/annotation.specs.cue` (`just annotation-validate`). Grounding of
+Argdown exports by `method/schemas/argdown.cue` + `work/constraints/argdown.specs.cue` (`just map-validate`) and on annotation files by `method/schemas/annotation.cue` + `work/constraints/annotation.specs.cue` (if present; `just annotation-validate`). Grounding of
 map edges (`argdown-reconstruction.md [RECON-GROUNDING-RELATIONS]`) is checked by
 `just alignment-validate`; edges with unreconstructed arguments are not checked.

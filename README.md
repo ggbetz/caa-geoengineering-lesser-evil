@@ -13,49 +13,22 @@
 
 ## About this repository
 
-A comprehensive argumentation analysis of the **lesser-evil debate on stratospheric geoengineering**: is injecting sulphate aerosols into the stratosphere justified as the lesser evil, should we otherwise face catastrophic climate change? Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
+A comprehensive argumentation analysis of the **lesser-evil debate on stratospheric geoengineering**. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
 
 **Sources.** Two texts in [`corpus/`](corpus/), verbatim, with notes and references:
 
 - [`gardiner_arming-the-future.md`](corpus/gardiner_arming-the-future.md): Stephen M. Gardiner, "Is 'Arming the Future' with Geoengineering Really the Lesser Evil? Some Doubts about the Ethics of Intentionally Manipulating the Climate System" (2010).
 - [`keith_geoengineering.md`](corpus/keith_geoengineering.md): David W. Keith, "Geoengineering the Climate: History and Prospect", *Annual Review of Energy and the Environment* 25 (2000): 245–84.
 
-**What's in the debate.** Gardiner reconstructs and criticizes the "Arm the Future" argument (AFA): mitigation is best but failing, so we may one day face a choice between catastrophe and geoengineering; geoengineering is the lesser evil, so we should research it now. He challenges the argument internally (which nightmare scenario? other options? additional liabilities?) and then questions lesser-evil reasoning as such: it may underestimate the evil done, mar the agents who do it, and flourish in a context prone to moral corruption. Keith, writing a decade earlier, reviews the history and proposals of climate engineering and assesses them in terms of economics, risk, politics and law, and environmental ethics. His treatment of geoengineering as insurance, as a moral hazard, and as open to independent action by single states bears on lesser-evil arguments without using the term.
+**What's in the debate.** [TODO: summary of the debate]
 
-**Setup.** The *systematic* profile in [`work/spec.md`](work/spec.md), tailored to three key questions as follows (changes from the template defaults):
+**Setup.** [TODO: profile and spec tailoring from onboarding, see [`work/spec.md`](work/spec.md) and [`work/rfcs/0000-project-charter.md`](work/rfcs/0000-project-charter.md)]
 
-```diff
-The overarching goals of this project are to understand:
--- What are the most important key questions discussed in the primary corpus?
--- What are the most plausible and interesting argumentative contributions to these issues?
-+- What do lesser evil arguments for stratospheric sulphate injection — Gardiner's "Arm the Future" argument (AFA) and lesser evil reasoning generally — seek to establish?
-+- What exactly are their underlying assumptions?
-+- How do Gardiner's objections and Keith's assessments (e.g., of insurance, moral hazard, independent action) bear on these arguments, even where they don't speak of a "lesser evil"?
-```
+**Results.** [TODO: results of the run]
 
-The scope of the map and the reconstructions follows these questions:
+**Licence note.** The corpus texts are copyrighted by their authors and publishers and are not covered by this repository's AGPL-3.0 licence.
 
-```diff
- *Scope of Argument Map*
--- All arguments and claims directly or indirectly related to key issues and topics shall be mapped.
-+- All arguments and claims that bear on the lesser evil arguments named in the key questions shall be mapped, including material on other geoengineering methods or on geoengineering in general insofar as it is relevant to them.
- 
- *Scope of Logical Reconstructions*
--- Main arguments in argument map are logically reconstructed.
-+- The core lesser evil arguments in the argument map, including the AFA, are logically reconstructed.
-```
-
-**Results.** First complete run: `just all-validate` passes (13 checks, 0 errors, 14 warnings) and all milestones in [`work/plan.md`](work/plan.md) are closed. The [argument map](work/reconstructions/map.argdown) has 47 arguments and 89 claims with 124 support and 10 attack relations. It is built around Gardiner's Arm the Future argument, split into a dilemma part (concluding that, if forced to choose, we should choose geoengineering) and a preparation part (concluding that we need to research it now); Gardiner's challenges and his wider critique of lesser-evil reasoning converge on his verdict that the argument is seriously underdetermined. [20 arguments are reconstructed](work/reconstructions/arguments/); the two AFA parts are formalized and checked for validity with Z3. Design decisions are recorded in [RFC 0001](work/rfcs/0001-m6-design-decisions-audit-afa-split-formalization-coverage-m5-scope-label-vocabulary-g-conclusion-defeater-modeling.md). The run took 17 unattended sessions (88 agent sessions, 132 minutes); logs are in [`runs/`](runs/).
-
-Known weaknesses: the map is not fully connected: one main component holds 106 of the 130 drawn nodes, eight small clusters (among them the cost-effectiveness and research-first arguments and G-liabilities) and six isolated nodes are not linked to it ([RFC 0002](work/rfcs/0002-map-connectivity-deviation-grounded-edges-only-law-leaves-8-components-m7-bridging-candidates.md)); Gardiner's challenges mostly attack the AFA's conclusion rather than the premises they target (the nightmare-choice premise, the comparative badness claim, the unstated forced-choice principle); some reconstructions strengthen the text (AFA4 "may" read as "will"; the self-fulfilling-prophecy objection read as "we should not research"); and Keith's fallback argument is read as an attack on the AFA where it arguably supports Gardiner's cost-effectiveness argument instead.
-
-[![Argument map of the lesser-evil debate on stratospheric geoengineering](docs/assets/argument-map.png)](docs/assets/argument-map.svg)
-
-*Argument map rendered from [`work/reconstructions/map.argdown`](work/reconstructions/map.argdown) (the map alone, without the reconstructions). Dark nodes are arguments, white nodes claims; green arrows are supports, red arrows attacks. Isolated nodes are not shown. Click for the zoomable SVG.*
-
-Results go to [`work/`](work/) as described under [Check the results](#7-check-the-results) below.
-
-**Licence note.** The corpus texts are copyrighted by their authors and publishers and are not covered by this repository's AGPL-3.0 licence. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they reproduce, which remains under its original copyright.
+An earlier run on template v0.1.1 is archived under the tag [`run-1-v0.1.1`](https://github.com/ggbetz/caa-geoengineering-lesser-evil/tree/run-1-v0.1.1) (release [`showcase-1`](https://github.com/ggbetz/caa-geoengineering-lesser-evil/releases/tag/showcase-1)).
 
 ---
 
