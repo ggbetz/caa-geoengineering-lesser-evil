@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "ses_dddfc5fcaffeW3Y88tfwcSqKmj",
+  "adapter": {
+    "name": "opencode-v2",
+    "runtime": "opencode 2.2.7"
+  },
+  "template": {
+    "version": "0.1.2",
+    "commit": "58f90f1",
+    "dirty": false
+  },
+  "client": null,
+  "label": null,
+  "started": "2026-11-28T11:56:32Z",
+  "ended": "2026-11-28T12:07:51Z",
+  "human_turns": 2,
+  "sessions": [
+    {
+      "id": "ses_dddfc5fcaffeW3Y88tfwcSqKmj",
+      "parent": null,
+      "role": "onboarding",
+      "title": "Stratospheric geoengineering pro-arguments analysis",
+      "outcome": "succeeded",
+      "started": "2026-11-28T11:56:32Z",
+      "ended": "2026-11-28T12:07:51Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 37,
+          "tokens": {
+            "input": 46621,
+            "output": 7662,
+            "reasoning": 1391,
+            "cache_read": 596224,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 37,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    },
+    {
+      "id": "ses_dddfc4f63ffem3YJ33MThPbMbU",
+      "parent": "ses_dddfc5fcaffeW3Y88tfwcSqKmj",
+      "role": "research-assistant",
+      "title": "Corpus survey for onboarding",
+      "outcome": "succeeded",
+      "started": "2026-11-28T11:56:36Z",
+      "ended": "2026-11-28T11:56:48Z",
+      "models": {
+        "huggingface-router/glm-flash-low": {
+          "messages": 4,
+          "tokens": {
+            "input": 12886,
+            "output": 1005,
+            "reasoning": 0,
+            "cache_read": 26368,
+            "cache_write": 0
+          }
+        }
+      },
+      "tool_calls": 4,
+      "tool_failures": 0,
+      "tool_refusals": 0
+    }
+  ]
+}

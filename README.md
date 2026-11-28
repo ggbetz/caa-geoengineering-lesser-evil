@@ -2,7 +2,7 @@
 
 <img src="docs/assets/logo.png" alt="Argunauts logo" width="120"/>
 
-# Argunauts: Arming the Future? The lesser-evil debate on stratospheric geoengineering
+# Argunauts: Geoengineering as Lesser Evil — Constructive CAA
 
 [![ci](https://github.com/ggbetz/caa-geoengineering-lesser-evil/actions/workflows/ci.yml/badge.svg)](https://github.com/ggbetz/caa-geoengineering-lesser-evil/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
@@ -13,20 +13,36 @@
 
 ## About this repository
 
-A comprehensive argumentation analysis of the **lesser-evil debate on stratospheric geoengineering**. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
+A constructive comprehensive argumentation analysis of **arguments for stratospheric geoengineering**: what are the up to three most important, prominent and plausible arguments in favour of injecting sulphate aerosols into the stratosphere, and how do they fare against their objections and defences? The corpus serves as a quarry of building blocks; the analysis may strengthen, replace or add arguments to go beyond the current state of the debate. Built with the [argunauts-starter template](https://github.com/debatelab/argunauts-starter).
 
 **Sources.** Two texts in [`corpus/`](corpus/), verbatim, with notes and references:
 
 - [`gardiner_arming-the-future.md`](corpus/gardiner_arming-the-future.md): Stephen M. Gardiner, "Is 'Arming the Future' with Geoengineering Really the Lesser Evil? Some Doubts about the Ethics of Intentionally Manipulating the Climate System" (2010).
 - [`keith_geoengineering.md`](corpus/keith_geoengineering.md): David W. Keith, "Geoengineering the Climate: History and Prospect", *Annual Review of Energy and the Environment* 25 (2000): 245–84.
 
-**What's in the debate.** [TODO: summary of the debate]
+**What's in the debate.** Gardiner reconstructs and criticizes the "Arm the Future" argument (AFA): mitigation is best but failing, so we may one day face a choice between catastrophe and geoengineering; geoengineering is the lesser evil, so we should research it now. He challenges the argument internally (which nightmare scenario? other options? additional liabilities?) and then questions lesser-evil reasoning as such: it may underestimate the evil done, mar the agents who do it, and flourish in a context prone to moral corruption. Keith, writing a decade earlier, reviews the history and proposals of climate engineering and assesses them in terms of economics, risk, politics and law, and environmental ethics. His treatment of geoengineering as insurance, as a moral hazard, and as open to independent action by single states supplies further pro and con material.
 
-**Setup.** [TODO: profile and spec tailoring from onboarding, see [`work/spec.md`](work/spec.md) and [`work/rfcs/0000-project-charter.md`](work/rfcs/0000-project-charter.md)]
+**Setup.** The *constructive* profile in [`work/spec.md`](work/spec.md), tailored in onboarding; decisions and the principal's answers are recorded in the [project charter](work/rfcs/0000-project-charter.md). Changes from the profile defaults:
+
+```diff
+The overarching goals of this project are:
+-- What are the strongest arguments that can be built on the key issues, drawing on the corpus?
+-- Where does the existing debate fall short, and how can it be advanced?
++- What are the up to three most important, prominent and plausible arguments in favour of stratospheric geoengineering?
++- How can these arguments and their critical discussion (objections and defences) be reconstructed?
+```
+
+Scope and scale follow this focus instead of the profile's generic "key issues":
+
+- *Annotations* cover the texts insofar as they bear on the three main arguments and their critical discussion; text outside that debate gets sections only.
+- *The map* includes all arguments and claims relevant to the three main arguments and their critical discussion, constructed ones included, at fine scale; the pre-existing debate may be mapped coarsely.
+- *Reconstructions*: all constructed key arguments, i.e. the three main arguments and the arguments of their critical discussion, are reconstructed at fine scale, with intermediate conclusions and formalizations; background arguments may be coarse.
+
+Rationality standard (deductive validity in classical logic, strictly applied; strengthening allowed if recorded), documentation, exactness and accuracy are the profile defaults. Formalization coverage is `selected`; breaking spec changes need no approval during the run.
 
 **Results.** [TODO: results of the run]
 
-**Licence note.** The corpus texts are copyrighted by their authors and publishers and are not covered by this repository's AGPL-3.0 licence.
+**Licence note.** The corpus texts are copyrighted by their authors and publishers and are not covered by this repository's AGPL-3.0 licence. Showcase bundles attached to this repository's GitHub releases (the analysis in `work/` and the run logs in `runs/`) are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except for the corpus text they reproduce, which remains under its original copyright.
 
 An earlier run on template v0.1.1 is archived under the tag [`run-1-v0.1.1`](https://github.com/ggbetz/caa-geoengineering-lesser-evil/tree/run-1-v0.1.1) (release [`showcase-1`](https://github.com/ggbetz/caa-geoengineering-lesser-evil/releases/tag/showcase-1)).
 
