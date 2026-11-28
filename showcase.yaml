@@ -7,6 +7,10 @@ summary: >-
 topics: [climate ethics, geoengineering, lesser evil arguments, climate policy]
 language: en
 authors: [{ name: Gregor Betz, role: principal }]
+# License of the analysis in the bundle (annotations, maps, reconstructions,
+# verdicts), as an SPDX identifier. Not the corpus: quoted spans stay under
+# their authors' copyright.
+license: CC-BY-4.0
 corpus:
   gardiner_arming-the-future.md:
     citation: 'Gardiner, Stephen M. "Is ''Arming the Future'' with Geoengineering Really the Lesser Evil? Some Doubts about the Ethics of Intentionally Manipulating the Climate System". In Climate Ethics: Essential Readings, edited by Stephen M. Gardiner, Simon Caney, Dale Jamieson and Henry Shue, 284–312. Oxford University Press, 2010.'
